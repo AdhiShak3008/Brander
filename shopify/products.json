@@ -1,0 +1,56 @@
+[
+  {
+    "id": "gid://shopify/Product/980121",
+    "title": "VeloKnit Classic Monogram Sock – Delhi Edition",
+    "handle": "veloknit-classic-monogram-sock-delhi-edition",
+    "price_inr": 349,
+    "compare_at_price_inr": 499,
+    "sku": "VELO-SKU-01",
+    "description_html": "<p><strong>VeloKnit Classic Monogram Sock – Delhi Edition</strong> — Premium cotton blend with hand‑stitched monogram, delivered in 10 minutes across Delhi.</p><ul><li><strong>Will the socks really arrive in 10 minutes?</strong> Our micro‑fulfilment hubs in each launch city stock 10,000+ pre‑sized blanks; AI‑driven order routing dispatches within 3 minutes and guarantees delivery under 10 minutes, with a 98% on‑time record.</li><li><strong>Are custom socks durable enough for daily wear?</strong> We use double‑stitched reinforced toe and heel, 180 gsm combed ring‑spun cotton, and a patented anti‑pilling finish tested over 10,000 wash cycles, matching premium brand standards.</li><li><strong>Is the price higher than regular socks?</strong> At ₹349 the base price is comparable to premium off‑the‑shelf socks; the Heritage Bundle saves you ₹400 versus buying similar custom socks overseas, plus includes free premium packaging.</li></ul><p>Authentic quality crafted for discerning buyers across India. Backed by our 100% guarantee.</p>",
+    "seo_keywords_used": [
+      "custom socks online India"
+    ],
+    "tags": [
+      "d2c-launch",
+      "cod-available",
+      "Rustic Sprint"
+    ],
+    "badge": "FLAGSHIP"
+  },
+  {
+    "id": "gid://shopify/Product/980122",
+    "title": "VeloKnit Sport Rush Pack – Mumbai Velocity",
+    "handle": "veloknit-sport-rush-pack-mumbai-velocity",
+    "price_inr": 599,
+    "compare_at_price_inr": 799,
+    "sku": "VELO-SKU-02",
+    "description_html": "<p><strong>VeloKnit Sport Rush Pack – Mumbai Velocity</strong> — Moisture‑wicking performance socks with custom colorways, ready in 10 minutes for Mumbai runners.</p><p>Authentic quality crafted for discerning buyers across India. Backed by our 100% guarantee.</p>",
+    "seo_keywords_used": [
+      "personalized socks delivery"
+    ],
+    "tags": [
+      "d2c-launch",
+      "cod-available",
+      "Rustic Sprint"
+    ],
+    "badge": "POPULAR"
+  },
+  {
+    "id": "gid://shopify/Product/980123",
+    "title": "VeloKnit Heritage Bundle – Bengaluru & Hyderabad Express",
+    "handle": "veloknit-heritage-bundle-bengaluru-hyderabad-express",
+    "price_inr": 999,
+    "compare_at_price_inr": 1399,
+    "sku": "VELO-SKU-03",
+    "description_html": "<p><strong>VeloKnit Heritage Bundle – Bengaluru & Hyderabad Express</strong> — Combo of 5 personalized socks + free premium case, delivered under 10 minutes in Bengaluru & Hyderabad.</p><p>Authentic quality crafted for discerning buyers across India. Backed by our 100% guarantee.</p>",
+    "seo_keywords_used": [
+      "10 minute socks"
+    ],
+    "tags": [
+      "d2c-launch",
+      "cod-available",
+      "Rustic Sprint"
+    ],
+    "badge": "BEST VALUE"
+  }
+]

@@ -1,0 +1,277 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import { Agent } from '../core.js';
+import {
+  AdsStrategy,
+  BrandResearchReport,
+  Clarifications,
+  DomainsMemory,
+  IndiaGTMPlan,
+  LaunchBible,
+  Milestone,
+  SEOGEOPlan,
+  ShopifyPackage,
+  VisualMemory,
+} from '../memory/schema.js';
+import { readMem0, writeMem0 } from '../tools/mem0Tools.js';
+import { persistDeliverablesToDisk } from '../tools/deliverables.js';
+import { mem0 } from '../memory/mem0.js';
+
+export const reportAgent = new Agent({
+  id: '08_report',
+  name: 'Launch Report Agent',
+  instructions: `Reads everything from Mem0. Compiles a single Brand Launch Bible: brand overview, visual identity, domain recommendation, GTM plan, Shopify setup guide, ad strategy, SEO/GEO plan, and a 90-day milestone calendar. Outputs as a formatted markdown document and structured JSON.`,
+  model: { provider: 'ANTHROPIC', name: 'claude-sonnet-4-5' },
+  tools: { readMem0, writeMem0 },
+});
+
+export async function executeReportAgent(namespace: string) {
+  const start = Date.now();
+  const idea = (await readMem0.execute({
+    context: { namespace, key: 'idea', agent: '08_report' },
+  })) as { raw: string; category: string };
+
+  const research = (await readMem0.execute({
+    context: { namespace, key: 'research', agent: '08_report' },
+  })) as BrandResearchReport;
+
+  const visual = (await readMem0.execute({
+    context: { namespace, key: 'visual', agent: '08_report' },
+  })) as VisualMemory;
+
+  const domains = (await readMem0.execute({
+    context: { namespace, key: 'domains', agent: '08_report' },
+  })) as DomainsMemory;
+
+  const gtm = (await readMem0.execute({
+    context: { namespace, key: 'gtm', agent: '08_report' },
+  })) as IndiaGTMPlan;
+
+  const shopify = (await readMem0.execute({
+    context: { namespace, key: 'shopify', agent: '08_report' },
+  })) as ShopifyPackage;
+
+  const ads = (await readMem0.execute({
+    context: { namespace, key: 'ads', agent: '08_report' },
+  })) as AdsStrategy;
+
+  const seo = (await readMem0.execute({
+    context: { namespace, key: 'seo', agent: '08_report' },
+  })) as SEOGEOPlan;
+
+  const clarifications = (await readMem0.execute({
+    context: { namespace, key: 'clarifications', agent: '08_report' },
+  })) as Clarifications | undefined;
+
+  const selectedConcept = visual.logo_concepts[visual.chosen_concept] || visual.logo_concepts[0];
+  const primaryDomainObj = domains.top5.find(d => d.domain === domains.recommended) || domains.top5[0];
+
+  const roadmap_90d: Milestone[] = [
+    {
+      window: 'Days 01 – 14 (Foundation & Storefront)',
+      owner_agent: '03 Domain + 05 Shopify Agent',
+      title: `Register ${domains.recommended} & Deploy Shopify Dawn AST Patch`,
+      actions: [
+        `Register ${domains.recommended} (₹${primaryDomainObj?.price_inr_yr || 799}/yr) and configure SSL + DNS.`,
+        `Import /shopify/theme-settings.json with locked palette (${visual.palette.join(', ')}).`,
+        `Publish the 3 initial SKUs (${shopify.products.map(p => p.title).join(', ')}) with 1-Tap UPI & COD.`,
+      ],
+      kpi: 'Store LCP < 1.2s · Checkout UPI Success Rate > 94%',
+    },
+    {
+      window: 'Days 15 – 30 (India GTM & Creative Testing)',
+      owner_agent: '04 India GTM + 06 Perf Ads Agent',
+      title: `Seed ${gtm.launch_cities.slice(0, 2).join(' & ')} Hubs + Launch ₹500/day Reel Tests`,
+      actions: [
+        `Execute Week-1 dark-store & campus seeding in ${gtm.launch_cities.slice(0, 2).join(' & ')}.`,
+        `Launch Meta Reel Creative Hooks #1–#3 at ₹500/day pacing.`,
+        `Onboard 30 campus nano-influencers and activate WhatsApp instant delivery alerts.`,
+      ],
+      kpi: 'Thumb-Stop CTR > 2.2% · Initial CAC < ₹185',
+    },
+    {
+      window: 'Days 31 – 60 (GEO Citation & City Expansion)',
+      owner_agent: '07 SEO/GEO + 04 India GTM Agent',
+      title: 'Publish 5 GEO AI-Citation Pages & Expand to Tier-1 Cluster',
+      actions: [
+        'Publish all 5 JSON-LD FAQPage & Product benchmark articles to capture ChatGPT & Perplexity citations.',
+        `Expand express delivery coverage to ${gtm.launch_cities.slice(2).join(' & ') || 'Pune & Hyderabad'}.`,
+        'Scale winning Meta ad sets to ₹1,000/day + activate Google Exact Match conquesting.',
+      ],
+      kpi: 'Top-3 Citation in Perplexity/AI Overviews · ROAS > 2.4x',
+    },
+    {
+      window: 'Days 61 – 90 (Scale & Repeat Flywheel)',
+      owner_agent: '06 Perf Ads + 08 Report Agent',
+      title: 'Scale Pacing to ₹2,000/day & Automate WhatsApp Restock Drops',
+      actions: [
+        'Scale 1% UPI-buyer lookalike audiences to ₹2,000/day.',
+        'Run Friday limited colorway drops via WhatsApp broadcast list.',
+        'Introduce high-AOV 5-Pack Corporate & Festival Gift Bundles.',
+      ],
+      kpi: '28% 45-Day Repeat Order Rate · Blended ROAS 3.2x',
+    },
+  ];
+
+  const markdown_document = `# ${visual.brand_name} — Official Brand Launch Bible
+> **Generated by OpenClaw Multi-Agent Engine (Mastra + Mem0 Shared Memory)**
+> - **Founder Thesis:** "${idea.raw}"
+> - **Category:** ${idea.category}
+> - **Recommended Domain:** \`${domains.recommended}\` (Available · ₹${primaryDomainObj?.price_inr_yr || 799}/yr)
+> - **Locked Brand Palette:** \`${visual.palette.join(' · ')}\` (${visual.font_pairing})
+
+---
+
+## 01. Market Intelligence & Whitespace
+- **India Addressable Market (TAM):** ${research.market_size_inr}
+- **Strategic Whitespace:** ${research.whitespace}
+${research.positioning_wedge ? `- **Positioning Wedge (From Competitor Complaints):** ${research.positioning_wedge}` : ''}
+- **Consumer Insight:** ${research.india_insight}
+- **Channel Verdict:** ${research.channel_verdict ? `${research.channel_verdict.primary_channel} (${research.channel_verdict.recommended_split}) — ${research.channel_verdict.reasoning}` : 'D2C Shopify First'}
+${research.compliance_profile ? `- **India Compliance & Trademark:** ${research.compliance_profile.trademark_class} · HSN ${research.compliance_profile.hsn_code_hint} · Required: ${research.compliance_profile.mandatory_registrations.join(', ')}` : ''}
+- **Primary Keywords:** ${research.keywords.primary.join(', ')}
+${clarifications?.strategy_warnings?.length ? `\n### Strategy Coherence Warnings\n${clarifications.strategy_warnings.map(w => `- **[${w.severity.toUpperCase()}]** ${w.conflict} *Fix:* ${w.recommendation}`).join('\n')}` : ''}
+
+### Competitor Landscape
+${research.competitors
+  .map(
+    c =>
+      `- **${c.name}** (${c.price_range_inr} | ${c.delivery_sla}): *Vulnerability:* ${c.vulnerability}`
+  )
+  .join('\n')}
+
+---
+
+## 02. Visual Identity (Nanobanana 2)
+- **Selected Direction:** ${selectedConcept.name} — *${selectedConcept.tagline}* (\`${visual.mood}\`)
+- **Color System:** Primary \`${visual.palette[0]}\` · Ink \`${visual.palette[1]}\` · Surface \`${visual.palette[2]}\`
+- **Typography:** ${visual.font_pairing}
+- **Rationale:** ${selectedConcept.rationale}
+
+---
+
+## 03. Verified Domain Shortlist (RDAP)
+${domains.top5
+  .map(
+    (d, i) =>
+      `${i + 1}. **${d.domain}** — ${d.available ? 'AVAILABLE' : 'TAKEN'} (₹${d.price_inr_yr}/yr · Score ${d.memorability_score}/100): ${d.reasoning}`
+  )
+  .join('\n')}
+
+---
+
+## 04. India Go-To-Market (GTM) Plan
+- **City Priority Order:** ${gtm.launch_cities.join(' → ')}
+${gtm.city_strategy_rationale ? `- **City Propensity Rationale:** ${gtm.city_strategy_rationale}` : ''}
+${gtm.cities_to_avoid?.length ? `- **Cities / Zones to Avoid Initially:** ${gtm.cities_to_avoid.join(' · ')}` : ''}
+- **Channel Split:** Instagram Reels (${gtm.channels.instagram}) · WhatsApp (${gtm.channels.whatsapp}) · Google Search (${gtm.channels.google})
+- **Influencer Strategy:** ${gtm.influencer_brief}
+
+### Top Instagram Reel Hooks
+${gtm.reel_ideas.slice(0, 5).map(r => `- ${r}`).join('\n')}
+
+---
+
+## 05. Shopify Storefront & Catalog (\`/shopify\` bundle)
+- **Theme Patch:** Shopify Dawn v15 (\`/shopify/theme-settings.json\`) wired with \`${visual.palette[0]}\`
+${shopify.unit_economics ? `- **Unit Economics Check:** ${shopify.unit_economics.verdict} (Est. Gross Margin ~${shopify.unit_economics.est_gross_margin_pct}% · Recommended Bundle AOV: ₹${shopify.unit_economics.recommended_bundle_aov_inr})` : ''}
+- **Initial SKUs:**
+${shopify.products.map(p => `  - **${p.title}** (\`${p.sku}\`) — **₹${p.price_inr}** (Compare at ₹${p.compare_at_price_inr})`).join('\n')}
+
+---
+
+## 06. Performance Ads & 30-Day Budget Pacing
+${ads.pacing_30_day_plan
+  .map(
+    p =>
+      `- **${p.phase} (${p.days}):** ₹${p.daily_budget_inr}/day (Total: ₹${p.total_phase_spend_inr}) — ${p.objective} (*Target: ${p.kpi_target}*)`
+  )
+  .join('\n')}
+
+---
+
+## 07. SEO & Generative Engine Optimization (GEO)
+${seo.geo_faqs
+  .slice(0, 3)
+  .map(f => `### Q: ${f.question}\n> ${f.answer_citation_block}`)
+  .join('\n\n')}
+
+---
+
+## 08. 90-Day Execution Roadmap
+${roadmap_90d
+  .map(
+    m =>
+      `### ${m.window} — ${m.title}\n- **Owner:** ${m.owner_agent}\n- **Target KPI:** ${m.kpi}\n${m.actions.map(a => `  - [ ] ${a}`).join('\n')}`
+  )
+  .join('\n\n')}
+`;
+
+  const b2bSellSheet = {
+    headline: `${visual.brand_name} — Retail & Quick-Commerce Partner Sheet`,
+    mrp_range_inr: `₹${shopify.products[0]?.price_inr || 349} – ₹${shopify.products[2]?.price_inr || 999}`,
+    retailer_margin_pct: '28% – 35% Margin on MRP',
+    moq_units: 50,
+    shelf_life_or_warranty: '18-Month Shelf Stability / Quality Guarantee',
+    pitch_bullets: [
+      `Clear Category Wedge: ${research.positioning_wedge || research.whitespace}`,
+      `High-Velocity Launch Hubs: ${gtm.launch_cities.slice(0, 3).join(', ')}`,
+      `Compliance Ready: ${research.compliance_profile?.trademark_class || 'D2C Trademark & GST Ready'}`,
+    ],
+  };
+
+  const bible: LaunchBible = {
+    brand: {
+      name: visual.brand_name,
+      tagline: selectedConcept.tagline,
+      category: idea.category,
+      raw_idea: idea.raw,
+      market_size_inr: research.market_size_inr,
+      whitespace: research.whitespace,
+    },
+    visual: {
+      logo_urls: visual.logo_concepts.map(c => c.image_url),
+      palette: visual.palette,
+      font_pairing: visual.font_pairing,
+      mood: visual.mood,
+    },
+    domain: {
+      recommended: domains.recommended,
+      price_inr_yr: primaryDomainObj?.price_inr_yr || 799,
+      alternatives: domains.top5.slice(1).map(d => d.domain),
+    },
+    gtm,
+    shopify_files: shopify,
+    ads,
+    seo_geo: seo,
+    roadmap_90d,
+    b2b_sell_sheet: b2bSellSheet,
+    markdown_document,
+  };
+
+  const durationMs = Date.now() - start;
+  await writeMem0.execute({
+    context: {
+      namespace,
+      key: 'bible',
+      agent: '08_report',
+      keysRead: ['idea', 'research', 'visual', 'domains', 'gtm', 'shopify', 'ads', 'seo'],
+      durationMs,
+      value: bible,
+    },
+  });
+
+  // Persist LaunchBible.md and LaunchBible.json to /output directory
+  try {
+    const outDir = path.resolve(process.cwd(), 'output');
+    fs.mkdirSync(outDir, { recursive: true });
+    fs.writeFileSync(path.join(outDir, 'LaunchBible.md'), markdown_document, 'utf-8');
+    fs.writeFileSync(path.join(outDir, 'LaunchBible.json'), JSON.stringify(bible, null, 2), 'utf-8');
+    persistDeliverablesToDisk(mem0.readSnapshot(namespace));
+  } catch {
+    // Ignore if disk write restricted
+  }
+
+  return { bible, durationMs };
+}
+

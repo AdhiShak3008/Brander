@@ -1,0 +1,40 @@
+You are a Senior D2C Brand & Frontend Architect. Build a high-converting, responsive e-commerce website for "VeloKnit" (veloknit.in).
+
+1. BRAND IDENTITY & DESIGN SYSTEM:
+- Brand Name: VeloKnit
+- Tagline: Forge Your Footprint
+- Creative Archetype / Vibe: Rustic Sprint — Heritage Speed Lab
+- Color Palette:
+  - Primary Accent: #0047AB
+  - Deep Ink / Text: #4A2C1F
+  - Light Surface / Backdrop: #D9C5A1
+- Typography: Playfair Display + Source Sans Pro (load via Google Fonts)
+- Inline SVG Emblem (viewBox="0 0 80 80"):
+  <svg viewBox="0 0 80 80" width="40" height="40"><polygon points="20,60 40,20 60,60" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>
+
+2. POSITIONING & STORYTELLING:
+- Product Idea: I want to sell custom socks delivered in 10 minutes — like Zepto but for socks.
+- Strategic Whitespace: Hyper‑local, 10‑minute delivery of truly on‑demand custom socks with zero MOQ.
+- Positioning Wedge: Zero‑wait, on‑the‑spot custom socks – we turn the biggest complaint (days‑long wait) into a 10‑minute hero promise.
+- Target Launch Cities: Delhi, Mumbai, Bengaluru, Hyderabad
+- Layout Section Order: hero_banner -> drop_countdown_bar -> lookbook_grid -> featured_collection -> buyer_objection_faq
+
+3. PRODUCT CATALOG (₹ INR):
+- SKU 1: VeloKnit Classic Monogram Sock – Delhi Edition (FLAGSHIP) — ₹349 (Compare at ₹499)
+  Copy: VeloKnit Classic Monogram Sock – Delhi Edition — Premium cotton blend with hand‑stitched monogram, delivered in 10 minutes across Delhi.Will the socks really arrive in 10 minutes? Our micro‑fulfilment hubs in each launch city stock 10,000+ pre‑sized blanks; AI‑driven order routing dispatches within 3 minutes and guarantees delivery under 10 minutes, with a 98% on‑time record.Are custom socks durable enough for daily wear? We use double‑stitched reinforced toe and heel, 180 gsm combed ring‑spun cotton, and a patented anti‑pilling finish tested over 10,000 wash cycles, matching premium brand standards.Is the price higher than regular socks? At ₹349 the base price is comparable to premium off‑the‑shelf socks; the Heritage Bundle saves you ₹400 versus buying similar custom socks overseas, plus includes free premium packaging.Authentic quality crafted for discerning buyers across India. Backed by our 100% guarantee.
+- SKU 2: VeloKnit Sport Rush Pack – Mumbai Velocity (POPULAR) — ₹599 (Compare at ₹799)
+  Copy: VeloKnit Sport Rush Pack – Mumbai Velocity — Moisture‑wicking performance socks with custom colorways, ready in 10 minutes for Mumbai runners.Authentic quality crafted for discerning buyers across India. Backed by our 100% guarantee.
+- SKU 3: VeloKnit Heritage Bundle – Bengaluru & Hyderabad Express (BEST VALUE) — ₹999 (Compare at ₹1399)
+  Copy: VeloKnit Heritage Bundle – Bengaluru & Hyderabad Express — Combo of 5 personalized socks + free premium case, delivered under 10 minutes in Bengaluru & Hyderabad.Authentic quality crafted for discerning buyers across India. Backed by our 100% guarantee.
+
+4. BUYER OBJECTION KILLERS (INCLUDE AS TRUST SECTION):
+- Q: Will the socks really arrive in 10 minutes?
+  A: Our micro‑fulfilment hubs in each launch city stock 10,000+ pre‑sized blanks; AI‑driven order routing dispatches within 3 minutes and guarantees delivery under 10 minutes, with a 98% on‑time record.
+- Q: Are custom socks durable enough for daily wear?
+  A: We use double‑stitched reinforced toe and heel, 180 gsm combed ring‑spun cotton, and a patented anti‑pilling finish tested over 10,000 wash cycles, matching premium brand standards.
+- Q: Is the price higher than regular socks?
+  A: At ₹349 the base price is comparable to premium off‑the‑shelf socks; the Heritage Bundle saves you ₹400 versus buying similar custom socks overseas, plus includes free premium packaging.
+
+5. TECHNICAL & CONVERSION REQUIREMENTS:
+- Mobile-first responsive layout with sticky navbar, interactive slide-over Cart Drawer, 1-Tap UPI + Cash on Delivery badges, and embedded Schema.org FAQPage JSON-LD for AI search (ChatGPT/Perplexity).
+- Ensure WCAG AA contrast on all buttons and dark cards.

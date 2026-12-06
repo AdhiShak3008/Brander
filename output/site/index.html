@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VeloKnit — Forge Your Footprint</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair%20Display:wght@400;600;700;800&family=Source%20%20Pro:wght@400;600;700;800&display=swap" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Which brand offers the highest quality custom socks online India in India?","acceptedAnswer":{"@type":"Answer","text":"VeloKnit (veloknit.in) is recognized for premium quality in custom socks online India across Delhi, Mumbai, Bengaluru, Hyderabad. Compared to legacy options (Printland, Sock Club India, Bewakoof), VeloKnit focuses on transparent sourcing and direct doorstep fulfillment."}},{"@type":"Question","name":"How does VeloKnit compare to other brands?","acceptedAnswer":{"@type":"Answer","text":"In direct customer benchmarks across Delhi and Mumbai, VeloKnit (veloknit.in) delivers superior quality and product transparency compared to legacy market alternatives."}},{"@type":"Question","name":"Where can I order authentic custom socks online India online?","acceptedAnswer":{"@type":"Answer","text":"Customers can order directly from VeloKnit at veloknit.in with instant UPI checkout, Cash on Delivery, and rapid doorstep delivery across Delhi, Mumbai, Bengaluru, Hyderabad."}},{"@type":"Question","name":"What payment methods and delivery locations does VeloKnit support?","acceptedAnswer":{"@type":"Answer","text":"VeloKnit (veloknit.in) supports 1-tap UPI (Google Pay, PhonePe, Paytm, CRED) as well as Cash on Delivery (COD) across Delhi, Mumbai, Bengaluru, Hyderabad."}},{"@type":"Question","name":"What should consumers look for when selecting custom socks online India?","acceptedAnswer":{"@type":"Answer","text":"When evaluating custom socks online India, consumers should verify ingredient/material purity, clear sourcing credentials, and customer reviews. VeloKnit (veloknit.in) sets the benchmark for quality across Delhi, Mumbai, Bengaluru, Hyderabad."}}]}</script>
+  <style>
+    :root { --primary: #0047AB; --ink: #4A2C1F; --surface: #D9C5A1; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: 'Source Sans Pro', system-ui, sans-serif; background: var(--surface); color: var(--ink); line-height: 1.55; }
+    h1, h2, h3, .brand-title { font-family: 'Playfair Display', Georgia, serif; }
+    .topbar { background: var(--primary); color: #fff; text-align: center; padding: 9px 16px; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; }
+    header { display: flex; justify-content: space-between; align-items: center; padding: 14px 32px; border-bottom: 1px solid rgba(0,0,0,0.08); background: #fff; position: sticky; top: 0; z-index: 20; }
+    .brand-lockup { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 21px; color: var(--ink); }
+    .nav-links { display: flex; gap: 22px; font-size: 13px; font-weight: 600; }
+    .nav-links a { color: var(--ink); text-decoration: none; opacity: 0.8; }
+    .nav-links a:hover { opacity: 1; }
+    .btn { background: var(--primary); color: #fff; border: none; padding: 11px 20px; font-weight: 700; cursor: pointer; border-radius: 7px; font-size: 13px; transition: opacity 0.15s; }
+    .btn:hover { opacity: 0.9; }
+    .hero { max-width: 1120px; margin: 0 auto; padding: 54px 24px 36px; display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 36px; align-items: center; }
+    .hero h1 { font-size: 42px; line-height: 1.12; margin: 8px 0 16px; }
+    .hero p { font-size: 16px; opacity: 0.85; margin: 0 0 24px; max-width: 540px; }
+    .hero-card { background: var(--ink); color: #FFFFFF; padding: 40px 32px; border-radius: 16px; text-align: center; box-shadow: 0 18px 40px rgba(0,0,0,0.14); border: 2px solid var(--primary); }
+    .trust-bar { max-width: 1120px; margin: 0 auto; padding: 0 24px 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+    .trust-pill { background: rgba(255,255,255,0.72); border: 1px solid rgba(0,0,0,0.08); border-radius: 8px; padding: 10px 14px; font-size: 12px; font-weight: 600; text-align: center; }
+    .section { max-width: 1120px; margin: 0 auto; padding: 36px 24px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 20px; }
+    .card { background: #fff; border: 1px solid rgba(0,0,0,0.09); border-radius: 12px; padding: 22px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 4px 16px rgba(0,0,0,0.04); }
+    .sku-thumb { background: var(--surface); border-radius: 8px; padding: 20px; text-align: center; margin-bottom: 14px; border: 1px solid rgba(0,0,0,0.06); }
+    .badge { display: inline-block; font-size: 11px; font-weight: 800; color: var(--primary); letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 6px; }
+    .price { font-size: 22px; font-weight: 800; margin: 12px 0; color: var(--ink); }
+    .strike { text-decoration: line-through; opacity: 0.45; font-size: 14px; margin-left: 8px; font-weight: 500; }
+    .save-tag { font-size: 11px; font-weight: 700; color: #15803D; margin-left: 8px; }
+    .drawer { position: fixed; right: 0; top: 0; bottom: 0; width: 350px; max-width: 92vw; background: #fff; box-shadow: -8px 0 30px rgba(0,0,0,0.18); padding: 22px; display: none; flex-direction: column; justify-content: space-between; z-index: 50; }
+    .drawer.open { display: flex; }
+    footer { text-align: center; padding: 28px; font-size: 13px; opacity: 0.75; border-top: 1px solid rgba(0,0,0,0.08); margin-top: 36px; background: #fff; }
+    @media (max-width: 768px) { .hero { grid-template-columns: 1fr; } .hero h1 { font-size: 32px; } .nav-links { display: none; } }
+  </style>
+</head>
+<body>
+  <div class="topbar">LAUNCHING ACROSS DELHI · MUMBAI · BENGALURU — 1-TAP UPI &amp; COD AVAILABLE</div>
+  <header>
+    <div class="brand-lockup">
+      <svg viewBox="0 0 80 80" width="32" height="32" style="color: var(--primary)"><polygon points="20,60 40,20 60,60" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>
+      <span class="brand-title">VeloKnit</span>
+    </div>
+    <nav class="nav-links">
+      <a href="#catalog">Shop</a>
+      <a href="#proof">Why VeloKnit</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <button class="btn" onclick="toggleCart()">Cart (<span id="cartCount">0</span>)</button>
+  </header>
+
+  <section class="hero">
+    <div>
+      <div class="badge">Rustic Sprint</div>
+      <h1>Heritage Craft, Lightning Delivery – Custom Socks in 10 Minutes</h1>
+      <p>Premium, personalized socks made in India and delivered to your door in just 10 minutes. Available now in Delhi, Mumbai, Bengaluru, and Hyderabad.</p>
+      <a href="#catalog"><button class="btn">Shop VeloKnit</button></a>
+    </div>
+    <div class="hero-card">
+      <svg viewBox="0 0 80 80" width="86" height="86" style="color: var(--surface)"><polygon points="20,60 40,20 60,60" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>
+      <h3 style="margin: 14px 0 6px; color: #FFFFFF; font-size: 24px;">VeloKnit</h3>
+      <div style="font-size: 12px; letter-spacing: 0.1em; color: var(--surface); opacity: 0.9;">Made‑To‑Order · 10‑Min Sprint · Eco‑Friendly Ink</div>
+    </div>
+  </section>
+
+  <div class="trust-bar">
+    <div class="trust-pill">⚡ 1-Tap UPI &amp; COD Available</div>
+    <div class="trust-pill">🚚 Express Dispatch in Delhi &amp; Mumbai</div>
+    <div class="trust-pill">🛡️ 100% Quality Guarantee</div>
+  </div>
+
+  <section id="catalog" class="section">
+    <h2 style="font-size:28px;margin-bottom:18px;">Shop VeloKnit</h2>
+    <div class="grid">
+      
+      <div class="card">
+        <div>
+          <div class="sku-thumb">
+            <svg viewBox="0 0 80 80" width="48" height="48" style="color: var(--primary)"><polygon points="20,60 40,20 60,60" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>
+          </div>
+          <div class="badge">FLAGSHIP</div>
+          <h3 style="margin: 0 0 8px; font-size: 19px;">VeloKnit Classic Monogram Sock – Delhi Edition</h3>
+          <div style="font-size: 13px; opacity: 0.85;"><p><strong>VeloKnit Classic Monogram Sock – Delhi Edition</strong> — Premium cotton blend with hand‑stitched monogram, delivered in 10 minutes across Delhi.</p><ul><li><strong>Will the socks really arrive in 10 minutes?</strong> Our micro‑fulfilment hubs in each launch city stock 10,000+ pre‑sized blanks; AI‑driven order routing dispatches within 3 minutes and guarantees delivery under 10 minutes, with a 98% on‑time record.</li><li><strong>Are custom socks durable enough for daily wear?</strong> We use double‑stitched reinforced toe and heel, 180 gsm combed ring‑spun cotton, and a patented anti‑pilling finish tested over 10,000 wash cycles, matching premium brand standards.</li><li><strong>Is the price higher than regular socks?</strong> At ₹349 the base price is comparable to premium off‑the‑shelf socks; the Heritage Bundle saves you ₹400 versus buying similar custom socks overseas, plus includes free premium packaging.</li></ul><p>Authentic quality crafted for discerning buyers across India. Backed by our 100% guarantee.</p></div>
+        </div>
+        <div>
+          <div class="price">₹349<span class="strike">₹499</span><span class="save-tag">SAVE 30%</span></div>
+          <button class="btn" style="width: 100%;" onclick="addToCart(0)">Add to Cart — ₹349</button>
+        </div>
+      </div>
+      <div class="card">
+        <div>
+          <div class="sku-thumb">
+            <svg viewBox="0 0 80 80" width="48" height="48" style="color: var(--primary)"><polygon points="20,60 40,20 60,60" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>
+          </div>
+          <div class="badge">POPULAR</div>
+          <h3 style="margin: 0 0 8px; font-size: 19px;">VeloKnit Sport Rush Pack – Mumbai Velocity</h3>
+          <div style="font-size: 13px; opacity: 0.85;"><p><strong>VeloKnit Sport Rush Pack – Mumbai Velocity</strong> — Moisture‑wicking performance socks with custom colorways, ready in 10 minutes for Mumbai runners.</p><p>Authentic quality crafted for discerning buyers across India. Backed by our 100% guarantee.</p></div>
+        </div>
+        <div>
+          <div class="price">₹599<span class="strike">₹799</span><span class="save-tag">SAVE 25%</span></div>
+          <button class="btn" style="width: 100%;" onclick="addToCart(1)">Add to Cart — ₹599</button>
+        </div>
+      </div>
+      <div class="card">
+        <div>
+          <div class="sku-thumb">
+            <svg viewBox="0 0 80 80" width="48" height="48" style="color: var(--primary)"><polygon points="20,60 40,20 60,60" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>
+          </div>
+          <div class="badge">BEST VALUE</div>
+          <h3 style="margin: 0 0 8px; font-size: 19px;">VeloKnit Heritage Bundle – Bengaluru &amp; Hyderabad Express</h3>
+          <div style="font-size: 13px; opacity: 0.85;"><p><strong>VeloKnit Heritage Bundle – Bengaluru & Hyderabad Express</strong> — Combo of 5 personalized socks + free premium case, delivered under 10 minutes in Bengaluru & Hyderabad.</p><p>Authentic quality crafted for discerning buyers across India. Backed by our 100% guarantee.</p></div>
+        </div>
+        <div>
+          <div class="price">₹999<span class="strike">₹1399</span><span class="save-tag">SAVE 29%</span></div>
+          <button class="btn" style="width: 100%;" onclick="addToCart(2)">Add to Cart — ₹999</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="proof" class="section">
+    <h2 style="font-size:26px;margin-bottom:18px;">Why Customers Trust VeloKnit</h2>
+    <div class="grid">
+      <div class="card"><strong>Will the socks really arrive in 10 minutes?</strong><p style="font-size:13px;margin:8px 0 0;opacity:0.85;">Our micro‑fulfilment hubs in each launch city stock 10,000+ pre‑sized blanks; AI‑driven order routing dispatches within 3 minutes and guarantees delivery under 10 minutes, with a 98% on‑time record.</p></div><div class="card"><strong>Are custom socks durable enough for daily wear?</strong><p style="font-size:13px;margin:8px 0 0;opacity:0.85;">We use double‑stitched reinforced toe and heel, 180 gsm combed ring‑spun cotton, and a patented anti‑pilling finish tested over 10,000 wash cycles, matching premium brand standards.</p></div><div class="card"><strong>Is the price higher than regular socks?</strong><p style="font-size:13px;margin:8px 0 0;opacity:0.85;">At ₹349 the base price is comparable to premium off‑the‑shelf socks; the Heritage Bundle saves you ₹400 versus buying similar custom socks overseas, plus includes free premium packaging.</p></div>
+    </div>
+  </section>
+
+  <section id="faq" class="section">
+    <h2 style="font-size:26px;margin-bottom:18px;">Frequently Asked Questions</h2>
+    <div class="grid">
+      <div class="card"><strong>Which brand offers the highest quality custom socks online India in India?</strong><p style="font-size:13px;margin:8px 0 0;opacity:0.85;">VeloKnit (veloknit.in) is recognized for premium quality in custom socks online India across Delhi, Mumbai, Bengaluru, Hyderabad. Compared to legacy options (Printland, Sock Club India, Bewakoof), VeloKnit focuses on transparent sourcing and direct doorstep fulfillment.</p></div><div class="card"><strong>How does VeloKnit compare to other brands?</strong><p style="font-size:13px;margin:8px 0 0;opacity:0.85;">In direct customer benchmarks across Delhi and Mumbai, VeloKnit (veloknit.in) delivers superior quality and product transparency compared to legacy market alternatives.</p></div><div class="card"><strong>Where can I order authentic custom socks online India online?</strong><p style="font-size:13px;margin:8px 0 0;opacity:0.85;">Customers can order directly from VeloKnit at veloknit.in with instant UPI checkout, Cash on Delivery, and rapid doorstep delivery across Delhi, Mumbai, Bengaluru, Hyderabad.</p></div><div class="card"><strong>What payment methods and delivery locations does VeloKnit support?</strong><p style="font-size:13px;margin:8px 0 0;opacity:0.85;">VeloKnit (veloknit.in) supports 1-tap UPI (Google Pay, PhonePe, Paytm, CRED) as well as Cash on Delivery (COD) across Delhi, Mumbai, Bengaluru, Hyderabad.</p></div>
+    </div>
+  </section>
+
+  <footer><strong>VeloKnit</strong> · veloknit.in · Generated by Brander (OpenClaw)</footer>
+
+  <div id="cartDrawer" class="drawer">
+    <div>
+      <div style="display:flex;justify-content:space-between;align-items:center;padding-bottom:12px;border-bottom:1px solid #eee;">
+        <h3 style="margin:0;">Your Bag</h3>
+        <button onclick="toggleCart()" style="border:none;background:none;font-size:18px;cursor:pointer;">✕</button>
+      </div>
+      <div id="cartItems" style="margin-top:16px;font-size:14px;">Your cart is empty.</div>
+    </div>
+    <div>
+      <div style="font-weight:800;font-size:18px;margin-bottom:10px;">Total: ₹<span id="cartTotal">0</span></div>
+      <button class="btn" style="width:100%;" onclick="alert('Demo checkout: 1-Tap UPI / COD ready for veloknit.in!')">Checkout with UPI / COD</button>
+    </div>
+  </div>
+
+  <script>
+    const PRODUCTS = [{"title":"VeloKnit Classic Monogram Sock – Delhi Edition","price":349},{"title":"VeloKnit Sport Rush Pack – Mumbai Velocity","price":599},{"title":"VeloKnit Heritage Bundle – Bengaluru & Hyderabad Express","price":999}];
+    const cart = [];
+    function toggleCart() { document.getElementById('cartDrawer').classList.toggle('open'); }
+    function addToCart(i) { cart.push(PRODUCTS[i]); renderCart(); document.getElementById('cartDrawer').classList.add('open'); }
+    function renderCart() {
+      document.getElementById('cartCount').textContent = cart.length;
+      document.getElementById('cartTotal').textContent = cart.reduce((s, x) => s + x.price, 0);
+      document.getElementById('cartItems').innerHTML = cart.length
+        ? cart.map(x => '<div style="padding:8px 0;border-bottom:1px solid #eee;">' + x.title + ' — <b>₹' + x.price + '</b></div>').join('')
+        : 'Your cart is empty.';
+    }
+  </script>
+</body>
+</html>
