@@ -1,4 +1,6 @@
+import fs from 'node:fs';
 import http from 'node:http';
+import path from 'node:path';
 import { URL } from 'node:url';
 import { applyConciergePatch, chatWithPhaseConcierge } from '../mastra/agents/concierge.js';
 import { buildWebsiteLlmPrompt, getCachedWebsiteHtml } from '../mastra/agents/website.js';
@@ -179,6 +181,19 @@ async function startServer() {
         });
         res.writeHead(200, { 'Content-Type': 'application/json' });
         res.end(JSON.stringify({ memory }));
+        return;
+      }
+
+      if (pathname.startsWith('/api/assets/logos/') && req.method === 'GET') {
+        const fileName = path.basename(pathname);
+        const filePath = path.resolve(process.cwd(), 'output', 'logos', fileName);
+        if (fs.existsSync(filePath)) {
+          res.writeHead(200, { 'Content-Type': 'image/png', 'Cache-Control': 'public, max-age=86400' });
+          res.end(fs.readFileSync(filePath));
+          return;
+        }
+        res.writeHead(404);
+        res.end('Logo image not found');
         return;
       }
 

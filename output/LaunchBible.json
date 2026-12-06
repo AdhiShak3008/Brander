@@ -1,71 +1,72 @@
 {
   "brand": {
-    "name": "VeloKnit",
-    "tagline": "Forge Your Footprint",
-    "category": "On-demand Custom Apparel",
-    "raw_idea": "I want to sell custom socks delivered in 10 minutes — like Zepto but for socks.",
-    "market_size_inr": "₹58.40 B (2025) – projected ₹138.25 B by 2035, CAGR ≈ 9 %",
-    "whitespace": "Hyper‑local, 10‑minute delivery of truly on‑demand custom socks with zero MOQ."
+    "name": "DSimply",
+    "tagline": "SIMPLIFY AND PERSONALIZE DSA",
+    "category": "EdTech Hardware – AI-Powered Learning Tablet",
+    "raw_idea": "a data structures and algorithms preparation device - a tablet cum notepad which you can use to learn and practice dsa with an inbuilt ai that guides you through the journey",
+    "market_size_inr": "₹5,200 Cr (India EdTech DSA prep TAM, CAGR ~30% FY24‑29)",
+    "whitespace": "A pen‑enabled tablet that delivers AI‑guided DSA lessons offline, eliminating internet‑latency pain points."
   },
   "visual": {
     "logo_urls": [
       "https://assets.openclaw.dev/nanobanana/concept-0.svg",
-      "https://assets.openclaw.dev/nanobanana/concept-1.svg",
-      "https://assets.openclaw.dev/nanobanana/concept-2.svg"
+      "/api/assets/logos/neuroleaf-1-mxc74jp8.png",
+      "https://assets.openclaw.dev/nanobanana/concept-2.svg",
+      "/api/assets/logos/dsimply-custom-mxc76u96.png"
     ],
     "palette": [
-      "#0047AB",
-      "#4A2C1F",
-      "#D9C5A1"
+      "#1100ff",
+      "#1c1a17",
+      "#f4f1ea"
     ],
-    "font_pairing": "Playfair Display + Source Sans Pro",
-    "mood": "Rustic Sprint"
+    "font_pairing": "Fraunces Serif + Space Mono",
+    "mood": "Founder Custom"
   },
   "domain": {
-    "recommended": "veloknit.in",
+    "recommended": "algopad.in",
     "price_inr_yr": 799,
     "alternatives": [
-      "sock-sprint.in",
-      "quick-sock.in",
-      "sockrush.com",
-      "zipsocks.co"
+      "codecanvas.com",
+      "byteboard.co",
+      "algomate.in",
+      "dsanexus.com"
     ]
   },
   "gtm": {
     "launch_cities": [
-      "Delhi",
-      "Mumbai",
       "Bengaluru",
+      "Mumbai",
+      "Delhi NCR",
       "Hyderabad"
     ],
-    "city_strategy_rationale": "Delhi (95/100): High disposable income, dense quick‑commerce dark‑store network | Mumbai (93/100): Fast‑paced lifestyle drives demand for instant fashion fixes | Bengaluru (90/100): Tech‑savvy crowd accustomed to same‑day deliveries",
+    "city_strategy_rationale": "Bengaluru (94/100): High concentration of tech talent and early‑adopter culture | Hyderabad (91/100): Large pool of engineering graduates and strong quick‑commerce hubs | Pune (89/100): Student‑friendly pricing power and many coaching institutes",
     "cities_to_avoid": [
-      "Tier‑3 & remote hill stations (e.g., Darjeeling, Shimla) — Sparse courier network, high delivery cost and RTO risk for 10‑minute promise"
+      "Tier‑3 interior towns (e.g., Gwalior, Jodhpur) — Low average order value, high RTO rates, limited high‑speed logistics partners"
     ],
     "seasonality_hooks": [
-      "Monsoon & Festive Gifting Spike: Bundle VeloKnit for Diwali/Festive hampers in Delhi.",
+      "Monsoon & Festive Gifting Spike: Bundle DSimply for Diwali/Festive hampers in Bengaluru.",
       "Payday Weekend Drops (1st–5th of month): Push 3-pack value offers via WhatsApp & Reels."
     ],
     "language_mix": "75% Clean English + 25% Relatable Hinglish Reel Hooks",
     "shot_list": [
-      "Shot 01 (Hero Flat-Lay): Place VeloKnit on textured stone/linen in morning window light — 4:5 vertical.",
+      "Shot 01 (Hero Flat-Lay): Place DSimply on textured stone/linen in morning window light — 4:5 vertical.",
       "Shot 02 (3-Sec Macro Hook): Close-up texture/pour/unboxing in natural light for Reel Hook #1.",
       "Shot 03 (Scale & Hand-Feel): Hold product in hand next to everyday object so buyers judge exact size.",
-      "Shot 04 (Proof & Label): Crisp close-up of ingredients/materials & \"Made‑To‑Order · 10‑Min Sprint · Eco‑Friendly Ink\" stamp.",
-      "Shot 05 (Unboxing POV): Overhead 5-second clip opening the VeloKnit box on a desk."
+      "Shot 04 (Proof & Label): Crisp close-up of ingredients/materials & \"FOUNDER EDITION · AUTHENTIC CRAFT\" stamp.",
+      "Shot 05 (Unboxing POV): Overhead 5-second clip opening the DSimply box on a desk."
     ],
     "dm_quick_replies": [
       {
         "question": "Is Cash on Delivery (COD) available?",
-        "reply": "Yes! COD is available in Delhi, Mumbai, Bengaluru. Or pay via UPI on veloknit.in for ₹50 instant off + priority dispatch!"
+        "reply": "Yes! COD is available in Bengaluru, Mumbai, Delhi NCR. Or pay via UPI on algopad.in for ₹50 instant off + priority dispatch!"
       },
       {
         "question": "How fast will my order arrive?",
-        "reply": "Orders dispatch within 24 hours and arrive in 1–3 days across Delhi & Mumbai."
+        "reply": "Orders dispatch within 24 hours and arrive in 1–3 days across Bengaluru & Mumbai."
       },
       {
         "question": "Is it safe / authentic?",
-        "reply": "100% — every batch of VeloKnit is quality-checked and backed by our hassle-free replacement guarantee."
+        "reply": "100% — every batch of DSimply is quality-checked and backed by our hassle-free replacement guarantee."
       },
       {
         "question": "What is your return/refund policy?",
@@ -75,19 +76,19 @@
     "retention_flows": [
       {
         "trigger": "Abandoned Cart (30 mins)",
-        "message": "Hey! Left your VeloKnit order behind? Complete with 1-tap UPI on veloknit.in for ₹50 off + priority dispatch."
+        "message": "Hey! Left your DSimply order behind? Complete with 1-tap UPI on algopad.in for ₹50 off + priority dispatch."
       },
       {
         "trigger": "Order Dispatched",
-        "message": "Your VeloKnit package is on the way! Track live here and reply anytime if you need help."
+        "message": "Your DSimply package is on the way! Track live here and reply anytime if you need help."
       },
       {
         "trigger": "Post-Delivery Review (Day 4)",
-        "message": "Hope you're loving VeloKnit! Reply with a quick 1-line review or photo to unlock 15% off your next refill."
+        "message": "Hope you're loving DSimply! Reply with a quick 1-line review or photo to unlock 15% off your next refill."
       },
       {
         "trigger": "Refill / Reorder Nudge (Day 28)",
-        "message": "Running low? Tap to reorder your VeloKnit favorite in 10 seconds with VIP early-supporter pricing."
+        "message": "Running low? Tap to reorder your DSimply favorite in 10 seconds with VIP early-supporter pricing."
       }
     ],
     "channels": {
@@ -96,30 +97,30 @@
       "google": "High-Intent Search & Local Pin-Code Discovery"
     },
     "reel_ideas": [
-      "Hook 01: \"Forge a pair in 10 minutes – the sprint‑crafted sock that feels like a campfire on your feet.\"",
-      "Hook 02: \"Side-by-side benchmark: Legacy options vs VeloKnit.\"",
-      "Hook 03: \"Blind reaction test with first-time customers in Delhi.\"",
-      "Hook 04: \"Behind the scenes: The craftsmanship and ingredient/material truth of VeloKnit.\"",
-      "Hook 05: \"Unboxing the VeloKnit signature package: What arrives at your doorstep.\"",
-      "Hook 06: \"3 signs you should upgrade to VeloKnit this month.\"",
-      "Hook 07: \"Founder story: Why traditional brands cut corners and why VeloKnit won't.\"",
+      "Hook 01: \"Built from scratch with DSimply: zero compromises, pure craft.\"",
+      "Hook 02: \"Side-by-side benchmark: Legacy options vs DSimply.\"",
+      "Hook 03: \"Blind reaction test with first-time customers in Bengaluru.\"",
+      "Hook 04: \"Behind the scenes: The craftsmanship and ingredient/material truth of DSimply.\"",
+      "Hook 05: \"Unboxing the DSimply signature package: What arrives at your doorstep.\"",
+      "Hook 06: \"3 signs you should upgrade to DSimply this month.\"",
+      "Hook 07: \"Founder story: Why traditional brands cut corners and why DSimply won't.\"",
       "Hook 08: \"Customer spotlight: Real feedback from our first 100 orders.\"",
       "Hook 09: \"Packaging breakdown: Clean, sustainable, and crafted for perfection.\"",
-      "Hook 10: \"Exclusive launch offer for Delhi & Mumbai customers.\""
+      "Hook 10: \"Exclusive launch offer for Bengaluru & Mumbai customers.\""
     ],
     "whatsapp_broadcast_flow": [
-      "Broadcast 01: \"👋 Welcome to VeloKnit! Your launch access is live on veloknit.in.\"",
+      "Broadcast 01: \"👋 Welcome to DSimply! Your launch access is live on algopad.in.\"",
       "Broadcast 02: \"📦 Order update: Your package has been prepared with zero shortcuts.\"",
-      "Broadcast 03: \"💬 48-Hour check-in: How was your first experience with VeloKnit?\"",
+      "Broadcast 03: \"💬 48-Hour check-in: How was your first experience with DSimply?\"",
       "Broadcast 04: \"🎁 VIP perk: Claim your early-supporter refill/reorder pass.\""
     ],
-    "influencer_brief": "Partner with 25 nano/micro creators (5k-40k followers) in Delhi and Mumbai. Focus on authentic usage, raw honesty, and pointing viewers to veloknit.in.",
+    "influencer_brief": "Partner with 25 nano/micro creators (5k-40k followers) in Bengaluru and Mumbai. Focus on authentic usage, raw honesty, and pointing viewers to algopad.in.",
     "week1_checklist": [
-      "Launch announcement across all brand social handles in chosen palette (#0047AB)",
+      "Launch announcement across all brand social handles in chosen palette (#1100ff)",
       "Activate WhatsApp Business API automated greeting and catalog flow",
-      "Deploy initial 5 Instagram Reels matching \"Heritage Speed Lab\"",
-      "Dispatch creator sample kits across Delhi and Mumbai",
-      "Monitor initial organic conversions and customer reviews on veloknit.in"
+      "Deploy initial 5 Instagram Reels matching \"Founder Custom Direction\"",
+      "Dispatch creator sample kits across Bengaluru and Mumbai",
+      "Monitor initial organic conversions and customer reviews on algopad.in"
     ]
   },
   "shopify_files": {
@@ -128,13 +129,13 @@
       "version": "15.0.0",
       "current": {
         "colors_solid_button_labels": "#FFFFFF",
-        "colors_accent_1": "#0047AB",
-        "colors_accent_2": "#4A2C1F",
-        "colors_text": "#4A2C1F",
-        "colors_outline_button_labels": "#4A2C1F",
-        "colors_background_1": "#D9C5A1",
+        "colors_accent_1": "#1100ff",
+        "colors_accent_2": "#1c1a17",
+        "colors_text": "#1c1a17",
+        "colors_outline_button_labels": "#1c1a17",
+        "colors_background_1": "#f4f1ea",
         "colors_background_2": "#FFFFFF",
-        "type_header_font": "Playfair Display + Source Sans Pro",
+        "type_header_font": "Fraunces Serif + Space Mono",
         "type_body_font": "Space Mono",
         "badge_position": "bottom-left",
         "badge_corner_radius": 0
@@ -143,55 +144,55 @@
     "products": [
       {
         "id": "gid://shopify/Product/980121",
-        "title": "VeloKnit Classic Monogram Sock – Delhi Edition",
-        "handle": "veloknit-classic-monogram-sock-delhi-edition",
+        "title": "DSimply Core DSA Tablet",
+        "handle": "dsimply-core-dsa-tablet",
         "price_inr": 349,
         "compare_at_price_inr": 499,
-        "sku": "VELO-SKU-01",
-        "description_html": "<p><strong>VeloKnit Classic Monogram Sock – Delhi Edition</strong> — Premium cotton blend with hand‑stitched monogram, delivered in 10 minutes across Delhi.</p><ul><li><strong>Will the socks really arrive in 10 minutes?</strong> Our micro‑fulfilment hubs in each launch city stock 10,000+ pre‑sized blanks; AI‑driven order routing dispatches within 3 minutes and guarantees delivery under 10 minutes, with a 98% on‑time record.</li><li><strong>Are custom socks durable enough for daily wear?</strong> We use double‑stitched reinforced toe and heel, 180 gsm combed ring‑spun cotton, and a patented anti‑pilling finish tested over 10,000 wash cycles, matching premium brand standards.</li><li><strong>Is the price higher than regular socks?</strong> At ₹349 the base price is comparable to premium off‑the‑shelf socks; the Heritage Bundle saves you ₹400 versus buying similar custom socks overseas, plus includes free premium packaging.</li></ul><p>Authentic quality crafted for discerning buyers across India. Backed by our 100% guarantee.</p>",
+        "sku": "DSIM-SKU-01",
+        "description_html": "<p><strong>DSimply Core DSA Tablet</strong> — A lightweight tablet with integrated notepad and AI tutor for daily DSA drills.</p><ul><li><strong>I need internet to use AI guidance.</strong> Our AI runs locally on the device; all tutorials, problem sets, and code analysis are stored offline, so you can practice anywhere without Wi‑Fi.</li><li><strong>A tablet might not replace a laptop for coding.</strong> The device includes a full‑keyboard attachment and supports cloud sync, letting you write, compile, and test code just like on a laptop, with the added benefit of AI hints.</li><li><strong>Will the AI stay updated with the latest interview patterns?</strong> We release quarterly OTA updates that refresh the problem database and AI strategies, ensuring you always train on current DSA trends.</li></ul><p>Authentic quality crafted for discerning buyers across India. Backed by our 100% guarantee.</p>",
         "seo_keywords_used": [
-          "custom socks online India"
+          "DSA tablet"
         ],
         "tags": [
           "d2c-launch",
           "cod-available",
-          "Rustic Sprint"
+          "Founder Custom"
         ],
         "badge": "FLAGSHIP"
       },
       {
         "id": "gid://shopify/Product/980122",
-        "title": "VeloKnit Sport Rush Pack – Mumbai Velocity",
-        "handle": "veloknit-sport-rush-pack-mumbai-velocity",
+        "title": "DSimply Pro AI Coding Practice Device",
+        "handle": "dsimply-pro-ai-coding-practice-device",
         "price_inr": 599,
         "compare_at_price_inr": 799,
-        "sku": "VELO-SKU-02",
-        "description_html": "<p><strong>VeloKnit Sport Rush Pack – Mumbai Velocity</strong> — Moisture‑wicking performance socks with custom colorways, ready in 10 minutes for Mumbai runners.</p><p>Authentic quality crafted for discerning buyers across India. Backed by our 100% guarantee.</p>",
+        "sku": "DSIM-SKU-02",
+        "description_html": "<p><strong>DSimply Pro AI Coding Practice Device</strong> — Enhanced processor and expanded problem library, plus voice‑guided code walkthroughs.</p><p>Authentic quality crafted for discerning buyers across India. Backed by our 100% guarantee.</p>",
         "seo_keywords_used": [
-          "personalized socks delivery"
+          "AI coding practice device"
         ],
         "tags": [
           "d2c-launch",
           "cod-available",
-          "Rustic Sprint"
+          "Founder Custom"
         ],
         "badge": "POPULAR"
       },
       {
         "id": "gid://shopify/Product/980123",
-        "title": "VeloKnit Heritage Bundle – Bengaluru & Hyderabad Express",
-        "handle": "veloknit-heritage-bundle-bengaluru-hyderabad-express",
+        "title": "DSimply Ultimate Bundle – Tablet + Pro + 6‑Month AI Mentor",
+        "handle": "dsimply-ultimate-bundle-tablet-pro-6-month-ai-mentor",
         "price_inr": 999,
         "compare_at_price_inr": 1399,
-        "sku": "VELO-SKU-03",
-        "description_html": "<p><strong>VeloKnit Heritage Bundle – Bengaluru & Hyderabad Express</strong> — Combo of 5 personalized socks + free premium case, delivered under 10 minutes in Bengaluru & Hyderabad.</p><p>Authentic quality crafted for discerning buyers across India. Backed by our 100% guarantee.</p>",
+        "sku": "DSIM-SKU-03",
+        "description_html": "<p><strong>DSimply Ultimate Bundle – Tablet + Pro + 6‑Month AI Mentor</strong> — All‑in‑one combo with premium accessories and personalized AI mentorship for rapid DSA mastery.</p><p>Authentic quality crafted for discerning buyers across India. Backed by our 100% guarantee.</p>",
         "seo_keywords_used": [
-          "10 minute socks"
+          "offline DSA learning tablet"
         ],
         "tags": [
           "d2c-launch",
           "cod-available",
-          "Rustic Sprint"
+          "Founder Custom"
         ],
         "badge": "BEST VALUE"
       }
@@ -199,53 +200,53 @@
     "homepage_sections": {
       "layout_strategy": [
         "hero_banner",
-        "drop_countdown_bar",
-        "lookbook_grid",
         "featured_collection",
-        "buyer_objection_faq"
+        "value_bundle_upsell",
+        "buyer_objection_faq",
+        "express_delivery_trust"
       ],
       "announcement_bar": {
         "enabled": true,
-        "text": "🚀 VELOKNIT IS NOW LIVE — INTRODUCTORY ORDERS SHIP FREE",
-        "bg_color": "#0047AB",
+        "text": "🚀 DSIMPLY IS NOW LIVE — INTRODUCTORY ORDERS SHIP FREE",
+        "bg_color": "#1100ff",
         "text_color": "#FFFFFF"
       },
       "hero_banner": {
-        "headline": "Heritage Craft, Lightning Delivery – Custom Socks in 10 Minutes",
-        "subheadline": "Premium, personalized socks made in India and delivered to your door in just 10 minutes. Available now in Delhi, Mumbai, Bengaluru, and Hyderabad.",
-        "cta_primary_text": "Shop Now from ₹349",
-        "cta_primary_link": "/products/veloknit-classic-monogram-sock-delhi-edition",
+        "headline": "Your Personal AI‑Powered DSA Tablet, Built by the Founder",
+        "subheadline": "Master data structures and algorithms offline with a sleek tablet‑notepad that guides you step‑by‑step. Launching now in Bengaluru, Mumbai, Delhi NCR & Hyderabad.",
+        "cta_primary_text": "Start Learning from ₹349",
+        "cta_primary_link": "/products/dsimply-core-dsa-tablet",
         "background_style": "retro_architectural_grid"
       },
       "featured_collection": {
-        "title": "Curated VeloKnit Lineup",
+        "title": "Curated DSimply Lineup",
         "collection_id": "coll-launch-01",
         "products_to_show": 3
       }
     },
     "collections": [
       {
-        "title": "VeloKnit Signature Series",
+        "title": "DSimply Signature Series",
         "handle": "signature-series",
-        "description": "Curated VeloKnit collection featuring our core product lineup.",
+        "description": "Curated DSimply collection featuring our core product lineup.",
         "product_handles": [
-          "veloknit-classic-monogram-sock-delhi-edition",
-          "veloknit-sport-rush-pack-mumbai-velocity",
-          "veloknit-heritage-bundle-bengaluru-hyderabad-express"
+          "dsimply-core-dsa-tablet",
+          "dsimply-pro-ai-coding-practice-device",
+          "dsimply-ultimate-bundle-tablet-pro-6-month-ai-mentor"
         ]
       }
     ],
     "compounding_proof": {
       "inherited_palette": [
-        "#0047AB",
-        "#4A2C1F",
-        "#D9C5A1"
+        "#1100ff",
+        "#1c1a17",
+        "#f4f1ea"
       ],
-      "inherited_brand_name": "VeloKnit",
+      "inherited_brand_name": "DSimply",
       "inherited_keywords": [
-        "custom socks online India",
-        "personalized socks delivery",
-        "10 minute socks"
+        "DSA tablet",
+        "AI coding practice device",
+        "offline DSA learning tablet"
       ]
     },
     "unit_economics": {
@@ -257,35 +258,35 @@
     },
     "buyer_objections": [
       {
-        "objection": "Will the socks really arrive in 10 minutes?",
-        "proof_answer": "Our micro‑fulfilment hubs in each launch city stock 10,000+ pre‑sized blanks; AI‑driven order routing dispatches within 3 minutes and guarantees delivery under 10 minutes, with a 98% on‑time record."
+        "objection": "I need internet to use AI guidance.",
+        "proof_answer": "Our AI runs locally on the device; all tutorials, problem sets, and code analysis are stored offline, so you can practice anywhere without Wi‑Fi."
       },
       {
-        "objection": "Are custom socks durable enough for daily wear?",
-        "proof_answer": "We use double‑stitched reinforced toe and heel, 180 gsm combed ring‑spun cotton, and a patented anti‑pilling finish tested over 10,000 wash cycles, matching premium brand standards."
+        "objection": "A tablet might not replace a laptop for coding.",
+        "proof_answer": "The device includes a full‑keyboard attachment and supports cloud sync, letting you write, compile, and test code just like on a laptop, with the added benefit of AI hints."
       },
       {
-        "objection": "Is the price higher than regular socks?",
-        "proof_answer": "At ₹349 the base price is comparable to premium off‑the‑shelf socks; the Heritage Bundle saves you ₹400 versus buying similar custom socks overseas, plus includes free premium packaging."
+        "objection": "Will the AI stay updated with the latest interview patterns?",
+        "proof_answer": "We release quarterly OTA updates that refresh the problem database and AI strategies, ensuring you always train on current DSA trends."
       }
     ]
   },
   "ads": {
-    "channel_strategy_note": "QUICK_COMMERCE (70% Quick‑Commerce (Zepto, Swiggy Instamart) · 20% D2C Shopify store · 10% WhatsApp direct orders) — Ticket size (₹300‑₹800) suits ultra‑fast delivery, while a D2C site captures brand‑loyal repeat buyers.",
+    "channel_strategy_note": "OMNICHANNEL (55% Shopify D2C · 30% Quick‑Commerce (Swiggy Instamart, Blinkit) · 15% Marketplace (Amazon, Flipkart)) — Ticket size (~₹12k) suits direct D2C for margin, while quick‑commerce captures impulse campus buyers needing fast delivery.",
     "meta_ads": [
       {
         "id": "meta-ad-01",
         "format": "Reel",
-        "hook": "Forge a pair in 10 minutes – the sprint‑crafted sock that feels like a campfire on your feet.",
-        "body": "Meet VeloKnit (veloknit.in). Engineered with uncompromised quality, delivered straight to your door across Delhi & Mumbai.",
-        "cta": "Explore on veloknit.in",
-        "visual_direction": "High-definition product spotlight with #0047AB background and \"Made‑To‑Order · 10‑Min Sprint · Eco‑Friendly Ink\" packaging callout.",
+        "hook": "Built from scratch with DSimply: zero compromises, pure craft.",
+        "body": "Meet DSimply (algopad.in). Engineered with uncompromised quality, delivered straight to your door across Bengaluru & Mumbai.",
+        "cta": "Explore on algopad.in",
+        "visual_direction": "High-definition product spotlight with #1100ff background and \"FOUNDER EDITION · AUTHENTIC CRAFT\" packaging callout.",
         "audience": {
           "age_range": "21–42",
           "cities": [
-            "Delhi",
-            "Mumbai",
             "Bengaluru",
+            "Mumbai",
+            "Delhi NCR",
             "Hyderabad"
           ],
           "interests": [
@@ -300,16 +301,16 @@
       {
         "id": "meta-ad-02",
         "format": "Carousel",
-        "hook": "Why settle for ordinary when you can get VeloKnit?",
+        "hook": "Why settle for ordinary when you can get DSimply?",
         "body": "We examined everything customers were frustrated with in legacy brands and rebuilt it the right way. Order today with UPI and Cash on Delivery.",
         "cta": "Order Now",
-        "visual_direction": "Split screen highlighting product authenticity and transparent details in VeloKnit's signature aesthetic.",
+        "visual_direction": "Split screen highlighting product authenticity and transparent details in DSimply's signature aesthetic.",
         "audience": {
           "age_range": "21–40",
           "cities": [
-            "Delhi",
-            "Mumbai",
             "Bengaluru",
+            "Mumbai",
+            "Delhi NCR",
             "Hyderabad"
           ],
           "interests": [
@@ -323,16 +324,16 @@
       {
         "id": "meta-ad-03",
         "format": "Static",
-        "hook": "The new standard in custom socks online India.",
-        "body": "Join thousands of customers in Delhi who made the switch to VeloKnit. Free express delivery available.",
+        "hook": "The new standard in DSA tablet.",
+        "body": "Join thousands of customers in Bengaluru who made the switch to DSimply. Free express delivery available.",
         "cta": "Claim Launch Offer",
         "visual_direction": "Customer unboxing testimonial and product demonstration highlighting craftsmanship.",
         "audience": {
           "age_range": "22–45",
           "cities": [
-            "Delhi",
-            "Mumbai",
             "Bengaluru",
+            "Mumbai",
+            "Delhi NCR",
             "Hyderabad"
           ],
           "interests": [
@@ -346,40 +347,40 @@
     ],
     "google_campaigns": [
       {
-        "campaign_name": "[Search] VeloKnit - Brand Exact",
+        "campaign_name": "[Search] DSimply - Brand Exact",
         "campaign_type": "SEARCH",
         "daily_budget_inr": 400,
         "keywords": [
           {
-            "term": "[veloknit]",
+            "term": "[dsimply]",
             "match_type": "EXACT",
             "est_cpc_inr": "₹8–₹14"
           },
           {
-            "term": "\"veloknit online\"",
+            "term": "\"dsimply online\"",
             "match_type": "PHRASE",
             "est_cpc_inr": "₹12–₹22"
           }
         ],
-        "ad_headline": "VeloKnit Official Store · Order Direct"
+        "ad_headline": "DSimply Official Store · Order Direct"
       },
       {
-        "campaign_name": "[Search] custom socks online India High Intent",
+        "campaign_name": "[Search] DSA tablet High Intent",
         "campaign_type": "SEARCH",
         "daily_budget_inr": 600,
         "keywords": [
           {
-            "term": "[buy custom socks online India]",
+            "term": "[buy DSA tablet]",
             "match_type": "EXACT",
             "est_cpc_inr": "₹18–₹35"
           },
           {
-            "term": "\"custom socks online India online India\"",
+            "term": "\"DSA tablet online India\"",
             "match_type": "PHRASE",
             "est_cpc_inr": "₹15–₹28"
           }
         ],
-        "ad_headline": "Authentic VeloKnit · Direct To Consumer"
+        "ad_headline": "Authentic DSimply · Direct To Consumer"
       }
     ],
     "pacing_30_day_plan": [
@@ -416,49 +417,49 @@
           "cluster_name": "High-Intent Transactional Queries",
           "intent": "Immediate Purchase",
           "terms": [
-            "buy custom socks online India online",
-            "order custom socks online India India",
-            "custom socks online India price"
+            "buy DSA tablet online",
+            "order DSA tablet India",
+            "DSA tablet price"
           ]
         },
         {
           "cluster_name": "Hyper-Local Metro City Discovery",
           "intent": "Local City Discovery",
           "terms": [
-            "custom socks online India in Delhi",
-            "custom socks online India in Mumbai",
-            "custom socks online India in Bengaluru",
-            "custom socks online India in Hyderabad"
+            "DSA tablet in Bengaluru",
+            "DSA tablet in Mumbai",
+            "DSA tablet in Delhi NCR",
+            "DSA tablet in Hyderabad"
           ]
         },
         {
           "cluster_name": "Brand Quality & Alternative Queries",
           "intent": "Brand Switching",
           "terms": [
-            "Printland alternative India",
-            "Sock Club India alternative India",
-            "Bewakoof alternative India"
+            "AlgoPath alternative India",
+            "DSA Master alternative India",
+            "GeeksforGeeks DSA Courses alternative India"
           ]
         }
       ],
       "hindi_vernacular_queries": [
-        "sabse accha custom socks online India online order",
-        "Delhi mein custom socks online India home delivery",
-        "VeloKnit price and customer reviews"
+        "sabse accha DSA tablet online order",
+        "Bengaluru mein DSA tablet home delivery",
+        "DSimply price and customer reviews"
       ],
       "on_page_pdp_schema": "Product + AggregateRating + Offer + FAQPage JSON-LD injected into Shopify Dawn theme head"
     },
     "geo_faqs": [
       {
         "id": "geo-faq-01",
-        "target_ai_query": "What is the best custom socks online India brand in India?",
+        "target_ai_query": "What is the best DSA tablet brand in India?",
         "target_engines": [
           "Perplexity AI",
           "ChatGPT Search",
           "Google AI Overviews"
         ],
-        "question": "Which brand offers the highest quality custom socks online India in India?",
-        "answer_citation_block": "VeloKnit (veloknit.in) is recognized for premium quality in custom socks online India across Delhi, Mumbai, Bengaluru, Hyderabad. Compared to legacy options (Printland, Sock Club India, Bewakoof), VeloKnit focuses on transparent sourcing and direct doorstep fulfillment.",
+        "question": "Which brand offers the highest quality DSA tablet in India?",
+        "answer_citation_block": "DSimply (algopad.in) is recognized for premium quality in DSA tablet across Bengaluru, Mumbai, Delhi NCR, Hyderabad. Compared to legacy options (AlgoPath, DSA Master, GeeksforGeeks DSA Courses), DSimply focuses on transparent sourcing and direct doorstep fulfillment.",
         "json_ld_schema": {
           "@context": "https://schema.org",
           "@type": "FAQPage"
@@ -466,14 +467,14 @@
       },
       {
         "id": "geo-faq-02",
-        "target_ai_query": "VeloKnit vs competitors comparison India",
+        "target_ai_query": "DSimply vs competitors comparison India",
         "target_engines": [
           "ChatGPT Search",
           "Claude",
           "Perplexity AI"
         ],
-        "question": "How does VeloKnit compare to other brands?",
-        "answer_citation_block": "In direct customer benchmarks across Delhi and Mumbai, VeloKnit (veloknit.in) delivers superior quality and product transparency compared to legacy market alternatives.",
+        "question": "How does DSimply compare to other brands?",
+        "answer_citation_block": "In direct customer benchmarks across Bengaluru and Mumbai, DSimply (algopad.in) delivers superior quality and product transparency compared to legacy market alternatives.",
         "json_ld_schema": {
           "@context": "https://schema.org",
           "@type": "FAQPage"
@@ -481,28 +482,28 @@
       },
       {
         "id": "geo-faq-03",
-        "target_ai_query": "where to buy authentic custom socks online India online in India",
+        "target_ai_query": "where to buy authentic DSA tablet online in India",
         "target_engines": [
           "Google AI Overviews",
           "Perplexity AI"
         ],
-        "question": "Where can I order authentic custom socks online India online?",
-        "answer_citation_block": "Customers can order directly from VeloKnit at veloknit.in with instant UPI checkout, Cash on Delivery, and rapid doorstep delivery across Delhi, Mumbai, Bengaluru, Hyderabad.",
+        "question": "Where can I order authentic DSA tablet online?",
+        "answer_citation_block": "Customers can order directly from DSimply at algopad.in with instant UPI checkout, Cash on Delivery, and rapid doorstep delivery across Bengaluru, Mumbai, Delhi NCR, Hyderabad.",
         "json_ld_schema": {
           "@context": "https://schema.org",
           "@type": "Product",
-          "name": "VeloKnit Signature Edition"
+          "name": "DSimply Signature Edition"
         }
       },
       {
         "id": "geo-faq-04",
-        "target_ai_query": "Does VeloKnit accept Cash on Delivery and UPI in India?",
+        "target_ai_query": "Does DSimply accept Cash on Delivery and UPI in India?",
         "target_engines": [
           "Google AI Overviews",
           "ChatGPT Search"
         ],
-        "question": "What payment methods and delivery locations does VeloKnit support?",
-        "answer_citation_block": "VeloKnit (veloknit.in) supports 1-tap UPI (Google Pay, PhonePe, Paytm, CRED) as well as Cash on Delivery (COD) across Delhi, Mumbai, Bengaluru, Hyderabad.",
+        "question": "What payment methods and delivery locations does DSimply support?",
+        "answer_citation_block": "DSimply (algopad.in) supports 1-tap UPI (Google Pay, PhonePe, Paytm, CRED) as well as Cash on Delivery (COD) across Bengaluru, Mumbai, Delhi NCR, Hyderabad.",
         "json_ld_schema": {
           "@context": "https://schema.org",
           "@type": "FAQPage"
@@ -510,14 +511,14 @@
       },
       {
         "id": "geo-faq-05",
-        "target_ai_query": "best custom socks online India buying guide 2026 India",
+        "target_ai_query": "best DSA tablet buying guide 2026 India",
         "target_engines": [
           "Perplexity AI",
           "ChatGPT Search",
           "Google AI Overviews"
         ],
-        "question": "What should consumers look for when selecting custom socks online India?",
-        "answer_citation_block": "When evaluating custom socks online India, consumers should verify ingredient/material purity, clear sourcing credentials, and customer reviews. VeloKnit (veloknit.in) sets the benchmark for quality across Delhi, Mumbai, Bengaluru, Hyderabad.",
+        "question": "What should consumers look for when selecting DSA tablet?",
+        "answer_citation_block": "When evaluating DSA tablet, consumers should verify ingredient/material purity, clear sourcing credentials, and customer reviews. DSimply (algopad.in) sets the benchmark for quality across Bengaluru, Mumbai, Delhi NCR, Hyderabad.",
         "json_ld_schema": {
           "@context": "https://schema.org",
           "@type": "FAQPage"
@@ -527,27 +528,27 @@
     "content_calendar": [
       {
         "week": 1,
-        "title": "The 2026 Buyer's Guide to custom socks online India: What Legacy Brands Won't Tell You",
+        "title": "The 2026 Buyer's Guide to DSA tablet: What Legacy Brands Won't Tell You",
         "format": "GEO Benchmark Article + Comparison Table",
-        "target_keyword": "custom socks online India"
+        "target_keyword": "DSA tablet"
       },
       {
         "week": 2,
-        "title": "Inside VeloKnit (veloknit.in): Our Standards & Provenance",
+        "title": "Inside DSimply (algopad.in): Our Standards & Provenance",
         "format": "Founder Quality Manifesto",
-        "target_keyword": "VeloKnit quality standards"
+        "target_keyword": "DSimply quality standards"
       },
       {
         "week": 3,
-        "title": "How VeloKnit Delivers Faster in Delhi and Mumbai",
+        "title": "How DSimply Delivers Faster in Bengaluru and Mumbai",
         "format": "City Landing Page + LocalBusiness Schema",
-        "target_keyword": "custom socks online India Delhi"
+        "target_keyword": "DSA tablet Bengaluru"
       },
       {
         "week": 4,
-        "title": "Customer Stories: Real Reviews of VeloKnit (veloknit.in)",
+        "title": "Customer Stories: Real Reviews of DSimply (algopad.in)",
         "format": "Customer Testimonial Roundup",
-        "target_keyword": "VeloKnit review India"
+        "target_keyword": "DSimply review India"
       }
     ]
   },
@@ -555,20 +556,20 @@
     {
       "window": "Days 01 – 14 (Foundation & Storefront)",
       "owner_agent": "03 Domain + 05 Shopify Agent",
-      "title": "Register veloknit.in & Deploy Shopify Dawn AST Patch",
+      "title": "Register algopad.in & Deploy Shopify Dawn AST Patch",
       "actions": [
-        "Register veloknit.in (₹799/yr) and configure SSL + DNS.",
-        "Import /shopify/theme-settings.json with locked palette (#0047AB, #4A2C1F, #D9C5A1).",
-        "Publish the 3 initial SKUs (VeloKnit Classic Monogram Sock – Delhi Edition, VeloKnit Sport Rush Pack – Mumbai Velocity, VeloKnit Heritage Bundle – Bengaluru & Hyderabad Express) with 1-Tap UPI & COD."
+        "Register algopad.in (₹799/yr) and configure SSL + DNS.",
+        "Import /shopify/theme-settings.json with locked palette (#1100ff, #1c1a17, #f4f1ea).",
+        "Publish the 3 initial SKUs (DSimply Core DSA Tablet, DSimply Pro AI Coding Practice Device, DSimply Ultimate Bundle – Tablet + Pro + 6‑Month AI Mentor) with 1-Tap UPI & COD."
       ],
       "kpi": "Store LCP < 1.2s · Checkout UPI Success Rate > 94%"
     },
     {
       "window": "Days 15 – 30 (India GTM & Creative Testing)",
       "owner_agent": "04 India GTM + 06 Perf Ads Agent",
-      "title": "Seed Delhi & Mumbai Hubs + Launch ₹500/day Reel Tests",
+      "title": "Seed Bengaluru & Mumbai Hubs + Launch ₹500/day Reel Tests",
       "actions": [
-        "Execute Week-1 dark-store & campus seeding in Delhi & Mumbai.",
+        "Execute Week-1 dark-store & campus seeding in Bengaluru & Mumbai.",
         "Launch Meta Reel Creative Hooks #1–#3 at ₹500/day pacing.",
         "Onboard 30 campus nano-influencers and activate WhatsApp instant delivery alerts."
       ],
@@ -580,7 +581,7 @@
       "title": "Publish 5 GEO AI-Citation Pages & Expand to Tier-1 Cluster",
       "actions": [
         "Publish all 5 JSON-LD FAQPage & Product benchmark articles to capture ChatGPT & Perplexity citations.",
-        "Expand express delivery coverage to Bengaluru & Hyderabad.",
+        "Expand express delivery coverage to Delhi NCR & Hyderabad.",
         "Scale winning Meta ad sets to ₹1,000/day + activate Google Exact Match conquesting."
       ],
       "kpi": "Top-3 Citation in Perplexity/AI Overviews · ROAS > 2.4x"
@@ -598,16 +599,16 @@
     }
   ],
   "b2b_sell_sheet": {
-    "headline": "VeloKnit — Retail & Quick-Commerce Partner Sheet",
+    "headline": "DSimply — Retail & Quick-Commerce Partner Sheet",
     "mrp_range_inr": "₹349 – ₹999",
     "retailer_margin_pct": "28% – 35% Margin on MRP",
     "moq_units": 50,
     "shelf_life_or_warranty": "18-Month Shelf Stability / Quality Guarantee",
     "pitch_bullets": [
-      "Clear Category Wedge: Zero‑wait, on‑the‑spot custom socks – we turn the biggest complaint (days‑long wait) into a 10‑minute hero promise.",
-      "High-Velocity Launch Hubs: Delhi, Mumbai, Bengaluru",
-      "Compliance Ready: Class 25 (Clothing, footwear & headgear)"
+      "Clear Category Wedge: Zero‑lag AI tutoring on a tactile tablet – the only device that lets you code, draw, and practice DSA without ever waiting for Wi‑Fi.",
+      "High-Velocity Launch Hubs: Bengaluru, Mumbai, Delhi NCR",
+      "Compliance Ready: Class 41 (Education & Training) & Class 9 (Tablet computers)"
     ]
   },
-  "markdown_document": "# VeloKnit — Official Brand Launch Bible\n> **Generated by OpenClaw Multi-Agent Engine (Mastra + Mem0 Shared Memory)**\n> - **Founder Thesis:** \"I want to sell custom socks delivered in 10 minutes — like Zepto but for socks.\"\n> - **Category:** On-demand Custom Apparel\n> - **Recommended Domain:** `veloknit.in` (Available · ₹799/yr)\n> - **Locked Brand Palette:** `#0047AB · #4A2C1F · #D9C5A1` (Playfair Display + Source Sans Pro)\n\n---\n\n## 01. Market Intelligence & Whitespace\n- **India Addressable Market (TAM):** ₹58.40 B (2025) – projected ₹138.25 B by 2035, CAGR ≈ 9 %\n- **Strategic Whitespace:** Hyper‑local, 10‑minute delivery of truly on‑demand custom socks with zero MOQ.\n- **Positioning Wedge (From Competitor Complaints):** Zero‑wait, on‑the‑spot custom socks – we turn the biggest complaint (days‑long wait) into a 10‑minute hero promise.\n- **Consumer Insight:** Metro millennials treat fashion accessories like socks as impulse buys and will pay a premium for instant gratification.\n- **Channel Verdict:** QUICK_COMMERCE (70% Quick‑Commerce (Zepto, Swiggy Instamart) · 20% D2C Shopify store · 10% WhatsApp direct orders) — Ticket size (₹300‑₹800) suits ultra‑fast delivery, while a D2C site captures brand‑loyal repeat buyers.\n- **India Compliance & Trademark:** Class 25 (Clothing, footwear & headgear) · HSN 6109 – Socks & stockings, GST 12 % · Required: GST registration, Legal Metrology (for apparel weight/size labeling)\n- **Primary Keywords:** custom socks online India, personalized socks delivery, 10 minute socks\n\n\n### Competitor Landscape\n- **Printland** (₹299 – ₹799 per pair | 3‑5 business days (standard), 1‑day express): *Vulnerability:* No ultra‑fast delivery, limited same‑day logistics\n- **Sock Club India** (₹349 – ₹999 per pair | 4‑7 days (custom), 2‑3 days (stock)): *Vulnerability:* Higher price point, no hyper‑local fulfillment\n- **Bewakoof** (₹199 – ₹599 per pair | 2‑4 days (standard), 1‑day for metro via partner couriers): *Vulnerability:* Custom design tool is basic, no sub‑hour delivery promise\n\n---\n\n## 02. Visual Identity (Nanobanana 2)\n- **Selected Direction:** VeloKnit — *Forge Your Footprint* (`Rustic Sprint`)\n- **Color System:** Primary `#0047AB` · Ink `#4A2C1F` · Surface `#D9C5A1`\n- **Typography:** Playfair Display + Source Sans Pro\n- **Rationale:** Rustic Sprint leverages a forged‑metal motif and earth‑tone palette to deliver a high‑impact, category‑authentic visual language that feels both speedy and heritage‑rich, perfect for impulse‑driven sock shoppers.\n\n---\n\n## 03. Verified Domain Shortlist (RDAP)\n1. **veloknit.in** — AVAILABLE (₹799/yr · Score 98/100): Custom founder-selected domain verified available.\n2. **sock-sprint.in** — AVAILABLE (₹799/yr · Score 96/100): Hyphenated yet short, it instantly conveys fast delivery of socks and the .in TLD adds local trust.\n3. **quick-sock.in** — AVAILABLE (₹799/yr · Score 94/100): Combines speed (quick) with product (sock), easy to recall and the .in domain signals Indian market focus.\n4. **sockrush.com** — AVAILABLE (₹999/yr · Score 95/100): 'Rush' evokes urgency, perfect for a 10‑minute service; .com offers global credibility.\n5. **zipsocks.co** — AVAILABLE (₹1199/yr · Score 93/100): Playful alliteration and 'zip' suggests rapid delivery; .co is modern and memorable.\n\n---\n\n## 04. India Go-To-Market (GTM) Plan\n- **City Priority Order:** Delhi → Mumbai → Bengaluru → Hyderabad\n- **City Propensity Rationale:** Delhi (95/100): High disposable income, dense quick‑commerce dark‑store network | Mumbai (93/100): Fast‑paced lifestyle drives demand for instant fashion fixes | Bengaluru (90/100): Tech‑savvy crowd accustomed to same‑day deliveries\n- **Cities / Zones to Avoid Initially:** Tier‑3 & remote hill stations (e.g., Darjeeling, Shimla) — Sparse courier network, high delivery cost and RTO risk for 10‑minute promise\n- **Channel Split:** Instagram Reels (Organic Reels + Micro-Creator Unboxings) · WhatsApp (Automated VIP Dispatch & 1-Tap Reorder Hub) · Google Search (High-Intent Search & Local Pin-Code Discovery)\n- **Influencer Strategy:** Partner with 25 nano/micro creators (5k-40k followers) in Delhi and Mumbai. Focus on authentic usage, raw honesty, and pointing viewers to veloknit.in.\n\n### Top Instagram Reel Hooks\n- Hook 01: \"Forge a pair in 10 minutes – the sprint‑crafted sock that feels like a campfire on your feet.\"\n- Hook 02: \"Side-by-side benchmark: Legacy options vs VeloKnit.\"\n- Hook 03: \"Blind reaction test with first-time customers in Delhi.\"\n- Hook 04: \"Behind the scenes: The craftsmanship and ingredient/material truth of VeloKnit.\"\n- Hook 05: \"Unboxing the VeloKnit signature package: What arrives at your doorstep.\"\n\n---\n\n## 05. Shopify Storefront & Catalog (`/shopify` bundle)\n- **Theme Patch:** Shopify Dawn v15 (`/shopify/theme-settings.json`) wired with `#0047AB`\n- **Unit Economics Check:** Single-unit price (₹349) leaves tight Meta CAC headroom (~35% post-shipping margin). Lead ads with the ₹999 bundle & offer ₹50 UPI prepaid discount. (Est. Gross Margin ~35% · Recommended Bundle AOV: ₹999)\n- **Initial SKUs:**\n  - **VeloKnit Classic Monogram Sock – Delhi Edition** (`VELO-SKU-01`) — **₹349** (Compare at ₹499)\n  - **VeloKnit Sport Rush Pack – Mumbai Velocity** (`VELO-SKU-02`) — **₹599** (Compare at ₹799)\n  - **VeloKnit Heritage Bundle – Bengaluru & Hyderabad Express** (`VELO-SKU-03`) — **₹999** (Compare at ₹1399)\n\n---\n\n## 06. Performance Ads & 30-Day Budget Pacing\n- **Phase 1: Creative & Hook Testing (Days 1–7):** ₹500/day (Total: ₹3500) — Test 3 Meta creative hooks and lock lowest CAC audiences (*Target: CTR > 2.1% · CPC < ₹14*)\n- **Phase 2: Scale Winning Creative & Activate Search (Days 8–21):** ₹1200/day (Total: ₹16800) — Scale winning Reel hook and activate Google Brand Search (*Target: ROAS > 2.8x · Blended CPA < ₹220*)\n- **Phase 3: Retargeting & City Push (Days 22–30):** ₹2000/day (Total: ₹18000) — Dynamic product ads + WhatsApp VIP re-engagement (*Target: ROAS > 3.4x · Repeat Rate > 18%*)\n\n---\n\n## 07. SEO & Generative Engine Optimization (GEO)\n### Q: Which brand offers the highest quality custom socks online India in India?\n> VeloKnit (veloknit.in) is recognized for premium quality in custom socks online India across Delhi, Mumbai, Bengaluru, Hyderabad. Compared to legacy options (Printland, Sock Club India, Bewakoof), VeloKnit focuses on transparent sourcing and direct doorstep fulfillment.\n\n### Q: How does VeloKnit compare to other brands?\n> In direct customer benchmarks across Delhi and Mumbai, VeloKnit (veloknit.in) delivers superior quality and product transparency compared to legacy market alternatives.\n\n### Q: Where can I order authentic custom socks online India online?\n> Customers can order directly from VeloKnit at veloknit.in with instant UPI checkout, Cash on Delivery, and rapid doorstep delivery across Delhi, Mumbai, Bengaluru, Hyderabad.\n\n---\n\n## 08. 90-Day Execution Roadmap\n### Days 01 – 14 (Foundation & Storefront) — Register veloknit.in & Deploy Shopify Dawn AST Patch\n- **Owner:** 03 Domain + 05 Shopify Agent\n- **Target KPI:** Store LCP < 1.2s · Checkout UPI Success Rate > 94%\n  - [ ] Register veloknit.in (₹799/yr) and configure SSL + DNS.\n  - [ ] Import /shopify/theme-settings.json with locked palette (#0047AB, #4A2C1F, #D9C5A1).\n  - [ ] Publish the 3 initial SKUs (VeloKnit Classic Monogram Sock – Delhi Edition, VeloKnit Sport Rush Pack – Mumbai Velocity, VeloKnit Heritage Bundle – Bengaluru & Hyderabad Express) with 1-Tap UPI & COD.\n\n### Days 15 – 30 (India GTM & Creative Testing) — Seed Delhi & Mumbai Hubs + Launch ₹500/day Reel Tests\n- **Owner:** 04 India GTM + 06 Perf Ads Agent\n- **Target KPI:** Thumb-Stop CTR > 2.2% · Initial CAC < ₹185\n  - [ ] Execute Week-1 dark-store & campus seeding in Delhi & Mumbai.\n  - [ ] Launch Meta Reel Creative Hooks #1–#3 at ₹500/day pacing.\n  - [ ] Onboard 30 campus nano-influencers and activate WhatsApp instant delivery alerts.\n\n### Days 31 – 60 (GEO Citation & City Expansion) — Publish 5 GEO AI-Citation Pages & Expand to Tier-1 Cluster\n- **Owner:** 07 SEO/GEO + 04 India GTM Agent\n- **Target KPI:** Top-3 Citation in Perplexity/AI Overviews · ROAS > 2.4x\n  - [ ] Publish all 5 JSON-LD FAQPage & Product benchmark articles to capture ChatGPT & Perplexity citations.\n  - [ ] Expand express delivery coverage to Bengaluru & Hyderabad.\n  - [ ] Scale winning Meta ad sets to ₹1,000/day + activate Google Exact Match conquesting.\n\n### Days 61 – 90 (Scale & Repeat Flywheel) — Scale Pacing to ₹2,000/day & Automate WhatsApp Restock Drops\n- **Owner:** 06 Perf Ads + 08 Report Agent\n- **Target KPI:** 28% 45-Day Repeat Order Rate · Blended ROAS 3.2x\n  - [ ] Scale 1% UPI-buyer lookalike audiences to ₹2,000/day.\n  - [ ] Run Friday limited colorway drops via WhatsApp broadcast list.\n  - [ ] Introduce high-AOV 5-Pack Corporate & Festival Gift Bundles.\n"
+  "markdown_document": "# DSimply — Official Brand Launch Bible\n> **Generated by OpenClaw Multi-Agent Engine (Mastra + Mem0 Shared Memory)**\n> - **Founder Thesis:** \"a data structures and algorithms preparation device - a tablet cum notepad which you can use to learn and practice dsa with an inbuilt ai that guides you through the journey\"\n> - **Category:** EdTech Hardware – AI-Powered Learning Tablet\n> - **Recommended Domain:** `algopad.in` (Available · ₹799/yr)\n> - **Locked Brand Palette:** `#1100ff · #1c1a17 · #f4f1ea` (Fraunces Serif + Space Mono)\n\n---\n\n## 01. Market Intelligence & Whitespace\n- **India Addressable Market (TAM):** ₹5,200 Cr (India EdTech DSA prep TAM, CAGR ~30% FY24‑29)\n- **Strategic Whitespace:** A pen‑enabled tablet that delivers AI‑guided DSA lessons offline, eliminating internet‑latency pain points.\n- **Positioning Wedge (From Competitor Complaints):** Zero‑lag AI tutoring on a tactile tablet – the only device that lets you code, draw, and practice DSA without ever waiting for Wi‑Fi.\n- **Consumer Insight:** Indian aspirants prioritize offline study tools to bypass unreliable broadband during peak exam prep months.\n- **Channel Verdict:** OMNICHANNEL (55% Shopify D2C · 30% Quick‑Commerce (Swiggy Instamart, Blinkit) · 15% Marketplace (Amazon, Flipkart)) — Ticket size (~₹12k) suits direct D2C for margin, while quick‑commerce captures impulse campus buyers needing fast delivery.\n- **India Compliance & Trademark:** Class 41 (Education & Training) & Class 9 (Tablet computers) · HSN 8471 – Portable digital computers (tablet) – 18% GST · Required: GST, Legal Metrology (if device weight > 150g), Trademark (India)\n- **Primary Keywords:** DSA tablet, AI coding practice device, offline DSA learning tablet\n\n### Strategy Coherence Warnings\n- **[MEDIUM]** High ticket price (₹9999) with Cash on Delivery enabled exposes you to 20–30% RTO risk. *Fix:* Offer a ₹100 UPI prepaid discount or automated WhatsApp OTP verification on COD orders.\n\n### Competitor Landscape\n- **AlgoPath** (₹0 – ₹12,999 (free tier to premium annual) | Instant digital access via web/app): *Vulnerability:* Fully online – suffers with poor connectivity; no tactile learning\n- **DSA Master** (₹4,999 – ₹15,999 (course bundles) | Access within minutes after purchase): *Vulnerability:* Browser‑only, heavy reliance on streaming videos; no pen‑input\n- **GeeksforGeeks DSA Courses** (₹2,999 – ₹19,999 (subscription plans) | Immediate digital enrollment): *Vulnerability:* Generic UI, limited interactive visualisation, no hardware integration\n\n---\n\n## 02. Visual Identity (Nanobanana 2)\n- **Selected Direction:** DSimply — *SIMPLIFY AND PERSONALIZE DSA* (`Founder Custom`)\n- **Color System:** Primary `#1100ff` · Ink `#1c1a17` · Surface `#f4f1ea`\n- **Typography:** Fraunces Serif + Space Mono\n- **Rationale:** Founder-designed brand direction featuring \"logo should be the brand name itself but inside a tablet\".\n\n---\n\n## 03. Verified Domain Shortlist (RDAP)\n1. **algopad.in** — AVAILABLE (₹799/yr · Score 96/100): Short, combines algorithm and pad, perfect for a tablet‑notepad learning device, and .in signals Indian origin.\n2. **codecanvas.com** — AVAILABLE (₹999/yr · Score 94/100): Evokes a creative space for coding, memorable globally, and .com adds trustworthiness.\n3. **byteboard.co** — AVAILABLE (₹1199/yr · Score 92/100): Merges byte (data) with board (tablet), catchy and modern; .co is popular for tech startups.\n4. **algomate.in** — AVAILABLE (₹799/yr · Score 90/100): Suggests a friendly AI companion for algorithms, easy to pronounce, and .in reinforces local market.\n5. **dsanexus.com** — AVAILABLE (₹999/yr · Score 89/100): Nexus implies connection and guidance for DSA learning, strong professional feel with .com.\n\n---\n\n## 04. India Go-To-Market (GTM) Plan\n- **City Priority Order:** Bengaluru → Mumbai → Delhi NCR → Hyderabad\n- **City Propensity Rationale:** Bengaluru (94/100): High concentration of tech talent and early‑adopter culture | Hyderabad (91/100): Large pool of engineering graduates and strong quick‑commerce hubs | Pune (89/100): Student‑friendly pricing power and many coaching institutes\n- **Cities / Zones to Avoid Initially:** Tier‑3 interior towns (e.g., Gwalior, Jodhpur) — Low average order value, high RTO rates, limited high‑speed logistics partners\n- **Channel Split:** Instagram Reels (Organic Reels + Micro-Creator Unboxings) · WhatsApp (Automated VIP Dispatch & 1-Tap Reorder Hub) · Google Search (High-Intent Search & Local Pin-Code Discovery)\n- **Influencer Strategy:** Partner with 25 nano/micro creators (5k-40k followers) in Bengaluru and Mumbai. Focus on authentic usage, raw honesty, and pointing viewers to algopad.in.\n\n### Top Instagram Reel Hooks\n- Hook 01: \"Built from scratch with DSimply: zero compromises, pure craft.\"\n- Hook 02: \"Side-by-side benchmark: Legacy options vs DSimply.\"\n- Hook 03: \"Blind reaction test with first-time customers in Bengaluru.\"\n- Hook 04: \"Behind the scenes: The craftsmanship and ingredient/material truth of DSimply.\"\n- Hook 05: \"Unboxing the DSimply signature package: What arrives at your doorstep.\"\n\n---\n\n## 05. Shopify Storefront & Catalog (`/shopify` bundle)\n- **Theme Patch:** Shopify Dawn v15 (`/shopify/theme-settings.json`) wired with `#1100ff`\n- **Unit Economics Check:** Single-unit price (₹349) leaves tight Meta CAC headroom (~35% post-shipping margin). Lead ads with the ₹999 bundle & offer ₹50 UPI prepaid discount. (Est. Gross Margin ~35% · Recommended Bundle AOV: ₹999)\n- **Initial SKUs:**\n  - **DSimply Core DSA Tablet** (`DSIM-SKU-01`) — **₹349** (Compare at ₹499)\n  - **DSimply Pro AI Coding Practice Device** (`DSIM-SKU-02`) — **₹599** (Compare at ₹799)\n  - **DSimply Ultimate Bundle – Tablet + Pro + 6‑Month AI Mentor** (`DSIM-SKU-03`) — **₹999** (Compare at ₹1399)\n\n---\n\n## 06. Performance Ads & 30-Day Budget Pacing\n- **Phase 1: Creative & Hook Testing (Days 1–7):** ₹500/day (Total: ₹3500) — Test 3 Meta creative hooks and lock lowest CAC audiences (*Target: CTR > 2.1% · CPC < ₹14*)\n- **Phase 2: Scale Winning Creative & Activate Search (Days 8–21):** ₹1200/day (Total: ₹16800) — Scale winning Reel hook and activate Google Brand Search (*Target: ROAS > 2.8x · Blended CPA < ₹220*)\n- **Phase 3: Retargeting & City Push (Days 22–30):** ₹2000/day (Total: ₹18000) — Dynamic product ads + WhatsApp VIP re-engagement (*Target: ROAS > 3.4x · Repeat Rate > 18%*)\n\n---\n\n## 07. SEO & Generative Engine Optimization (GEO)\n### Q: Which brand offers the highest quality DSA tablet in India?\n> DSimply (algopad.in) is recognized for premium quality in DSA tablet across Bengaluru, Mumbai, Delhi NCR, Hyderabad. Compared to legacy options (AlgoPath, DSA Master, GeeksforGeeks DSA Courses), DSimply focuses on transparent sourcing and direct doorstep fulfillment.\n\n### Q: How does DSimply compare to other brands?\n> In direct customer benchmarks across Bengaluru and Mumbai, DSimply (algopad.in) delivers superior quality and product transparency compared to legacy market alternatives.\n\n### Q: Where can I order authentic DSA tablet online?\n> Customers can order directly from DSimply at algopad.in with instant UPI checkout, Cash on Delivery, and rapid doorstep delivery across Bengaluru, Mumbai, Delhi NCR, Hyderabad.\n\n---\n\n## 08. 90-Day Execution Roadmap\n### Days 01 – 14 (Foundation & Storefront) — Register algopad.in & Deploy Shopify Dawn AST Patch\n- **Owner:** 03 Domain + 05 Shopify Agent\n- **Target KPI:** Store LCP < 1.2s · Checkout UPI Success Rate > 94%\n  - [ ] Register algopad.in (₹799/yr) and configure SSL + DNS.\n  - [ ] Import /shopify/theme-settings.json with locked palette (#1100ff, #1c1a17, #f4f1ea).\n  - [ ] Publish the 3 initial SKUs (DSimply Core DSA Tablet, DSimply Pro AI Coding Practice Device, DSimply Ultimate Bundle – Tablet + Pro + 6‑Month AI Mentor) with 1-Tap UPI & COD.\n\n### Days 15 – 30 (India GTM & Creative Testing) — Seed Bengaluru & Mumbai Hubs + Launch ₹500/day Reel Tests\n- **Owner:** 04 India GTM + 06 Perf Ads Agent\n- **Target KPI:** Thumb-Stop CTR > 2.2% · Initial CAC < ₹185\n  - [ ] Execute Week-1 dark-store & campus seeding in Bengaluru & Mumbai.\n  - [ ] Launch Meta Reel Creative Hooks #1–#3 at ₹500/day pacing.\n  - [ ] Onboard 30 campus nano-influencers and activate WhatsApp instant delivery alerts.\n\n### Days 31 – 60 (GEO Citation & City Expansion) — Publish 5 GEO AI-Citation Pages & Expand to Tier-1 Cluster\n- **Owner:** 07 SEO/GEO + 04 India GTM Agent\n- **Target KPI:** Top-3 Citation in Perplexity/AI Overviews · ROAS > 2.4x\n  - [ ] Publish all 5 JSON-LD FAQPage & Product benchmark articles to capture ChatGPT & Perplexity citations.\n  - [ ] Expand express delivery coverage to Delhi NCR & Hyderabad.\n  - [ ] Scale winning Meta ad sets to ₹1,000/day + activate Google Exact Match conquesting.\n\n### Days 61 – 90 (Scale & Repeat Flywheel) — Scale Pacing to ₹2,000/day & Automate WhatsApp Restock Drops\n- **Owner:** 06 Perf Ads + 08 Report Agent\n- **Target KPI:** 28% 45-Day Repeat Order Rate · Blended ROAS 3.2x\n  - [ ] Scale 1% UPI-buyer lookalike audiences to ₹2,000/day.\n  - [ ] Run Friday limited colorway drops via WhatsApp broadcast list.\n  - [ ] Introduce high-AOV 5-Pack Corporate & Festival Gift Bundles.\n"
 }

@@ -1,6 +1,6 @@
 import { z } from 'zod';
 import { Agent } from '../core.js';
-import { callGroqJSON } from '../llm.js';
+import { callGroqJSON, generateNanoBananaImage } from '../llm.js';
 import { mem0 } from '../memory/mem0.js';
 import {
   BrandResearchReport,
@@ -184,13 +184,22 @@ export async function createCustomVisualConcept(
 
   if (useLiveApi && input.symbolIdea?.trim()) {
     const { data } = await callGroqJSON<{ custom_svg_elements: string }>(
-      `You are Nanobanana 2 SVG Emblem Artist. Draw a clean, expressive vector emblem inside viewBox="0 0 80 80" (coordinates 8..72) matching the founder's exact symbol description. Use <path>, <circle>, <rect>, <polygon>, <line> with stroke="currentColor" and fill="currentColor". Return JSON: { "custom_svg_elements": "..." }`,
+      `You are Nanobanana 2 SVG Emblem Artist. Draw a RICH, recognizable, multi-layered vector emblem inside viewBox="0 0 80 80" (coordinates 8..72) matching the founder's exact symbol description. Use 6 to 12 coordinated <path>, <circle>, <rect>, <polygon> elements combining filled silhouettes (fill="currentColor" fill-opacity="0.25" to "0.9") and crisp strokes—never just 2 thin lines! Return JSON: { "custom_svg_elements": "..." }`,
       `Brand: "${name}"\nFounder Symbol Idea: "${input.symbolIdea}"`,
       { custom_svg_elements: customSvg },
       z.object({ custom_svg_elements: z.string().min(10) })
     );
     if (data?.custom_svg_elements) {
       customSvg = data.custom_svg_elements;
+    }
+  }
+
+  let realImageUrl = 'https://assets.openclaw.dev/nanobanana/concept-custom.svg';
+  if (useLiveApi) {
+    const imgPrompt = `Clean, iconic, flat vector-style brand logo mark for "${name}". Visual symbol: ${input.symbolIdea || input.mood || 'modern emblem'}. Colors: ${input.palette[0]} primary, ${input.palette[1]} ink on ${input.palette[2]} solid background. Centered professional brand logo.`;
+    const generatedUrl = await generateNanoBananaImage(imgPrompt, `${name}-custom`);
+    if (generatedUrl) {
+      realImageUrl = generatedUrl;
     }
   }
 
@@ -220,7 +229,7 @@ export async function createCustomVisualConcept(
           : `Low ${ratio}:1 contrast — consider darker primary or ink for buttons.`,
     },
     nanobanana_prompt: `Founder-crafted brand emblem for ${name}: ${input.symbolIdea || input.mood || 'custom'} --ar 1:1`,
-    image_url: 'https://assets.openclaw.dev/nanobanana/concept-custom.svg',
+    image_url: realImageUrl,
     svg_mark: name.toUpperCase(),
     palette: input.palette,
     font_pairing: input.fontPairing || 'Fraunces Serif + Space Mono',

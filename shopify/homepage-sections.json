@@ -1,26 +1,26 @@
 {
   "layout_strategy": [
     "hero_banner",
-    "drop_countdown_bar",
-    "lookbook_grid",
     "featured_collection",
-    "buyer_objection_faq"
+    "value_bundle_upsell",
+    "buyer_objection_faq",
+    "express_delivery_trust"
   ],
   "announcement_bar": {
     "enabled": true,
-    "text": "🚀 VELOKNIT IS NOW LIVE — INTRODUCTORY ORDERS SHIP FREE",
-    "bg_color": "#0047AB",
+    "text": "🚀 DSIMPLY IS NOW LIVE — INTRODUCTORY ORDERS SHIP FREE",
+    "bg_color": "#1100ff",
     "text_color": "#FFFFFF"
   },
   "hero_banner": {
-    "headline": "Heritage Craft, Lightning Delivery – Custom Socks in 10 Minutes",
-    "subheadline": "Premium, personalized socks made in India and delivered to your door in just 10 minutes. Available now in Delhi, Mumbai, Bengaluru, and Hyderabad.",
-    "cta_primary_text": "Shop Now from ₹349",
-    "cta_primary_link": "/products/veloknit-classic-monogram-sock-delhi-edition",
+    "headline": "Your Personal AI‑Powered DSA Tablet, Built by the Founder",
+    "subheadline": "Master data structures and algorithms offline with a sleek tablet‑notepad that guides you step‑by‑step. Launching now in Bengaluru, Mumbai, Delhi NCR & Hyderabad.",
+    "cta_primary_text": "Start Learning from ₹349",
+    "cta_primary_link": "/products/dsimply-core-dsa-tablet",
     "background_style": "retro_architectural_grid"
   },
   "featured_collection": {
-    "title": "Curated VeloKnit Lineup",
+    "title": "Curated DSimply Lineup",
     "collection_id": "coll-launch-01",
     "products_to_show": 3
   }

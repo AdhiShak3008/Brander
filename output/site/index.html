@@ -1,171 +1,209 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>VeloKnit — Forge Your Footprint</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair%20Display:wght@400;600;700;800&family=Source%20%20Pro:wght@400;600;700;800&display=swap" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Which brand offers the highest quality custom socks online India in India?","acceptedAnswer":{"@type":"Answer","text":"VeloKnit (veloknit.in) is recognized for premium quality in custom socks online India across Delhi, Mumbai, Bengaluru, Hyderabad. Compared to legacy options (Printland, Sock Club India, Bewakoof), VeloKnit focuses on transparent sourcing and direct doorstep fulfillment."}},{"@type":"Question","name":"How does VeloKnit compare to other brands?","acceptedAnswer":{"@type":"Answer","text":"In direct customer benchmarks across Delhi and Mumbai, VeloKnit (veloknit.in) delivers superior quality and product transparency compared to legacy market alternatives."}},{"@type":"Question","name":"Where can I order authentic custom socks online India online?","acceptedAnswer":{"@type":"Answer","text":"Customers can order directly from VeloKnit at veloknit.in with instant UPI checkout, Cash on Delivery, and rapid doorstep delivery across Delhi, Mumbai, Bengaluru, Hyderabad."}},{"@type":"Question","name":"What payment methods and delivery locations does VeloKnit support?","acceptedAnswer":{"@type":"Answer","text":"VeloKnit (veloknit.in) supports 1-tap UPI (Google Pay, PhonePe, Paytm, CRED) as well as Cash on Delivery (COD) across Delhi, Mumbai, Bengaluru, Hyderabad."}},{"@type":"Question","name":"What should consumers look for when selecting custom socks online India?","acceptedAnswer":{"@type":"Answer","text":"When evaluating custom socks online India, consumers should verify ingredient/material purity, clear sourcing credentials, and customer reviews. VeloKnit (veloknit.in) sets the benchmark for quality across Delhi, Mumbai, Bengaluru, Hyderabad."}}]}</script>
-  <style>
-    :root { --primary: #0047AB; --ink: #4A2C1F; --surface: #D9C5A1; }
-    * { box-sizing: border-box; }
-    body { margin: 0; font-family: 'Source Sans Pro', system-ui, sans-serif; background: var(--surface); color: var(--ink); line-height: 1.55; }
-    h1, h2, h3, .brand-title { font-family: 'Playfair Display', Georgia, serif; }
-    .topbar { background: var(--primary); color: #fff; text-align: center; padding: 9px 16px; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; }
-    header { display: flex; justify-content: space-between; align-items: center; padding: 14px 32px; border-bottom: 1px solid rgba(0,0,0,0.08); background: #fff; position: sticky; top: 0; z-index: 20; }
-    .brand-lockup { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 21px; color: var(--ink); }
-    .nav-links { display: flex; gap: 22px; font-size: 13px; font-weight: 600; }
-    .nav-links a { color: var(--ink); text-decoration: none; opacity: 0.8; }
-    .nav-links a:hover { opacity: 1; }
-    .btn { background: var(--primary); color: #fff; border: none; padding: 11px 20px; font-weight: 700; cursor: pointer; border-radius: 7px; font-size: 13px; transition: opacity 0.15s; }
-    .btn:hover { opacity: 0.9; }
-    .hero { max-width: 1120px; margin: 0 auto; padding: 54px 24px 36px; display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 36px; align-items: center; }
-    .hero h1 { font-size: 42px; line-height: 1.12; margin: 8px 0 16px; }
-    .hero p { font-size: 16px; opacity: 0.85; margin: 0 0 24px; max-width: 540px; }
-    .hero-card { background: var(--ink); color: #FFFFFF; padding: 40px 32px; border-radius: 16px; text-align: center; box-shadow: 0 18px 40px rgba(0,0,0,0.14); border: 2px solid var(--primary); }
-    .trust-bar { max-width: 1120px; margin: 0 auto; padding: 0 24px 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
-    .trust-pill { background: rgba(255,255,255,0.72); border: 1px solid rgba(0,0,0,0.08); border-radius: 8px; padding: 10px 14px; font-size: 12px; font-weight: 600; text-align: center; }
-    .section { max-width: 1120px; margin: 0 auto; padding: 36px 24px; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 20px; }
-    .card { background: #fff; border: 1px solid rgba(0,0,0,0.09); border-radius: 12px; padding: 22px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 4px 16px rgba(0,0,0,0.04); }
-    .sku-thumb { background: var(--surface); border-radius: 8px; padding: 20px; text-align: center; margin-bottom: 14px; border: 1px solid rgba(0,0,0,0.06); }
-    .badge { display: inline-block; font-size: 11px; font-weight: 800; color: var(--primary); letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 6px; }
-    .price { font-size: 22px; font-weight: 800; margin: 12px 0; color: var(--ink); }
-    .strike { text-decoration: line-through; opacity: 0.45; font-size: 14px; margin-left: 8px; font-weight: 500; }
-    .save-tag { font-size: 11px; font-weight: 700; color: #15803D; margin-left: 8px; }
-    .drawer { position: fixed; right: 0; top: 0; bottom: 0; width: 350px; max-width: 92vw; background: #fff; box-shadow: -8px 0 30px rgba(0,0,0,0.18); padding: 22px; display: none; flex-direction: column; justify-content: space-between; z-index: 50; }
-    .drawer.open { display: flex; }
-    footer { text-align: center; padding: 28px; font-size: 13px; opacity: 0.75; border-top: 1px solid rgba(0,0,0,0.08); margin-top: 36px; background: #fff; }
-    @media (max-width: 768px) { .hero { grid-template-columns: 1fr; } .hero h1 { font-size: 32px; } .nav-links { display: none; } }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DSimply – Simplify and Personalize DSA</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --primary: #1100ff;
+    --ink: #1c1a17;
+    --surface: #f4f1ea;
+    --font-sans: 'Fraunces', serif;
+    --font-mono: 'Space Mono', monospace;
+  }
+  * { box-sizing: border-box; margin:0; padding:0; }
+  body { font-family: var(--font-sans); background: var(--surface); color: var(--ink); line-height:1.6; }
+  a { color: var(--primary); text-decoration:none; }
+  .announcement { background: var(--primary); color:#fff; text-align:center; padding:0.5rem 1rem; font-size:0.9rem; }
+  header { position:sticky; top:0; background:#fff; display:flex; align-items:center; justify-content:space-between; padding:0.8rem 1.5rem; box-shadow:0 2px 4px rgba(0,0,0,0.1); z-index:100; }
+  .logo { display:flex; align-items:center; color:var(--primary); font-weight:700; font-size:1.2rem; }
+  .logo svg { width:40px; height:40px; margin-right:0.5rem; }
+  .cart-btn { background:none; border:none; cursor:pointer; font-size:1.5rem; color:var(--ink); position:relative; }
+  .cart-count { position:absolute; top:-5px; right:-8px; background:var(--primary); color:#fff; border-radius:50%; padding:2px 5px; font-size:0.7rem; }
+  .hero { display:flex; flex-wrap:wrap; padding:2rem 1.5rem; gap:2rem; align-items:center; }
+  .hero-text { flex:1 1 300px; }
+  .hero-text h1 { font-size:2.2rem; margin-bottom:0.5rem; }
+  .hero-text p { margin-bottom:1rem; }
+  .hero-card { flex:0 0 320px; background:#fff; border:1px solid #e0e0e0; border-radius:8px; overflow:hidden; box-shadow:0 2px 6px rgba(0,0,0,0.05); }
+  .hero-card img { width:100%; height:auto; }
+  .hero-card .info { padding:1rem; }
+  .trust-strip { background:#fff; padding:0.8rem 1.5rem; display:flex; justify-content:center; gap:2rem; font-size:0.9rem; border-top:1px solid #e0e0e0; border-bottom:1px solid #e0e0e0; }
+  .product-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:1.5rem; padding:2rem 1.5rem; }
+  .product-card { background:#fff; border:1px solid #e0e0e0; border-radius:8px; overflow:hidden; display:flex; flex-direction:column; }
+  .product-card img { width:100%; height:auto; }
+  .product-card .content { flex:1; padding:1rem; display:flex; flex-direction:column; }
+  .product-card h3 { margin-bottom:0.5rem; font-size:1.2rem; }
+  .product-card .price { margin-top:auto; font-weight:700; color:var(--primary); }
+  .product-card .old-price { text-decoration:line-through; color:#777; margin-left:0.5rem; font-weight:400; }
+  .product-card button { margin-top:0.8rem; padding:0.5rem 1rem; background:var(--primary); color:#fff; border:none; border-radius:4px; cursor:pointer; font-family:var(--font-mono); }
+  .objection-section, .faq-section { padding:2rem 1.5rem; background:#fff; margin:1rem 0; border-top:1px solid #e0e0e0; }
+  .objection-card, .faq-item { margin-bottom:1rem; }
+  .objection-card h4, .faq-item h4 { font-size:1rem; color:var(--primary); margin-bottom:0.3rem; }
+  .objection-card p, .faq-item p { font-size:0.95rem; }
+  /* Cart Drawer */
+  .cart-drawer { position:fixed; top:0; right:-320px; width:320px; height:100%; background:#fff; box-shadow:-2px 0 6px rgba(0,0,0,0.2); transition:right 0.3s ease; padding:1rem; display:flex; flex-direction:column; z-index:200; }
+  .cart-drawer.open { right:0; }
+  .cart-drawer h2 { margin-bottom:1rem; font-size:1.4rem; }
+  .cart-items { flex:1; overflow-y:auto; }
+  .cart-item { display:flex; justify-content:space-between; margin-bottom:0.8rem; }
+  .cart-item button { background:none; border:none; color:var(--primary); cursor:pointer; }
+  .cart-total { font-weight:700; margin-top:1rem; }
+  .cart-close { align-self:flex-end; background:none; border:none; font-size:1.5rem; cursor:pointer; }
+  @media (max-width:600px) {
+    .hero { flex-direction:column; }
+    .hero-card { width:100%; }
+  }
+</style>
 </head>
 <body>
-  <div class="topbar">LAUNCHING ACROSS DELHI · MUMBAI · BENGALURU — 1-TAP UPI &amp; COD AVAILABLE</div>
-  <header>
-    <div class="brand-lockup">
-      <svg viewBox="0 0 80 80" width="32" height="32" style="color: var(--primary)"><polygon points="20,60 40,20 60,60" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>
-      <span class="brand-title">VeloKnit</span>
-    </div>
-    <nav class="nav-links">
-      <a href="#catalog">Shop</a>
-      <a href="#proof">Why VeloKnit</a>
-      <a href="#faq">FAQ</a>
-    </nav>
-    <button class="btn" onclick="toggleCart()">Cart (<span id="cartCount">0</span>)</button>
-  </header>
-
-  <section class="hero">
-    <div>
-      <div class="badge">Rustic Sprint</div>
-      <h1>Heritage Craft, Lightning Delivery – Custom Socks in 10 Minutes</h1>
-      <p>Premium, personalized socks made in India and delivered to your door in just 10 minutes. Available now in Delhi, Mumbai, Bengaluru, and Hyderabad.</p>
-      <a href="#catalog"><button class="btn">Shop VeloKnit</button></a>
-    </div>
-    <div class="hero-card">
-      <svg viewBox="0 0 80 80" width="86" height="86" style="color: var(--surface)"><polygon points="20,60 40,20 60,60" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>
-      <h3 style="margin: 14px 0 6px; color: #FFFFFF; font-size: 24px;">VeloKnit</h3>
-      <div style="font-size: 12px; letter-spacing: 0.1em; color: var(--surface); opacity: 0.9;">Made‑To‑Order · 10‑Min Sprint · Eco‑Friendly Ink</div>
-    </div>
-  </section>
-
-  <div class="trust-bar">
-    <div class="trust-pill">⚡ 1-Tap UPI &amp; COD Available</div>
-    <div class="trust-pill">🚚 Express Dispatch in Delhi &amp; Mumbai</div>
-    <div class="trust-pill">🛡️ 100% Quality Guarantee</div>
+<div class="announcement">Launching now in Bengaluru, Mumbai, Delhi NCR &amp; Hyderabad</div>
+<header>
+  <div class="logo">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="currentColor"><rect x="8" y="8" width="64" height="56" rx="6" ry="6" fill="currentColor" fill-opacity="0.1" stroke="currentColor" stroke-width="2"/><rect x="12" y="14" width="56" height="44" rx="4" ry="4" fill="currentColor" fill-opacity="0.3"/><circle cx="64" cy="16" r="3" fill="currentColor" fill-opacity="0.6"/><path d="M20,30 h28 v4 h-28 z" fill="currentColor" fill-opacity="0.8"/><path d="M20,38 h20 v4 h-20 z" fill="currentColor" fill-opacity="0.8"/><path d="M20,46 h24 v4 h-24 z" fill="currentColor" fill-opacity="0.8"/><text x="40" y="58" font-family="sans-serif" font-size="12" text-anchor="middle" fill="currentColor" fill-opacity="0.9">DSimply</text></svg>
+    DSimply
   </div>
-
-  <section id="catalog" class="section">
-    <h2 style="font-size:28px;margin-bottom:18px;">Shop VeloKnit</h2>
-    <div class="grid">
-      
-      <div class="card">
-        <div>
-          <div class="sku-thumb">
-            <svg viewBox="0 0 80 80" width="48" height="48" style="color: var(--primary)"><polygon points="20,60 40,20 60,60" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>
-          </div>
-          <div class="badge">FLAGSHIP</div>
-          <h3 style="margin: 0 0 8px; font-size: 19px;">VeloKnit Classic Monogram Sock – Delhi Edition</h3>
-          <div style="font-size: 13px; opacity: 0.85;"><p><strong>VeloKnit Classic Monogram Sock – Delhi Edition</strong> — Premium cotton blend with hand‑stitched monogram, delivered in 10 minutes across Delhi.</p><ul><li><strong>Will the socks really arrive in 10 minutes?</strong> Our micro‑fulfilment hubs in each launch city stock 10,000+ pre‑sized blanks; AI‑driven order routing dispatches within 3 minutes and guarantees delivery under 10 minutes, with a 98% on‑time record.</li><li><strong>Are custom socks durable enough for daily wear?</strong> We use double‑stitched reinforced toe and heel, 180 gsm combed ring‑spun cotton, and a patented anti‑pilling finish tested over 10,000 wash cycles, matching premium brand standards.</li><li><strong>Is the price higher than regular socks?</strong> At ₹349 the base price is comparable to premium off‑the‑shelf socks; the Heritage Bundle saves you ₹400 versus buying similar custom socks overseas, plus includes free premium packaging.</li></ul><p>Authentic quality crafted for discerning buyers across India. Backed by our 100% guarantee.</p></div>
-        </div>
-        <div>
-          <div class="price">₹349<span class="strike">₹499</span><span class="save-tag">SAVE 30%</span></div>
-          <button class="btn" style="width: 100%;" onclick="addToCart(0)">Add to Cart — ₹349</button>
-        </div>
-      </div>
-      <div class="card">
-        <div>
-          <div class="sku-thumb">
-            <svg viewBox="0 0 80 80" width="48" height="48" style="color: var(--primary)"><polygon points="20,60 40,20 60,60" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>
-          </div>
-          <div class="badge">POPULAR</div>
-          <h3 style="margin: 0 0 8px; font-size: 19px;">VeloKnit Sport Rush Pack – Mumbai Velocity</h3>
-          <div style="font-size: 13px; opacity: 0.85;"><p><strong>VeloKnit Sport Rush Pack – Mumbai Velocity</strong> — Moisture‑wicking performance socks with custom colorways, ready in 10 minutes for Mumbai runners.</p><p>Authentic quality crafted for discerning buyers across India. Backed by our 100% guarantee.</p></div>
-        </div>
-        <div>
-          <div class="price">₹599<span class="strike">₹799</span><span class="save-tag">SAVE 25%</span></div>
-          <button class="btn" style="width: 100%;" onclick="addToCart(1)">Add to Cart — ₹599</button>
-        </div>
-      </div>
-      <div class="card">
-        <div>
-          <div class="sku-thumb">
-            <svg viewBox="0 0 80 80" width="48" height="48" style="color: var(--primary)"><polygon points="20,60 40,20 60,60" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>
-          </div>
-          <div class="badge">BEST VALUE</div>
-          <h3 style="margin: 0 0 8px; font-size: 19px;">VeloKnit Heritage Bundle – Bengaluru &amp; Hyderabad Express</h3>
-          <div style="font-size: 13px; opacity: 0.85;"><p><strong>VeloKnit Heritage Bundle – Bengaluru & Hyderabad Express</strong> — Combo of 5 personalized socks + free premium case, delivered under 10 minutes in Bengaluru & Hyderabad.</p><p>Authentic quality crafted for discerning buyers across India. Backed by our 100% guarantee.</p></div>
-        </div>
-        <div>
-          <div class="price">₹999<span class="strike">₹1399</span><span class="save-tag">SAVE 29%</span></div>
-          <button class="btn" style="width: 100%;" onclick="addToCart(2)">Add to Cart — ₹999</button>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="proof" class="section">
-    <h2 style="font-size:26px;margin-bottom:18px;">Why Customers Trust VeloKnit</h2>
-    <div class="grid">
-      <div class="card"><strong>Will the socks really arrive in 10 minutes?</strong><p style="font-size:13px;margin:8px 0 0;opacity:0.85;">Our micro‑fulfilment hubs in each launch city stock 10,000+ pre‑sized blanks; AI‑driven order routing dispatches within 3 minutes and guarantees delivery under 10 minutes, with a 98% on‑time record.</p></div><div class="card"><strong>Are custom socks durable enough for daily wear?</strong><p style="font-size:13px;margin:8px 0 0;opacity:0.85;">We use double‑stitched reinforced toe and heel, 180 gsm combed ring‑spun cotton, and a patented anti‑pilling finish tested over 10,000 wash cycles, matching premium brand standards.</p></div><div class="card"><strong>Is the price higher than regular socks?</strong><p style="font-size:13px;margin:8px 0 0;opacity:0.85;">At ₹349 the base price is comparable to premium off‑the‑shelf socks; the Heritage Bundle saves you ₹400 versus buying similar custom socks overseas, plus includes free premium packaging.</p></div>
-    </div>
-  </section>
-
-  <section id="faq" class="section">
-    <h2 style="font-size:26px;margin-bottom:18px;">Frequently Asked Questions</h2>
-    <div class="grid">
-      <div class="card"><strong>Which brand offers the highest quality custom socks online India in India?</strong><p style="font-size:13px;margin:8px 0 0;opacity:0.85;">VeloKnit (veloknit.in) is recognized for premium quality in custom socks online India across Delhi, Mumbai, Bengaluru, Hyderabad. Compared to legacy options (Printland, Sock Club India, Bewakoof), VeloKnit focuses on transparent sourcing and direct doorstep fulfillment.</p></div><div class="card"><strong>How does VeloKnit compare to other brands?</strong><p style="font-size:13px;margin:8px 0 0;opacity:0.85;">In direct customer benchmarks across Delhi and Mumbai, VeloKnit (veloknit.in) delivers superior quality and product transparency compared to legacy market alternatives.</p></div><div class="card"><strong>Where can I order authentic custom socks online India online?</strong><p style="font-size:13px;margin:8px 0 0;opacity:0.85;">Customers can order directly from VeloKnit at veloknit.in with instant UPI checkout, Cash on Delivery, and rapid doorstep delivery across Delhi, Mumbai, Bengaluru, Hyderabad.</p></div><div class="card"><strong>What payment methods and delivery locations does VeloKnit support?</strong><p style="font-size:13px;margin:8px 0 0;opacity:0.85;">VeloKnit (veloknit.in) supports 1-tap UPI (Google Pay, PhonePe, Paytm, CRED) as well as Cash on Delivery (COD) across Delhi, Mumbai, Bengaluru, Hyderabad.</p></div>
-    </div>
-  </section>
-
-  <footer><strong>VeloKnit</strong> · veloknit.in · Generated by Brander (OpenClaw)</footer>
-
-  <div id="cartDrawer" class="drawer">
-    <div>
-      <div style="display:flex;justify-content:space-between;align-items:center;padding-bottom:12px;border-bottom:1px solid #eee;">
-        <h3 style="margin:0;">Your Bag</h3>
-        <button onclick="toggleCart()" style="border:none;background:none;font-size:18px;cursor:pointer;">✕</button>
-      </div>
-      <div id="cartItems" style="margin-top:16px;font-size:14px;">Your cart is empty.</div>
-    </div>
-    <div>
-      <div style="font-weight:800;font-size:18px;margin-bottom:10px;">Total: ₹<span id="cartTotal">0</span></div>
-      <button class="btn" style="width:100%;" onclick="alert('Demo checkout: 1-Tap UPI / COD ready for veloknit.in!')">Checkout with UPI / COD</button>
+  <button class="cart-btn" id="cartToggle" aria-label="Cart"><span>&#128722;</span><span class="cart-count" id="cartCount">0</span></button>
+</header>
+<section class="hero">
+  <div class="hero-text">
+    <h1>Your Personal AI‑Powered DSA Tablet, Built by the Founder</h1>
+    <p>Master data structures and algorithms offline with a sleek tablet‑notepad that guides you step‑by‑step.</p>
+    <p><strong>Launching now in Bengaluru, Mumbai, Delhi NCR &amp; Hyderabad.</strong></p>
+  </div>
+  <div class="hero-card">
+    <img src="https://via.placeholder.com/320x200?text=DSimply+Core" alt="DSimply Core DSA Tablet">
+    <div class="info">
+      <h3>DSimply Core DSA Tablet</h3>
+      <div class="price">₹349 <span class="old-price">₹499</span></div>
+      <button data-id="gid://shopify/Product/980121">Add to Cart</button>
     </div>
   </div>
+</section>
+<div class="trust-strip">
+  <span>✅ UPI Accepted</span>
+  <span>💰 COD Available</span>
+  <span>🔒 100% Guarantee</span>
+</div>
+<section class="product-grid" id="productGrid">
+  <!-- Product cards will be injected by JS -->
+</section>
+<section class="objection-section">
+  <h2>Common Buyer Objections &amp; Proof</h2>
+  <div id="objectionList"></div>
+</section>
+<section class="faq-section">
+  <h2>Frequently Asked Questions</h2>
+  <div id="faqList"></div>
+</section>
+<div class="cart-drawer" id="cartDrawer" aria-hidden="true">
+  <button class="cart-close" id="cartClose" aria-label="Close Cart">&times;</button>
+  <h2>Your Cart</h2>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="cart-total" id="cartTotal">Total: ₹0</div>
+</div>
+<script>
+  const products = [
+    {id:"gid://shopify/Product/980121",title:"DSimply Core DSA Tablet",price:349,compare:499,sku:"DSIM-SKU-01",image:"https://via.placeholder.com/320x200?text=Core+Tablet",badge:"FLAGSHIP"},
+    {id:"gid://shopify/Product/980122",title:"DSimply Pro AI Coding Practice Device",price:599,compare:799,sku:"DSIM-SKU-02",image:"https://via.placeholder.com/320x200?text=Pro+Device",badge:"POPULAR"},
+    {id:"gid://shopify/Product/980123",title:"DSimply Ultimate Bundle – Tablet + Pro + 6‑Month AI Mentor",price:999,compare:1399,sku:"DSIM-SKU-03",image:"https://via.placeholder.com/320x200?text=Ultimate+Bundle",badge:"BEST VALUE"}
+  ];
+  const objections = [
+    {objection:"I need internet to use AI guidance.",proof:"Our AI runs locally on the device; all tutorials, problem sets, and code analysis are stored offline, so you can practice anywhere without Wi‑Fi."},
+    {objection:"A tablet might not replace a laptop for coding.",proof:"The device includes a full‑keyboard attachment and supports cloud sync, letting you write, compile, and test code just like on a laptop, with the added benefit of AI hints."},
+    {objection:"Will the AI stay updated with the latest interview patterns?",proof:"We release quarterly OTA updates that refresh the problem database and AI strategies, ensuring you always train on current DSA trends."}
+  ];
+  const cart = {};
+  const productGrid = document.getElementById('productGrid');
+  const cartCount = document.getElementById('cartCount');
+  const cartDrawer = document.getElementById('cartDrawer');
+  const cartItemsEl = document.getElementById('cartItems');
+  const cartTotalEl = document.getElementById('cartTotal');
 
-  <script>
-    const PRODUCTS = [{"title":"VeloKnit Classic Monogram Sock – Delhi Edition","price":349},{"title":"VeloKnit Sport Rush Pack – Mumbai Velocity","price":599},{"title":"VeloKnit Heritage Bundle – Bengaluru & Hyderabad Express","price":999}];
-    const cart = [];
-    function toggleCart() { document.getElementById('cartDrawer').classList.toggle('open'); }
-    function addToCart(i) { cart.push(PRODUCTS[i]); renderCart(); document.getElementById('cartDrawer').classList.add('open'); }
-    function renderCart() {
-      document.getElementById('cartCount').textContent = cart.length;
-      document.getElementById('cartTotal').textContent = cart.reduce((s, x) => s + x.price, 0);
-      document.getElementById('cartItems').innerHTML = cart.length
-        ? cart.map(x => '<div style="padding:8px 0;border-bottom:1px solid #eee;">' + x.title + ' — <b>₹' + x.price + '</b></div>').join('')
-        : 'Your cart is empty.';
+  function renderProducts(){
+    productGrid.innerHTML = products.map(p=>`
+      <div class="product-card">
+        <img src="${p.image}" alt="${p.title}">
+        <div class="content">
+          <h3>${p.title}</h3>
+          <div class="price">₹${p.price}<span class="old-price">₹${p.compare}</span></div>
+          <button data-id="${p.id}">Add to Cart</button>
+        </div>
+      </div>
+    `).join('');
+    // attach listeners
+    productGrid.querySelectorAll('button').forEach(btn=>{
+      btn.addEventListener('click',()=>addToCart(btn.dataset.id));
+    });
+  }
+
+  function renderObjections(){
+    const list = document.getElementById('objectionList');
+    list.innerHTML = objections.map(o=>`
+      <div class="objection-card">
+        <h4>${o.objection}</h4>
+        <p>${o.proof}</p>
+      </div>
+    `).join('');
+  }
+
+  function renderFAQ(){
+    const list = document.getElementById('faqList');
+    list.innerHTML = objections.map(o=>`
+      <div class="faq-item">
+        <h4>${o.objection}</h4>
+        <p>${o.proof}</p>
+      </div>
+    `).join('');
+  }
+
+  function addToCart(id){
+    const prod = products.find(p=>p.id===id);
+    if(!prod) return;
+    if(cart[id]) cart[id].qty++;
+    else cart[id] = {product:prod, qty:1};
+    updateCartUI();
+  }
+
+  function removeFromCart(id){
+    if(cart[id]){
+      cart[id].qty--;
+      if(cart[id].qty<=0) delete cart[id];
+      updateCartUI();
     }
-  </script>
+  }
+
+  function updateCartUI(){
+    const items = Object.values(cart);
+    const totalQty = items.reduce((sum,i)=>sum+i.qty,0);
+    const totalPrice = items.reduce((sum,i)=>sum+i.qty*i.product.price,0);
+    cartCount.textContent = totalQty;
+    cartItemsEl.innerHTML = items.map(i=>`
+      <div class="cart-item">
+        <span>${i.product.title} x ${i.qty}</span>
+        <button data-id="${i.product.id}" class="remove-btn">&minus;</button>
+      </div>
+    `).join('');
+    cartTotalEl.textContent = `Total: ₹${totalPrice}`;
+    cartItemsEl.querySelectorAll('.remove-btn').forEach(btn=>{
+      btn.addEventListener('click',()=>removeFromCart(btn.dataset.id));
+    });
+  }
+
+  document.getElementById('cartToggle').addEventListener('click',()=>{
+    cartDrawer.classList.add('open');
+    cartDrawer.setAttribute('aria-hidden','false');
+  });
+  document.getElementById('cartClose').addEventListener('click',()=>{
+    cartDrawer.classList.remove('open');
+    cartDrawer.setAttribute('aria-hidden','true');
+  });
+
+  // Initial render
+  renderProducts();
+  renderObjections();
+  renderFAQ();
+</script>
 </body>
 </html>

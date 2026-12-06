@@ -31,6 +31,7 @@ export function getApiConfig() {
   return {
     groqKey: process.env.GROQ_API_KEY || process.env.LLM_API_KEY || '',
     groqModel: process.env.GROQ_MODEL || process.env.LLM_MODEL || 'openai/gpt-oss-120b',
+    geminiKey: process.env.GEMINI_API_KEY || process.env.NANOBANANA_API_KEY || '',
     tavilyKey: process.env.TAVILY_API_KEY || '',
     googleCx: process.env.GOOGLE_SEARCH_CX || '',
     googleKey: process.env.GOOGLE_SEARCH_API_KEY || '',
@@ -398,4 +399,80 @@ export async function checkDomainLiveDNS(domain: string): Promise<boolean> {
     }
     return true;
   }
+}
+
+/**
+ * Real Nano Banana (Gemini Image Generation) API + Free Zero-Key Fallback:
+ * 1. Uses official Gemini Image Gen when GEMINI_API_KEY / NANOBANANA_API_KEY is set.
+ * 2. Falls back to Pollinations free image endpoint (zero API key required) and saves PNG locally.
+ */
+export async function generateNanoBananaImage(
+  prompt: string,
+  fileSlug: string
+): Promise<string | null> {
+  const { geminiKey } = getApiConfig();
+  const safeSlug = fileSlug.toLowerCase().replace(/[^a-z0-9-_]+/g, '-').replace(/(^-|-$)/g, '') || 'logo';
+  const logosDir = path.resolve(process.cwd(), 'output', 'logos');
+
+  // Tier 1: Official Gemini / Nano Banana API
+  if (geminiKey && !geminiKey.includes('your_')) {
+    const models = ['gemini-2.5-flash-image', 'gemini-2.0-flash-exp-image-generation'];
+    for (const model of models) {
+      try {
+        const controller = new AbortController();
+        const timer = setTimeout(() => controller.abort(), 35_000);
+        const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(geminiKey)}`;
+        const res = await fetch(url, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            contents: [{ parts: [{ text: prompt }] }],
+            generationConfig: { responseModalities: ['IMAGE'] },
+          }),
+          signal: controller.signal,
+        });
+        clearTimeout(timer);
+        if (!res.ok) continue;
+
+        const payload: any = await res.json();
+        const parts = payload?.candidates?.[0]?.content?.parts || [];
+        const imgPart = parts.find((p: any) => p?.inlineData?.data);
+        if (!imgPart?.inlineData?.data) continue;
+
+        fs.mkdirSync(logosDir, { recursive: true });
+        const filename = `${safeSlug}-${Date.now().toString(36)}.png`;
+        fs.writeFileSync(path.join(logosDir, filename), Buffer.from(imgPart.inlineData.data, 'base64'));
+        return `/api/assets/logos/${filename}`;
+      } catch {
+        // Try next model
+      }
+    }
+  }
+
+  // Tier 2: Free Zero-Key Image Fallback (Pollinations)
+  try {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 30_000);
+    const seed = Math.floor(Math.random() * 100000);
+    const freeUrl = `https://image.pollinations.ai/prompt/${encodeURIComponent(prompt)}?width=512&height=512&nologo=true&seed=${seed}`;
+    const res = await fetch(freeUrl, {
+      headers: { 'User-Agent': UA },
+      signal: controller.signal,
+    });
+    clearTimeout(timer);
+    const contentType = res.headers.get('content-type') || '';
+    if (res.ok && contentType.startsWith('image/')) {
+      const buf = Buffer.from(await res.arrayBuffer());
+      if (buf.length > 1000) {
+        fs.mkdirSync(logosDir, { recursive: true });
+        const filename = `${safeSlug}-${Date.now().toString(36)}.png`;
+        fs.writeFileSync(path.join(logosDir, filename), buf);
+        return `/api/assets/logos/${filename}`;
+      }
+    }
+  } catch {
+    // Fall back to SVG emblem if network is offline
+  }
+
+  return null;
 }

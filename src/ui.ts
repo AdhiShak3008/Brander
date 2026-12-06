@@ -1006,6 +1006,10 @@ export function renderAppHtml(): string {
      * Renders Nanobanana 2 generated custom SVG elements with responsive styling and viewBox scaling
      */
     function buildVectorEmblemSvg(conceptOrMotif, primaryHex, inkHex, surfaceHex, size = 48) {
+      const imgUrl = typeof conceptOrMotif === 'object' && conceptOrMotif !== null ? conceptOrMotif.image_url : null;
+      if (imgUrl && typeof imgUrl === 'string' && (imgUrl.startsWith('/api/assets/logos/') || imgUrl.startsWith('data:image/'))) {
+        return \`<img src="\${imgUrl}" alt="Brand Logo" width="\${size}" height="\${size}" style="width:\${size}px;height:\${size}px;border-radius:14px;object-fit:cover;border:2px solid \${primaryHex};background:\${surfaceHex};" />\`;
+      }
       const customSvg = typeof conceptOrMotif === 'object' && conceptOrMotif !== null ? conceptOrMotif.custom_svg_elements : null;
       if (customSvg && typeof customSvg === 'string' && customSvg.includes('<')) {
         return \`<svg width="\${size}" height="\${size}" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" style="color: \${primaryHex};" class="nanobanana-mark">

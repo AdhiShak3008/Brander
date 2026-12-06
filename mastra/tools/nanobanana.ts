@@ -1,6 +1,6 @@
 import { z } from 'zod';
 import { createTool } from '../core.js';
-import { callGroqJSON } from '../llm.js';
+import { callGroqJSON, generateNanoBananaImage } from '../llm.js';
 import { LogoConcept, LogoConceptSchema } from '../memory/schema.js';
 
 function hexToRgb(hex: string): [number, number, number] | null {
@@ -226,7 +226,7 @@ EXECUTION GUIDELINES:
    - Invent 3 completely unexpected, phonetically memorable brand names that feel like real cult brands. Avoid cliché naming patterns.
    - Taglines should be punchy, thought-provoking, or manifesto-style (3-6 words).
 2. BESPOKE MULTI-ASSET VECTOR SYSTEM ("custom_svg_elements", "monogram_svg", "pattern_svg", "packaging_mockup_prompt"):
-   - "custom_svg_elements": Design the primary vector emblem inside a viewBox="0 0 80 80" canvas (coordinates 8..72) using <path>, <circle>, <rect>, <polygon>, <ellipse>, <line> with stroke="currentColor" and fill="currentColor".
+   - "custom_svg_elements": Design a RICH, recognizable multi-layered vector emblem inside viewBox="0 0 80 80" (coordinates 8..72) using 6 to 12 coordinated SVG elements (<path>, <circle>, <rect>, <polygon>, <ellipse>). Do NOT draw just 1 or 2 thin lines! Combine solid filled silhouettes (fill="currentColor" fill-opacity="0.2" to "0.95") with crisp outlines and recognizable product/symbol shapes.
    - "monogram_svg": Design a compact favicon / app-icon monogram (also viewBox="0 0 80 80") using initials or a simplified glyph.
    - "pattern_svg": Design a minimal geometric unboxing/tissue-paper tile pattern inside viewBox="0 0 80 80".
    - "packaging_mockup_prompt": A physical product-in-context mockup prompt matched to the actual product form factor (e.g., dropper bottle, kraft pouch, rigid box).
@@ -281,7 +281,7 @@ Market Research Context: ${context.brand_context}`,
     );
 
     const usedNames = new Set<string>();
-    return data.concepts.map((c, idx) => {
+    const concepts = data.concepts.map((c, idx) => {
       let name =
         idx === 0 && context.locked_name
           ? context.locked_name.trim()
@@ -317,5 +317,18 @@ Market Research Context: ${context.brand_context}`,
         contrast_audit: buildContrastAudit(pal),
       };
     });
+
+    // Attempt real Nano Banana (Gemini Image Gen) raster logo generation when GEMINI_API_KEY is configured
+    await Promise.all(
+      concepts.map(async (c, idx) => {
+        const imgPrompt = `Clean, iconic, flat vector-style brand logo mark for "${c.name}" (${raw}). Style: ${c.mood}. Colors: ${c.palette[0]} primary, ${c.palette[1]} dark ink on ${c.palette[2]} solid background. Centered emblem, professional brand identity, no clutter, no mockup frame. ${c.nanobanana_prompt}`;
+        const realUrl = await generateNanoBananaImage(imgPrompt, `${c.name}-${idx}`);
+        if (realUrl) {
+          c.image_url = realUrl;
+        }
+      })
+    );
+
+    return concepts;
   },
 });
