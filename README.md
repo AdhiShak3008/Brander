@@ -1,4 +1,14 @@
-﻿# Brander (Brander) â€” Intelligent Multi-Agent Brand Launch Engine
+﻿---
+title: Brander
+emoji: 🚀
+colorFrom: yellow
+colorTo: gray
+sdk: docker
+app_port: 7860
+pinned: false
+---
+
+# Brander — Intelligent Multi-Agent Brand Launch Engine
 
 > **One product thesis in. A strategy-vetted, launch-ready D2C brand, storefront, and asset kit out.**  
 > Built with **TypeScript**, **Zod**, **Mastra-style Agent Primitives**, **Nanobanana 2**, and **Mem0 Shared Memory**.

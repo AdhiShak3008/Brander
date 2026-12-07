@@ -1,0 +1,7 @@
+node_modules/
+.git/
+.env
+.mem0-store.json
+.mem0-user-profile.json
+output/logos/
+output/Adhi_Shakthi_Cover_Letter_*

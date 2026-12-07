@@ -267,8 +267,8 @@ async function startServer() {
     }
   });
 
-  server.listen(PORT, () => {
-    console.log(`\nðŸš€ BRANDER STUDIO LIVE AT: http://localhost:${PORT}`);
+  server.listen(PORT, '0.0.0.0', () => {
+    console.log(`\n🚀 BRANDER STUDIO LIVE AT: http://localhost:${PORT}`);
   });
 }
 
