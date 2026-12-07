@@ -1,4 +1,4 @@
-﻿import { executeAdsAgent } from '../agents/ads.js';
+import { executeAdsAgent } from '../agents/ads.js';
 import { executeDomainAgent } from '../agents/domain.js';
 import { executeGTMAgent } from '../agents/gtm.js';
 import { generateTailoredQuestions, runOrchestratorIntake } from '../agents/orchestrator.js';
@@ -155,7 +155,7 @@ export class BranderWorkflow {
         namespace,
         rawIdea:
           snap.idea?.raw ||
-          'I want to sell custom socks delivered in 10 minutes â€” like Zepto but for socks.',
+          'I want to sell custom socks delivered in 10 minutes — like Zepto but for socks.',
         clarifications: snap.clarifications,
       });
     }

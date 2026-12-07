@@ -1,4 +1,4 @@
-﻿import fs from 'node:fs';
+import fs from 'node:fs';
 import path from 'node:path';
 import {
   BranderMemory,
@@ -284,7 +284,7 @@ export class Mem0Store {
     const shopifyAccentHex = mem.shopify.theme_settings?.current?.colors_accent_1;
     const paletteMatch = primaryHex === shopifyAccentHex;
     checks.push({
-      name: 'Visual â†’ Shopify Palette Compounding',
+      name: 'Visual → Shopify Palette Compounding',
       passed: paletteMatch,
       detail: `mem0.visual.palette[0] (${primaryHex}) === shopify.theme_settings.colors_accent_1 (${shopifyAccentHex})`,
     });
@@ -297,7 +297,7 @@ export class Mem0Store {
         p.seo_keywords_used.map(k => k.toLowerCase()).includes(primaryKeyword)
     );
     checks.push({
-      name: 'Research â†’ Shopify Keyword Compounding',
+      name: 'Research → Shopify Keyword Compounding',
       passed: usedInProducts,
       detail: `Primary keyword "${mem.research.keywords.primary[0]}" injected into Shopify catalog descriptions`,
     });
@@ -312,7 +312,7 @@ export class Mem0Store {
       mem.gtm &&
       mem.ads.meta_ads[0]?.audience.cities.some(c => mem.gtm!.launch_cities.includes(c));
     checks.push({
-      name: 'Visual + GTM â†’ Performance Ads Compounding',
+      name: 'Visual + GTM → Performance Ads Compounding',
       passed: Boolean(brandInAds && citiesInAds),
       detail: `Ads inherited brand "${mem.visual.brand_name}" and GTM cities [${mem.gtm?.launch_cities.join(', ')}]`,
     });
@@ -322,7 +322,7 @@ export class Mem0Store {
       f.answer_citation_block.toLowerCase().includes((mem.domains?.recommended || '').toLowerCase())
     );
     checks.push({
-      name: 'Domain + Research â†’ GEO Citation Compounding',
+      name: 'Domain + Research → GEO Citation Compounding',
       passed: domainInGeo,
       detail: `GEO FAQ citation blocks reference verified domain "${mem.domains?.recommended}"`,
     });

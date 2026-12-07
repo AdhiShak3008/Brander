@@ -1,4 +1,4 @@
-﻿import fs from 'node:fs';
+import fs from 'node:fs';
 import path from 'node:path';
 import { z } from 'zod';
 import { Agent } from '../core.js';
@@ -30,7 +30,7 @@ export function buildWebsiteLlmPrompt(mem: BranderMemory): string {
 1. BRAND IDENTITY & DESIGN SYSTEM:
 - Brand Name: ${brand}
 - Tagline: ${concept?.tagline || 'Signature Edition'}
-- Creative Archetype / Vibe: ${mem.visual?.mood || 'Category Leader'} â€” ${mem.visual?.ad_vibe_direction || ''}
+- Creative Archetype / Vibe: ${mem.visual?.mood || 'Category Leader'} — ${mem.visual?.ad_vibe_direction || ''}
 - Color Palette:
   - Primary Accent: ${p0}
   - Deep Ink / Text: ${p1}
@@ -46,8 +46,8 @@ export function buildWebsiteLlmPrompt(mem: BranderMemory): string {
 - Target Launch Cities: ${(mem.gtm?.launch_cities || ['Mumbai', 'Bengaluru']).join(', ')}
 - Layout Section Order: ${(mem.shopify?.homepage_sections?.layout_strategy || ['hero_banner', 'featured_collection', 'buyer_objection_faq']).join(' -> ')}
 
-3. PRODUCT CATALOG (â‚¹ INR):
-${products.map((p, i) => `- SKU ${i + 1}: ${p.title} (${p.badge}) â€” â‚¹${p.price_inr} (Compare at â‚¹${p.compare_at_price_inr})\n  Copy: ${p.description_html.replace(/<[^>]+>/g, '')}`).join('\n')}
+3. PRODUCT CATALOG (₹ INR):
+${products.map((p, i) => `- SKU ${i + 1}: ${p.title} (${p.badge}) — ₹${p.price_inr} (Compare at ₹${p.compare_at_price_inr})\n  Copy: ${p.description_html.replace(/<[^>]+>/g, '')}`).join('\n')}
 
 4. BUYER OBJECTION KILLERS (INCLUDE AS TRUST SECTION):
 ${objections.map(o => `- Q: ${o.objection}\n  A: ${o.proof_answer}`).join('\n')}
