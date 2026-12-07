@@ -1,4 +1,4 @@
-import { z } from 'zod';
+﻿import { z } from 'zod';
 import { createTool } from '../core.js';
 import { mem0, MemoryKey } from '../memory/mem0.js';
 
@@ -63,7 +63,7 @@ export const writeMem0 = createTool({
 
 export const delegateToAgent = createTool({
   id: 'delegateToAgent',
-  description: 'Delegate execution to a specialist agent in the OpenClaw DAG.',
+  description: 'Delegate execution to a specialist agent in the Brander DAG.',
   inputSchema: z.object({
     agentId: z.string(),
     namespace: z.string().default('prod/active-brand-01'),

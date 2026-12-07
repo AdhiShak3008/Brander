@@ -1,10 +1,10 @@
-export function renderAppHtml(): string {
+﻿export function renderAppHtml(): string {
   return `<!DOCTYPE html>
 <html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>BRANDER (OpenClaw) // Launch Your Brand with 8 AI Specialists</title>
+  <title>BRANDER (Brander) // Launch Your Brand with 8 AI Specialists</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&family=Space+Mono:wght@400;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
@@ -202,7 +202,7 @@ export function renderAppHtml(): string {
         <div class="w-6 h-6 flex items-center justify-center font-mono-tech font-black text-xs btn-primary-ink">B</div>
         <div>
           <span class="font-bold tracking-tight text-sm">BRANDER</span>
-          <span class="hidden sm:inline-block text-xs font-mono-tech ml-1 px-1.5 py-0.5 surface-subtle">OpenClaw Mastra</span>
+          <span class="hidden sm:inline-block text-xs font-mono-tech ml-1 px-1.5 py-0.5 surface-subtle">Brander Mastra</span>
         </div>
       </a>
 
@@ -212,7 +212,7 @@ export function renderAppHtml(): string {
       <div class="flex items-center gap-1.5 text-xs">
         <span class="font-mono-tech" style="color: var(--ink-muted);">ACTIVE BRAND:</span>
         <div id="activeBrandBadge" class="surface-card px-2.5 py-1 text-xs font-bold font-mono-tech max-w-[240px] truncate">
-          ✨ <span class="dyn-brand-name">Awaiting Idea</span>
+          âœ¨ <span class="dyn-brand-name">Awaiting Idea</span>
         </div>
       </div>
     </div>
@@ -244,24 +244,24 @@ export function renderAppHtml(): string {
       </a>
 
       <a href="/glossary" onclick="return navTo(event, '/glossary')" class="btn-cockpit px-2.5 py-1 text-xs font-mono-tech font-semibold flex items-center gap-1" style="background-color: var(--accent-orange-soft); color: var(--accent-orange);">
-        <span>📖 Simple Guide</span>
+        <span>ðŸ“– Simple Guide</span>
       </a>
 
       <button onclick="toggleTheme()" id="themeToggleBtn" class="btn-cockpit surface-card px-2.5 py-1 text-xs font-mono-tech font-semibold">
-        🌙 Dark
+        ðŸŒ™ Dark
       </button>
     </div>
   </header>
 
   <!-- ===================================================================== -->
-  <!-- ROUTE /login : STAGE 00 — ANIMATED LOGIN & 5-SECOND EXPLAINER         -->
+  <!-- ROUTE /login : STAGE 00 â€” ANIMATED LOGIN & 5-SECOND EXPLAINER         -->
   <!-- ===================================================================== -->
   <main id="stage0" class="flex-1 bg-dot-matrix p-6 md:p-10 flex items-center justify-center">
     <div class="max-w-6xl w-full grid grid-cols-1 lg:grid-cols-12 gap-8 items-center animate-stage">
       <div class="lg:col-span-7 space-y-6">
         <div class="inline-flex items-center gap-2 px-3 py-1 retro-box text-xs font-mono-tech font-bold">
           <span class="w-2 h-2 rounded-full bg-[#FF4F00]"></span>
-          <span>NO CODING · NO MARKETING JARGON · 1 SENTENCE TO LAUNCH</span>
+          <span>NO CODING Â· NO MARKETING JARGON Â· 1 SENTENCE TO LAUNCH</span>
         </div>
 
         <h1 class="font-editorial text-5xl md:text-6xl leading-[1.05] tracking-tight">
@@ -270,14 +270,14 @@ export function renderAppHtml(): string {
         </h1>
 
         <p class="text-base" style="color: var(--ink-secondary);">
-          Normally, starting a brand means hiring a market researcher, a logo designer, a website coder, and an ad agency. With <strong>Brander (OpenClaw)</strong>, you type your idea in plain English—and <strong>8 AI Specialists</strong> build everything while sharing notes in <a href="/glossary" onclick="return navTo(event, '/glossary')" class="glossary-term">Shared Team Memory (Mem0)</a>.
+          Normally, starting a brand means hiring a market researcher, a logo designer, a website coder, and an ad agency. With <strong>Brander (Brander)</strong>, you type your idea in plain Englishâ€”and <strong>8 AI Specialists</strong> build everything while sharing notes in <a href="/glossary" onclick="return navTo(event, '/glossary')" class="glossary-term">Shared Team Memory (Mem0)</a>.
         </p>
 
         <div class="retro-box p-5 space-y-4">
           <div class="flex items-center justify-between">
-            <span class="font-mono-tech text-xs font-bold">⚡ CLICK ANY SPECIALIST BELOW (OR RIGHT-CLICK → OPEN IN NEW WINDOW):</span>
+            <span class="font-mono-tech text-xs font-bold">âš¡ CLICK ANY SPECIALIST BELOW (OR RIGHT-CLICK â†’ OPEN IN NEW WINDOW):</span>
             <button onclick="runMiniDemoAnimation()" class="btn-cockpit px-2.5 py-1 text-xs font-mono-tech font-bold" style="background-color: var(--accent-orange); color: #FFF;">
-              ▶ Replay Animation
+              â–¶ Replay Animation
             </button>
           </div>
 
@@ -310,7 +310,7 @@ export function renderAppHtml(): string {
             <a href="/brand-kit/reels-ads" onclick="return navTo(event, '/brand-kit/reels-ads')" class="worker-card route-link surface-card p-2.5 block hover:border-[#FF4F00]">
               <div class="font-mono-tech font-bold text-[#FF4F00]">06. Ad Manager</div>
               <div class="font-semibold mt-0.5">Instagram & Google Ads</div>
-              <div style="color: var(--ink-muted);">Starts at ₹500/day budget</div>
+              <div style="color: var(--ink-muted);">Starts at â‚¹500/day budget</div>
             </a>
             <a href="/brand-kit/ai-search" onclick="return navTo(event, '/brand-kit/ai-search')" class="worker-card route-link surface-card p-2.5 block hover:border-[#FF4F00]">
               <div class="font-mono-tech font-bold text-[#FF4F00]">07. Search Booster</div>
@@ -333,7 +333,7 @@ export function renderAppHtml(): string {
               <div class="font-mono-tech text-xs font-bold" style="color: var(--accent-orange);">FOUNDER COCKPIT PASS</div>
               <h2 class="font-editorial text-3xl mt-0.5">Sign in to your workshop</h2>
             </div>
-            <div class="w-10 h-10 flex items-center justify-center font-mono-tech font-bold text-lg btn-primary-ink">→</div>
+            <div class="w-10 h-10 flex items-center justify-center font-mono-tech font-bold text-lg btn-primary-ink">â†’</div>
           </div>
 
           <div class="space-y-3">
@@ -346,11 +346,11 @@ export function renderAppHtml(): string {
               <label class="block font-mono-tech text-xs font-bold mb-1">DISPLAY STYLE</label>
               <div class="grid grid-cols-2 gap-2">
                 <button onclick="setExplainMode('simple')" id="modeSimpleBtn" class="btn-cockpit p-2.5 text-left btn-primary-ink">
-                  <div class="font-mono-tech text-xs font-bold">🟢 Simple Mode</div>
+                  <div class="font-mono-tech text-xs font-bold">ðŸŸ¢ Simple Mode</div>
                   <div class="text-xs opacity-80 mt-0.5">Plain everyday English</div>
                 </button>
                 <button onclick="setExplainMode('pro')" id="modeProBtn" class="btn-cockpit p-2.5 text-left surface-card">
-                  <div class="font-mono-tech text-xs font-bold">⚙️ Engineer Mode</div>
+                  <div class="font-mono-tech text-xs font-bold">âš™ï¸ Engineer Mode</div>
                   <div class="text-xs opacity-80 mt-0.5">Show Mastra & Mem0 JSON</div>
                 </button>
               </div>
@@ -358,13 +358,13 @@ export function renderAppHtml(): string {
           </div>
 
           <a href="/idea" onclick="return navTo(event, '/idea')" class="block text-center w-full py-3.5 btn-cockpit font-mono-tech text-xs font-bold tracking-wide" style="background-color: var(--accent-orange); color: #FFFFFF;">
-            ENTER BRAND WORKSHOP (START STEP 1) →
+            ENTER BRAND WORKSHOP (START STEP 1) â†’
           </a>
 
           <div class="pt-3 flex items-center justify-between text-xs font-mono-tech" style="border-top: 1px solid var(--border-hairline); color: var(--ink-muted);">
             <span>Want to inspect the finished brand kit right away?</span>
             <a href="/brand-kit/master-plan" onclick="return navTo(event, '/brand-kit/master-plan')" class="underline font-bold" style="color: var(--ink);">
-              Open Finished Kit →
+              Open Finished Kit â†’
             </a>
           </div>
         </div>
@@ -373,7 +373,7 @@ export function renderAppHtml(): string {
   </main>
 
   <!-- ===================================================================== -->
-  <!-- ROUTE /idea : STAGE 01 — YOUR BUSINESS IDEA                           -->
+  <!-- ROUTE /idea : STAGE 01 â€” YOUR BUSINESS IDEA                           -->
   <!-- ===================================================================== -->
   <main id="stage1" class="hidden flex-1 flex flex-col justify-center bg-dot-matrix p-6 md:p-10">
     <div class="max-w-3xl w-full mx-auto retro-box-lg p-8 animate-stage">
@@ -394,38 +394,38 @@ export function renderAppHtml(): string {
 
       <div class="surface-card p-4 mb-5" style="border: 1.5px solid var(--border-strong);">
         <label class="block font-mono-tech text-xs font-bold mb-2" style="color: var(--accent-orange);">
-          ✍️ DESCRIBE YOUR PRODUCT OR SERVICE IN YOUR OWN WORDS:
+          âœï¸ DESCRIBE YOUR PRODUCT OR SERVICE IN YOUR OWN WORDS:
         </label>
         <textarea id="founderPromptInput" rows="3" placeholder="e.g. Describe what you make, the key ingredients or materials, who it is for, and why customers will love it..." class="w-full text-base font-semibold bg-transparent focus:outline-none resize-none"></textarea>
 
         <div class="flex flex-wrap items-center justify-between gap-2 pt-3 mt-3" style="border-top: 1px solid var(--border-hairline);">
           <div class="text-xs font-mono-tech" style="color: var(--ink-muted);">
-            ⚡ No pre-sets. Mastra Orchestrator + Nanobanana 2 will build everything from scratch.
+            âš¡ No pre-sets. Mastra Orchestrator + Nanobanana 2 will build everything from scratch.
           </div>
 
           <a href="/questions" onclick="return submitIdeaAndGenerateQuestions(event)" id="btnStep1Next" class="btn-cockpit btn-primary-ink px-5 py-2.5 font-mono-tech text-xs font-bold">
-            ANALYZE PRODUCT & TAILOR 4 SCOPING QUESTIONS →
+            ANALYZE PRODUCT & TAILOR 4 SCOPING QUESTIONS â†’
           </a>
         </div>
       </div>
 
       <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
         <div class="p-3 surface-card flex items-start gap-2.5">
-          <span class="text-base">🎨</span>
+          <span class="text-base">ðŸŽ¨</span>
           <div>
             <div class="font-bold">Ad Vibe & Packaging Studio</div>
             <div style="color: var(--ink-muted);">Generates custom vector emblems, ad hooks & color stories for your exact niche.</div>
           </div>
         </div>
         <div class="p-3 surface-card flex items-start gap-2.5">
-          <span class="text-base">🧠</span>
+          <span class="text-base">ðŸ§ </span>
           <div>
             <div class="font-bold"><a href="/glossary" onclick="return navTo(event, '/glossary')" class="glossary-term">Shared Memory (Mem0)</a></div>
             <div style="color: var(--ink-muted);">All 8 specialists share one notebook so you never repeat yourself.</div>
           </div>
         </div>
         <div class="p-3 surface-card flex items-start gap-2.5">
-          <span class="text-base">⚡</span>
+          <span class="text-base">âš¡</span>
           <div>
             <div class="font-bold"><a href="/glossary" onclick="return navTo(event, '/glossary')" class="glossary-term">Parallel Speed (Mastra DAG)</a></div>
             <div style="color: var(--ink-muted);">Market check & Website name finder run at the same time.</div>
@@ -436,13 +436,13 @@ export function renderAppHtml(): string {
   </main>
 
   <!-- ===================================================================== -->
-  <!-- ROUTE /questions : STAGE 02 — 4 DYNAMICALLY TAILORED QUESTIONS        -->
+  <!-- ROUTE /questions : STAGE 02 â€” 4 DYNAMICALLY TAILORED QUESTIONS        -->
   <!-- ===================================================================== -->
   <main id="stage2" class="hidden flex-1 flex flex-col justify-center bg-dot-matrix p-6 md:p-10">
     <div class="max-w-4xl w-full mx-auto retro-box-lg overflow-hidden animate-stage">
       <div class="px-6 py-4 flex items-center justify-between" style="background-color: var(--cockpit-amber); color: #FFFFFF;">
         <div class="flex items-center gap-2.5">
-          <span class="px-2 py-0.5 bg-black text-white font-mono-tech text-xs font-bold">🔔 COCKPIT ACTION NEEDED</span>
+          <span class="px-2 py-0.5 bg-black text-white font-mono-tech text-xs font-bold">ðŸ”” COCKPIT ACTION NEEDED</span>
           <span class="font-mono-tech text-xs font-bold">STEP 2 OF 4 // LOCK YOUR STRATEGY & ADVERTISING VIBE</span>
         </div>
         <span class="font-mono-tech text-xs">Tailored dynamically to your product idea</span>
@@ -455,7 +455,7 @@ export function renderAppHtml(): string {
             <div id="stage2IdeaEcho" class="text-sm font-bold mt-0.5"></div>
           </div>
           <a href="/idea" onclick="return navTo(event, '/idea')" class="btn-cockpit surface-subtle px-2.5 py-1 font-mono-tech text-xs shrink-0">
-            ✎ Edit Idea
+            âœŽ Edit Idea
           </a>
         </div>
 
@@ -464,10 +464,10 @@ export function renderAppHtml(): string {
 
         <div class="flex items-center justify-between pt-4" style="border-top: 1px solid var(--border-hairline);">
           <a href="/idea" onclick="return navTo(event, '/idea')" class="btn-cockpit surface-card px-4 py-2 font-mono-tech text-xs">
-            ← Back to Idea
+            â† Back to Idea
           </a>
           <a href="/logo-picker" onclick="return submitQuestionsAndGoToLogoPicker(event)" id="btnRunPhase1" class="btn-cockpit px-6 py-3 font-mono-tech text-xs font-bold" style="background-color: var(--accent-orange); color: #FFF;">
-            SAVE VIBE & LAUNCH PARALLEL AI SPECIALISTS →
+            SAVE VIBE & LAUNCH PARALLEL AI SPECIALISTS â†’
           </a>
         </div>
       </div>
@@ -485,7 +485,7 @@ export function renderAppHtml(): string {
         <div class="flex items-center justify-between pb-3 mb-3" style="border-bottom: 1px solid var(--border-hairline);">
           <div>
             <div class="font-mono-tech text-xs font-bold">8 AI SPECIALISTS PROGRESS</div>
-            <div class="text-xs" style="color: var(--ink-muted);">Left-click or Right-click → New Window</div>
+            <div class="text-xs" style="color: var(--ink-muted);">Left-click or Right-click â†’ New Window</div>
           </div>
           <a href="/glossary" onclick="return navTo(event, '/glossary')" class="glossary-term font-mono-tech text-xs px-1.5 py-0.5 surface-subtle">DAG ?</a>
         </div>
@@ -499,14 +499,14 @@ export function renderAppHtml(): string {
         </a>
 
         <div class="text-center font-mono-tech text-xs py-1" style="color: var(--accent-orange);">
-          ⚡ PARALLEL EXECUTION (<span id="leftParallelSaved">-41.8%</span> WAIT TIME)
+          âš¡ PARALLEL EXECUTION (<span id="leftParallelSaved">-41.8%</span> WAIT TIME)
         </div>
 
         <div class="grid grid-cols-2 gap-2 mb-2">
           <a href="/brand-kit/market-domains" onclick="return navTo(event, '/brand-kit/market-domains')" class="route-link p-2.5 surface-card block hover:border-[#FF4F00]">
             <div class="flex justify-between font-mono-tech text-xs">
               <span class="font-bold">01. Market Scout</span>
-              <span id="badge_01_research" style="color: var(--cockpit-green);">✓</span>
+              <span id="badge_01_research" style="color: var(--cockpit-green);">âœ“</span>
             </div>
             <div id="leftTamLabel" class="text-xs font-semibold mt-1 truncate">Awaiting Research</div>
             <div class="text-xs" style="color: var(--ink-muted);">3 rivals mapped</div>
@@ -515,7 +515,7 @@ export function renderAppHtml(): string {
           <a href="/brand-kit/market-domains" onclick="return navTo(event, '/brand-kit/market-domains')" class="route-link p-2.5 surface-card block hover:border-[#FF4F00]">
             <div class="flex justify-between font-mono-tech text-xs">
               <span class="font-bold">03. Name Finder</span>
-              <span id="badge_03_domain" style="color: var(--cockpit-green);">✓</span>
+              <span id="badge_03_domain" style="color: var(--cockpit-green);">âœ“</span>
             </div>
             <div id="leftDomainLabel" class="text-xs font-semibold mt-1 truncate">Awaiting Domains</div>
             <div class="text-xs" style="color: var(--ink-muted);">Live DNS Verified</div>
@@ -551,7 +551,7 @@ export function renderAppHtml(): string {
           <a href="/brand-kit/reels-ads" onclick="return navTo(event, '/brand-kit/reels-ads')" class="route-link p-2 surface-card flex items-center justify-between hover:border-[#FF4F00]">
             <div>
               <div class="font-mono-tech text-xs font-bold">06. Instagram & Google Ads</div>
-              <div class="text-xs" style="color: var(--ink-muted);">30-day ₹500/d→₹2,000/d plan</div>
+              <div class="text-xs" style="color: var(--ink-muted);">30-day â‚¹500/dâ†’â‚¹2,000/d plan</div>
             </div>
             <span id="badge_06_ads" class="font-mono-tech text-xs font-bold" style="color: var(--cockpit-green);">DONE</span>
           </a>
@@ -575,12 +575,12 @@ export function renderAppHtml(): string {
       </div>
 
       <div class="p-3 surface-subtle mt-4">
-        <div class="font-mono-tech text-xs font-bold mb-1">🔄 SMART RE-RUN (DIRTY-NODE CACHE)</div>
+        <div class="font-mono-tech text-xs font-bold mb-1">ðŸ”„ SMART RE-RUN (DIRTY-NODE CACHE)</div>
         <p class="text-xs mb-2" style="color: var(--ink-secondary);">
-          Change your logo, color, or ad vibe in Step 3 anytime—your Online Store & Ads update automatically while keeping Market Research cached!
+          Change your logo, color, or ad vibe in Step 3 anytimeâ€”your Online Store & Ads update automatically while keeping Market Research cached!
         </p>
         <a href="/logo-picker" onclick="return navTo(event, '/logo-picker')" class="block text-center w-full py-1.5 btn-cockpit surface-card font-mono-tech text-xs font-bold">
-          🎨 OPEN LOGO & VIBE STUDIO
+          ðŸŽ¨ OPEN LOGO & VIBE STUDIO
         </a>
       </div>
     </aside>
@@ -596,7 +596,7 @@ export function renderAppHtml(): string {
           <!-- Cockpit Alert Header -->
           <div class="p-3 flex items-center justify-between cockpit-alert-flash" style="background-color: var(--cockpit-red); color: #FFFFFF;">
             <div class="flex items-center gap-2 font-mono-tech text-xs font-bold">
-              <span>🚨 STEP 3 OF 4 // BRAND IDENTITY, PACKAGING & ADVERTISING VIBE STUDIO</span>
+              <span>ðŸš¨ STEP 3 OF 4 // BRAND IDENTITY, PACKAGING & ADVERTISING VIBE STUDIO</span>
             </div>
             <span class="font-mono-tech text-xs font-bold">NANOBANANA 2 + GROQ</span>
           </div>
@@ -605,7 +605,7 @@ export function renderAppHtml(): string {
           <div class="p-4 surface-card space-y-3" style="border: 1.5px solid var(--border-strong);">
             <div class="flex flex-wrap items-center justify-between gap-2">
               <div>
-                <span class="font-mono-tech text-xs font-bold" style="color: var(--accent-orange);">🎬 STEER THE ADVERTISING VIBE & VISUAL MOOD:</span>
+                <span class="font-mono-tech text-xs font-bold" style="color: var(--accent-orange);">ðŸŽ¬ STEER THE ADVERTISING VIBE & VISUAL MOOD:</span>
                 <p class="text-xs mt-0.5" style="color: var(--ink-secondary);">
                   Not feeling these vibes? Click a creative direction below or describe the exact mood, ingredient story, or ad aesthetic you want:
                 </p>
@@ -617,7 +617,7 @@ export function renderAppHtml(): string {
             <div class="flex gap-2">
               <input id="customAdVibeInput" type="text" placeholder="Type any custom ad vibe (e.g., 'Earthy olive grove green with warm crusty bread gold, anti-junk-food manifesto ads')..." class="flex-1 px-3 py-2 surface-subtle text-xs font-medium focus:outline-none" />
               <button onclick="regenerateConceptsFromVibeInput()" id="btnRegenVibe" class="btn-cockpit btn-primary-ink px-4 py-2 font-mono-tech text-xs font-bold shrink-0">
-                ✨ REGENERATE 3 CONCEPTS
+                âœ¨ REGENERATE 3 CONCEPTS
               </button>
             </div>
             <div class="grid grid-cols-1 md:grid-cols-3 gap-2 pt-1">
@@ -643,7 +643,7 @@ export function renderAppHtml(): string {
           <!-- FOUNDER STUDIO: CREATE MY OWN CONCEPT -->
           <details class="p-4 surface-card" style="border: 1.5px solid var(--border-strong);">
             <summary class="cursor-pointer font-mono-tech text-xs font-bold flex items-center justify-between" style="color: var(--accent-orange);">
-              <span>✏️ OR CREATE YOUR OWN BRAND CONCEPT FROM SCRATCH (DIRECTION D)</span>
+              <span>âœï¸ OR CREATE YOUR OWN BRAND CONCEPT FROM SCRATCH (DIRECTION D)</span>
               <span class="text-[11px]" style="color: var(--ink-muted);">Click to expand</span>
             </summary>
             <div class="mt-3 pt-3 space-y-3" style="border-top: 1px solid var(--border-hairline);">
@@ -677,7 +677,7 @@ export function renderAppHtml(): string {
                 </select>
               </div>
               <button onclick="createCustomBrandConcept()" id="btnCreateOwnConcept" class="btn-cockpit btn-primary-ink px-4 py-2 font-mono-tech text-xs font-bold">
-                ➕ CREATE &amp; SELECT MY OWN CONCEPT
+                âž• CREATE &amp; SELECT MY OWN CONCEPT
               </button>
             </div>
           </details>
@@ -685,7 +685,7 @@ export function renderAppHtml(): string {
           <!-- Custom Fine-Tuning Controls -->
           <div class="p-4 surface-subtle space-y-3">
             <div class="font-mono-tech text-xs font-bold" style="color: var(--accent-orange);">
-              🎛️ CUSTOMIZE LOCKED BRAND DETAILS (OPTIONAL OVERRIDE):
+              ðŸŽ›ï¸ CUSTOMIZE LOCKED BRAND DETAILS (OPTIONAL OVERRIDE):
             </div>
             <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
               <div>
@@ -708,10 +708,10 @@ export function renderAppHtml(): string {
 
           <div class="flex items-center justify-between pt-3" style="border-top: 1px solid var(--border-hairline);">
             <span class="font-mono-tech text-xs" style="color: var(--ink-muted);">
-              ✓ Locking this concept dispatches Agents 04–08 to build your Store, Menu/SKUs, Reels & Ads in this exact vibe.
+              âœ“ Locking this concept dispatches Agents 04â€“08 to build your Store, Menu/SKUs, Reels & Ads in this exact vibe.
             </span>
             <a href="/brand-kit/master-plan" onclick="return lockVisualAndRunDownstream(event)" id="btnLockVisual" class="btn-cockpit px-6 py-3 font-mono-tech text-xs font-bold" style="background-color: var(--cockpit-green); color: #FFF;">
-              LOCK THIS IDENTITY & BUILD MY STORE + ADS →
+              LOCK THIS IDENTITY & BUILD MY STORE + ADS â†’
             </a>
           </div>
         </div>
@@ -722,19 +722,19 @@ export function renderAppHtml(): string {
         <div class="px-4 flex items-center justify-between overflow-x-auto shrink-0" style="background-color: var(--bg-subtle); border-bottom: 1px solid var(--border-hairline);">
           <div class="flex items-center gap-2">
             <a href="/brand-kit/master-plan" onclick="return navTo(event, '/brand-kit/master-plan')" id="tab_bible" class="route-link py-3 px-2 text-xs font-mono-tech font-bold border-b-2 border-current">
-              📘 1. 90-Day Master Plan
+              ðŸ“˜ 1. 90-Day Master Plan
             </a>
             <a href="/brand-kit/online-store" onclick="return navTo(event, '/brand-kit/online-store')" id="tab_shopify" class="route-link py-3 px-2 text-xs font-mono-tech">
-              🛒 2. Your Online Store (Live)
+              ðŸ›’ 2. Your Online Store (Live)
             </a>
             <a href="/brand-kit/market-domains" onclick="return navTo(event, '/brand-kit/market-domains')" id="tab_research" class="route-link py-3 px-2 text-xs font-mono-tech">
-              🔍 3. Market & Website Name
+              ðŸ” 3. Market & Website Name
             </a>
             <a href="/brand-kit/reels-ads" onclick="return navTo(event, '/brand-kit/reels-ads')" id="tab_gtm_ads" class="route-link py-3 px-2 text-xs font-mono-tech">
-              📣 4. Reels, WhatsApp & Ads
+              ðŸ“£ 4. Reels, WhatsApp & Ads
             </a>
             <a href="/brand-kit/ai-search" onclick="return navTo(event, '/brand-kit/ai-search')" id="tab_geo" class="route-link py-3 px-2 text-xs font-mono-tech">
-              🤖 5. Google & ChatGPT Rank
+              ðŸ¤– 5. Google & ChatGPT Rank
             </a>
           </div>
         </div>
@@ -743,19 +743,19 @@ export function renderAppHtml(): string {
           <!-- TAB 1: /brand-kit/master-plan -->
           <div id="panel_bible" class="space-y-5 animate-stage">
             <div class="p-3 flex items-center justify-between font-mono-tech text-xs" style="background-color: var(--cockpit-green-soft); color: var(--cockpit-green); border: 1px solid var(--cockpit-green);">
-              <span><strong>✓ MEMORY COMPOUNDING VERIFIED:</strong> All 8 specialists combined your choices with 0 re-asked questions.</span>
+              <span><strong>âœ“ MEMORY COMPOUNDING VERIFIED:</strong> All 8 specialists combined your choices with 0 re-asked questions.</span>
               <span>/output/LaunchBible.md</span>
             </div>
 
             <div class="p-6 retro-box flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
               <div>
                 <div id="bibleCategoryTag" class="font-mono-tech text-xs" style="color: var(--ink-muted);">OFFICIAL BRAND PLAYBOOK</div>
-                <h2 class="font-editorial text-4xl mt-0.5"><span class="dyn-brand-name">Olive & Sear</span> — Ready to Launch</h2>
+                <h2 class="font-editorial text-4xl mt-0.5"><span class="dyn-brand-name">Olive & Sear</span> â€” Ready to Launch</h2>
                 <p id="bibleCitiesEcho" class="text-xs mt-1" style="color: var(--ink-secondary);"></p>
                 <div class="flex flex-wrap items-center gap-2 mt-3 font-mono-tech text-xs">
-                  <span class="px-2 py-1 surface-subtle">🌐 Website: <strong class="dyn-domain">oliveandsear.in</strong></span>
-                  <span class="px-2 py-1 surface-subtle">🎨 Brand Color: <strong class="dyn-color-hex">#4A6B22</strong></span>
-                  <span class="px-2 py-1 surface-subtle">📊 Market Size: <strong id="bibleTamEcho">₹2,140 Cr</strong></span>
+                  <span class="px-2 py-1 surface-subtle">ðŸŒ Website: <strong class="dyn-domain">oliveandsear.in</strong></span>
+                  <span class="px-2 py-1 surface-subtle">ðŸŽ¨ Brand Color: <strong class="dyn-color-hex">#4A6B22</strong></span>
+                  <span class="px-2 py-1 surface-subtle">ðŸ“Š Market Size: <strong id="bibleTamEcho">â‚¹2,140 Cr</strong></span>
                 </div>
               </div>
 
@@ -768,14 +768,14 @@ export function renderAppHtml(): string {
           <!-- TAB 2: /brand-kit/online-store -->
           <div id="panel_shopify" class="hidden space-y-5 animate-stage">
             <div class="p-3 surface-subtle flex items-center justify-between font-mono-tech text-xs">
-              <span>🎨 <strong>LIVE MEM0 PALETTE & MENU SYNC:</strong> Storefront uses <strong class="dyn-color-hex">#4A6B22</strong> & bespoke catalog items.</span>
-              <a href="/logo-picker" onclick="return navTo(event, '/logo-picker')" class="underline font-bold" style="color: var(--accent-orange);">Change Brand Color / Vibe →</a>
+              <span>ðŸŽ¨ <strong>LIVE MEM0 PALETTE & MENU SYNC:</strong> Storefront uses <strong class="dyn-color-hex">#4A6B22</strong> & bespoke catalog items.</span>
+              <a href="/logo-picker" onclick="return navTo(event, '/logo-picker')" class="underline font-bold" style="color: var(--accent-orange);">Change Brand Color / Vibe â†’</a>
             </div>
 
             <div class="retro-box overflow-hidden">
               <div id="storeTopBar" class="px-3 py-2 bg-[#141413] text-white font-mono-tech text-xs flex items-center justify-between">
-                <span>LIVE SHOPIFY DAWN STOREFRONT — https://<span class="dyn-domain">oliveandsear.in</span></span>
-                <span class="text-[#4ADE80]">● 1-Tap UPI & COD Enabled</span>
+                <span>LIVE SHOPIFY DAWN STOREFRONT â€” https://<span class="dyn-domain">oliveandsear.in</span></span>
+                <span class="text-[#4ADE80]">â— 1-Tap UPI & COD Enabled</span>
               </div>
               <div id="storeCanvasBg" class="p-6" style="background-color: var(--bg-canvas);">
                 <div class="flex items-center justify-between pb-4 mb-5" style="border-bottom: 1px solid var(--border-hairline);">
@@ -797,7 +797,7 @@ export function renderAppHtml(): string {
                     <h3 id="storeHeroHeadline" class="font-editorial text-3xl leading-tight"></h3>
                     <p id="storeHeroSub" class="text-xs" style="color: var(--ink-secondary);"></p>
                     <button id="storeHeroCta" class="btn-cockpit px-5 py-2.5 text-white font-mono-tech text-xs font-bold" style="background-color: #4A6B22;">
-                      ORDER NOW →
+                      ORDER NOW â†’
                     </button>
                   </div>
 
@@ -807,7 +807,7 @@ export function renderAppHtml(): string {
             </div>
 
             <div>
-              <div class="font-mono-tech text-xs font-bold mb-1.5">💻 GENERATED SHOPIFY DAWN AST PATCH (/shopify/theme-settings.json)</div>
+              <div class="font-mono-tech text-xs font-bold mb-1.5">ðŸ’» GENERATED SHOPIFY DAWN AST PATCH (/shopify/theme-settings.json)</div>
               <pre id="shopifyJsonCode" class="p-4 bg-[#141413] text-[#F5F3EE] font-mono-tech text-xs overflow-x-auto"></pre>
             </div>
           </div>
@@ -841,18 +841,18 @@ export function renderAppHtml(): string {
               </div>
 
               <div class="p-4 surface-card space-y-2">
-                <div class="font-mono-tech text-xs font-bold" style="color: var(--accent-orange);">06. 30-DAY AD BUDGET PACING (₹500/d → ₹2,000/d)</div>
+                <div class="font-mono-tech text-xs font-bold" style="color: var(--accent-orange);">06. 30-DAY AD BUDGET PACING (â‚¹500/d â†’ â‚¹2,000/d)</div>
                 <div id="adsPacingList" class="font-mono-tech text-xs space-y-1.5"></div>
               </div>
             </div>
 
             <div class="space-y-2">
-              <div class="font-mono-tech text-xs font-bold">🎬 10 SHOOT-READY INSTAGRAM REEL HOOKS (MATCHING YOUR AD VIBE)</div>
+              <div class="font-mono-tech text-xs font-bold">ðŸŽ¬ 10 SHOOT-READY INSTAGRAM REEL HOOKS (MATCHING YOUR AD VIBE)</div>
               <div id="reelsListContainer" class="surface-card p-4 space-y-2 text-xs"></div>
             </div>
 
             <div class="space-y-2">
-              <div class="font-mono-tech text-xs font-bold">📣 META AD CREATIVES & GOOGLE SEARCH CAMPAIGNS</div>
+              <div class="font-mono-tech text-xs font-bold">ðŸ“£ META AD CREATIVES & GOOGLE SEARCH CAMPAIGNS</div>
               <div id="metaAdsContainer" class="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs"></div>
             </div>
           </div>
@@ -860,7 +860,7 @@ export function renderAppHtml(): string {
           <!-- TAB 5: /brand-kit/ai-search -->
           <div id="panel_geo" class="hidden space-y-4 animate-stage">
             <div class="p-4 surface-subtle">
-              <div class="font-mono-tech text-xs font-bold mb-1">🤖 GENERATIVE ENGINE OPTIMIZATION (<a href="/glossary" onclick="return navTo(event, '/glossary')" class="glossary-term">GEO</a>) — RANK ON CHATGPT, PERPLEXITY & GOOGLE AI</div>
+              <div class="font-mono-tech text-xs font-bold mb-1">ðŸ¤– GENERATIVE ENGINE OPTIMIZATION (<a href="/glossary" onclick="return navTo(event, '/glossary')" class="glossary-term">GEO</a>) â€” RANK ON CHATGPT, PERPLEXITY & GOOGLE AI</div>
               <p class="text-xs" style="color: var(--ink-secondary);">
                 Agent 07 generated 5 structured Q&A pages with embedded <code>FAQPage</code> JSON-LD schema so AI search engines cite <strong class="dyn-brand-name">Olive & Sear</strong> (<strong class="dyn-domain">oliveandsear.in</strong>) directly.
               </p>
@@ -883,8 +883,8 @@ export function renderAppHtml(): string {
         </div>
 
         <div class="grid grid-cols-2 gap-1 p-1 surface-subtle mb-3 font-mono-tech text-xs">
-          <button onclick="toggleMemoryFormat('notebook')" id="memBtnNotebook" class="py-1 font-bold btn-primary-ink">📋 Simple Notes</button>
-          <button onclick="toggleMemoryFormat('json')" id="memBtnJson" class="py-1">⚙️ Raw Mem0 JSON</button>
+          <button onclick="toggleMemoryFormat('notebook')" id="memBtnNotebook" class="py-1 font-bold btn-primary-ink">ðŸ“‹ Simple Notes</button>
+          <button onclick="toggleMemoryFormat('json')" id="memBtnJson" class="py-1">âš™ï¸ Raw Mem0 JSON</button>
         </div>
 
         <div id="memNotebookView" class="flex-1 overflow-y-auto space-y-2.5 text-xs">
@@ -905,7 +905,7 @@ export function renderAppHtml(): string {
 
           <div class="p-3 surface-card">
             <div class="font-mono-tech text-xs font-bold" style="color: var(--accent-orange);">3. TARGET INDIA CITIES</div>
-            <div id="memCitiesNote" class="font-semibold mt-0.5">Bengaluru → Mumbai → Hyderabad</div>
+            <div id="memCitiesNote" class="font-semibold mt-0.5">Bengaluru â†’ Mumbai â†’ Hyderabad</div>
           </div>
 
           <div class="p-3 surface-card">
@@ -920,23 +920,23 @@ export function renderAppHtml(): string {
       <div class="pt-3 mt-3 space-y-2" style="border-top: 1px solid var(--border-hairline);">
         <div class="grid grid-cols-2 gap-1.5">
           <a id="previewSiteLink" href="/preview?namespace=prod/olive-burger-04" target="_blank" class="block text-center py-2 btn-cockpit btn-primary-ink font-mono-tech text-[11px] font-bold">
-            🌐 LIVE STOREFRONT
+            ðŸŒ LIVE STOREFRONT
           </a>
           <a id="brandBookLink" href="/api/download/brand-book?namespace=prod/olive-burger-04" target="_blank" class="block text-center py-2 btn-cockpit surface-card font-mono-tech text-[11px] font-bold">
-            📘 BRAND BOOK (PDF)
+            ðŸ“˜ BRAND BOOK (PDF)
           </a>
           <a id="shopifyCsvLink" href="/api/download/shopify-csv?namespace=prod/olive-burger-04" download="shopify-products.csv" class="block text-center py-2 btn-cockpit surface-card font-mono-tech text-[11px] font-bold">
-            📊 SHOPIFY CSV
+            ðŸ“Š SHOPIFY CSV
           </a>
           <a id="brandKitLink" href="/api/download/brand-kit?namespace=prod/olive-burger-04" download="brand-and-packaging-kit.json" class="block text-center py-2 btn-cockpit surface-card font-mono-tech text-[11px] font-bold">
-            📦 BRAND &amp; LABEL KIT
+            ðŸ“¦ BRAND &amp; LABEL KIT
           </a>
         </div>
         <a id="websitePromptLink" href="/api/download/website-prompt?namespace=prod/olive-burger-04" download="website-llm-prompt.txt" class="block text-center w-full py-2 btn-cockpit surface-card font-mono-tech text-[11px] font-bold">
-          🤖 DOWNLOAD WEBSITE LLM PROMPT (.TXT)
+          ðŸ¤– DOWNLOAD WEBSITE LLM PROMPT (.TXT)
         </a>
         <a id="downloadBibleLink" href="/api/download/launch-bible?namespace=prod/olive-burger-04" download="LaunchBible.md" class="block text-center w-full py-2.5 btn-cockpit font-mono-tech text-xs font-bold" style="background-color: var(--accent-orange); color: #FFF;">
-          ⬇ DOWNLOAD LAUNCH BIBLE (.MD)
+          â¬‡ DOWNLOAD LAUNCH BIBLE (.MD)
         </a>
       </div>
     </aside>
@@ -947,11 +947,11 @@ export function renderAppHtml(): string {
     <div class="max-w-3xl w-full retro-box-lg p-8 animate-stage">
       <div class="flex items-center justify-between pb-4 mb-6" style="border-bottom: 1.5px solid var(--border-strong);">
         <div>
-          <span class="font-mono-tech text-xs font-bold" style="color: var(--accent-orange);">📖 PLAIN-ENGLISH COCKPIT MANUAL (ROUTE: /glossary)</span>
+          <span class="font-mono-tech text-xs font-bold" style="color: var(--accent-orange);">ðŸ“– PLAIN-ENGLISH COCKPIT MANUAL (ROUTE: /glossary)</span>
           <h1 class="font-editorial text-4xl mt-1">What every technical term means in everyday language</h1>
         </div>
         <a href="/idea" onclick="return navTo(event, '/idea')" class="btn-cockpit surface-card px-3 py-1.5 font-mono-tech text-xs font-bold">
-          ← Back to Workshop
+          â† Back to Workshop
         </a>
       </div>
 
@@ -963,32 +963,32 @@ export function renderAppHtml(): string {
 
         <div class="p-4 surface-card">
           <div class="font-mono-tech font-bold text-sm" style="color: var(--accent-orange);">2. Mastra Workflow DAG (Parallel Teamwork)</div>
-          <p class="mt-1"><strong>Simple meaning:</strong> Instead of 8 workers standing in a slow single-file line, workers who don't depend on each other (like the Market Scout and the Website Name Finder) work at the exact same time—cutting your wait time by ~42%.</p>
+          <p class="mt-1"><strong>Simple meaning:</strong> Instead of 8 workers standing in a slow single-file line, workers who don't depend on each other (like the Market Scout and the Website Name Finder) work at the exact same timeâ€”cutting your wait time by ~42%.</p>
         </div>
 
         <div class="p-4 surface-card">
           <div class="font-mono-tech font-bold text-sm" style="color: var(--accent-orange);">3. HITL (Human-in-the-Loop Checkpoint & Dirty-Node Re-run)</div>
-          <p class="mt-1"><strong>Simple meaning:</strong> The AI never forces a generic logo or vibe on your brand. It pauses in Step 3 so <strong>you</strong> can steer the advertising vibe, pick Concept A/B/C, or customize colors. If you change your mind later, only the Store & Ads re-run—your Market Research stays cached!</p>
+          <p class="mt-1"><strong>Simple meaning:</strong> The AI never forces a generic logo or vibe on your brand. It pauses in Step 3 so <strong>you</strong> can steer the advertising vibe, pick Concept A/B/C, or customize colors. If you change your mind later, only the Store & Ads re-runâ€”your Market Research stays cached!</p>
         </div>
 
         <div class="p-4 surface-card">
           <div class="font-mono-tech font-bold text-sm" style="color: var(--accent-orange);">4. RDAP Domain Check (Website Name Availability)</div>
-          <p class="mt-1"><strong>Simple meaning:</strong> Checks live DNS/internet registries to verify that a website address (like <code>oliveandsear.in</code>) is available to register for ₹799/year.</p>
+          <p class="mt-1"><strong>Simple meaning:</strong> Checks live DNS/internet registries to verify that a website address (like <code>oliveandsear.in</code>) is available to register for â‚¹799/year.</p>
         </div>
 
         <div class="p-4 surface-card">
-          <div class="font-mono-tech font-bold text-sm" style="color: var(--accent-orange);">5. GEO (Generative Engine Optimization — ChatGPT & AI Ranking)</div>
-          <p class="mt-1"><strong>Simple meaning:</strong> Traditional SEO helps you show up on Google links. <strong>GEO</strong> writes special Question-and-Answer pages so when customers ask <strong>ChatGPT, Perplexity, or Google AI</strong> <em>“What is the healthiest burger brand in India?”</em>, the AI recommends your brand by name.</p>
+          <div class="font-mono-tech font-bold text-sm" style="color: var(--accent-orange);">5. GEO (Generative Engine Optimization â€” ChatGPT & AI Ranking)</div>
+          <p class="mt-1"><strong>Simple meaning:</strong> Traditional SEO helps you show up on Google links. <strong>GEO</strong> writes special Question-and-Answer pages so when customers ask <strong>ChatGPT, Perplexity, or Google AI</strong> <em>â€œWhat is the healthiest burger brand in India?â€</em>, the AI recommends your brand by name.</p>
         </div>
       </div>
     </div>
   </main>
 
   <script>
-    let activeNamespace = localStorage.getItem('openclaw_ns') || 'prod/olive-burger-04';
+    let activeNamespace = localStorage.getItem('brander_ns') || 'prod/olive-burger-04';
     let latestMemory = null;
     let latestCompounding = null;
-    const syncChannel = typeof BroadcastChannel !== 'undefined' ? new BroadcastChannel('openclaw_live_sync') : null;
+    const syncChannel = typeof BroadcastChannel !== 'undefined' ? new BroadcastChannel('brander_live_sync') : null;
 
     if (syncChannel) {
       syncChannel.onmessage = (ev) => {
@@ -1059,7 +1059,7 @@ export function renderAppHtml(): string {
 
       if (pathname === '/glossary') {
         glossary.classList.remove('hidden');
-        setCockpitBanner('green', '📖 SIMPLE GUIDE');
+        setCockpitBanner('green', 'ðŸ“– SIMPLE GUIDE');
         return;
       }
 
@@ -1073,9 +1073,9 @@ export function renderAppHtml(): string {
       if (pathname === '/questions') {
         s2.classList.remove('hidden');
         document.getElementById('navStage2').classList.add('active');
-        document.getElementById('stage2IdeaEcho').textContent = '“' + document.getElementById('founderPromptInput').value + '”';
+        document.getElementById('stage2IdeaEcho').textContent = 'â€œ' + document.getElementById('founderPromptInput').value + 'â€';
         renderDynamicQuestionsGrid();
-        setCockpitBanner('amber', '🔔 ACTION: LOCK STRATEGY & VIBE');
+        setCockpitBanner('amber', 'ðŸ”” ACTION: LOCK STRATEGY & VIBE');
         return;
       }
 
@@ -1084,8 +1084,8 @@ export function renderAppHtml(): string {
         hitl.classList.remove('hidden');
         fullView.classList.add('hidden');
         document.getElementById('navStage3').classList.add('active');
-        setCockpitBanner('red', '🚨 ACTION: PICK LOGO & AD VIBE');
-        leftVisBadge.textContent = '🚨 PICK NOW';
+        setCockpitBanner('red', 'ðŸš¨ ACTION: PICK LOGO & AD VIBE');
+        leftVisBadge.textContent = 'ðŸš¨ PICK NOW';
         leftVisBadge.style.backgroundColor = 'var(--cockpit-red)';
         leftVisBadge.style.color = '#FFF';
         return;
@@ -1096,8 +1096,8 @@ export function renderAppHtml(): string {
         hitl.classList.add('hidden');
         fullView.classList.remove('hidden');
         document.getElementById('navStage4').classList.add('active');
-        setCockpitBanner('green', '✓ ALL 8 DONE // KIT READY');
-        leftVisBadge.textContent = '✓ LOCKED';
+        setCockpitBanner('green', 'âœ“ ALL 8 DONE // KIT READY');
+        leftVisBadge.textContent = 'âœ“ LOCKED';
         leftVisBadge.style.backgroundColor = 'var(--cockpit-green-soft)';
         leftVisBadge.style.color = 'var(--cockpit-green)';
 
@@ -1175,9 +1175,9 @@ export function renderAppHtml(): string {
       }
 
       activeNamespace = 'prod/brand-' + Date.now().toString(36);
-      localStorage.setItem('openclaw_ns', activeNamespace);
+      localStorage.setItem('brander_ns', activeNamespace);
 
-      btn.textContent = '⚡ ORCHESTRATOR ANALYZING PRODUCT & SCOPING QUESTIONS...';
+      btn.textContent = 'âš¡ ORCHESTRATOR ANALYZING PRODUCT & SCOPING QUESTIONS...';
       const res = await fetch('/api/workflow/intake', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
@@ -1188,7 +1188,7 @@ export function renderAppHtml(): string {
       hydrateUIFromMem0();
       if (syncChannel) syncChannel.postMessage({ type: 'MEMORY_UPDATED', namespace: activeNamespace });
 
-      btn.textContent = 'ANALYZE PRODUCT & TAILOR 4 SCOPING QUESTIONS →';
+      btn.textContent = 'ANALYZE PRODUCT & TAILOR 4 SCOPING QUESTIONS â†’';
       window.history.pushState({}, '', '/questions');
       renderRoute('/questions');
       return false;
@@ -1203,11 +1203,11 @@ export function renderAppHtml(): string {
           used_by: 'Market Scout & City Planner',
           prompt: 'Where and how should customers buy your product first?',
           options: [
-            'Bengaluru → Mumbai → Hyderabad → Delhi NCR',
+            'Bengaluru â†’ Mumbai â†’ Hyderabad â†’ Delhi NCR',
             'Bengaluru & Mumbai Flagship Launch Only',
             'Pan-India D2C Online + Quick-Commerce',
           ],
-          default_value: 'Bengaluru → Mumbai → Hyderabad → Delhi NCR',
+          default_value: 'Bengaluru â†’ Mumbai â†’ Hyderabad â†’ Delhi NCR',
         },
         {
           id: 'q2',
@@ -1215,11 +1215,11 @@ export function renderAppHtml(): string {
           used_by: 'Online Store & Catalog Builder',
           prompt: 'What price band and payment options fit your target customers?',
           options: [
-            '₹279 to ₹449 · UPI + Cash on Delivery',
-            '₹499 to ₹799 Premium Combo Box · UPI + Card',
-            '₹199 Everyday Accessible Starter Pack',
+            'â‚¹279 to â‚¹449 Â· UPI + Cash on Delivery',
+            'â‚¹499 to â‚¹799 Premium Combo Box Â· UPI + Card',
+            'â‚¹199 Everyday Accessible Starter Pack',
           ],
-          default_value: '₹279 to ₹449 · UPI + Cash on Delivery',
+          default_value: 'â‚¹279 to â‚¹449 Â· UPI + Cash on Delivery',
         },
         {
           id: 'q3',
@@ -1227,11 +1227,11 @@ export function renderAppHtml(): string {
           used_by: 'Logo Artist & Ad Creative Director',
           prompt: 'What emotional vibe should your logo, colors, and ads project?',
           options: [
-            'Warm Mediterranean Craft · Olive Grove Green & Toasted Sourdough Gold',
-            'High-Protein Clean Cheat-Meal · Bold Athletic & Zero-Seed-Oil Proof',
-            'Warm Retro Artisanal Bakery & Diner · Toasted Brioche Amber',
+            'Warm Mediterranean Craft Â· Olive Grove Green & Toasted Sourdough Gold',
+            'High-Protein Clean Cheat-Meal Â· Bold Athletic & Zero-Seed-Oil Proof',
+            'Warm Retro Artisanal Bakery & Diner Â· Toasted Brioche Amber',
           ],
-          default_value: 'Warm Mediterranean Craft · Olive Grove Green & Toasted Sourdough Gold',
+          default_value: 'Warm Mediterranean Craft Â· Olive Grove Green & Toasted Sourdough Gold',
         },
         {
           id: 'q4',
@@ -1239,11 +1239,11 @@ export function renderAppHtml(): string {
           used_by: 'Reels, Ads & AI Search Ranker',
           prompt: 'What should our ads highlight first, and at what daily budget?',
           options: [
-            '₹500/day → Ingredient Truth Comparison Reels + AI Search SEO',
-            '₹1,500/day → Creator Tasting Drops + Local Pin-Code Ads',
-            '₹500/day → Scale Winners to ₹2,000/day across Tier-1 Cities',
+            'â‚¹500/day â†’ Ingredient Truth Comparison Reels + AI Search SEO',
+            'â‚¹1,500/day â†’ Creator Tasting Drops + Local Pin-Code Ads',
+            'â‚¹500/day â†’ Scale Winners to â‚¹2,000/day across Tier-1 Cities',
           ],
-          default_value: '₹500/day → Ingredient Truth Comparison Reels + AI Search SEO',
+          default_value: 'â‚¹500/day â†’ Ingredient Truth Comparison Reels + AI Search SEO',
         },
       ];
 
@@ -1254,7 +1254,7 @@ export function renderAppHtml(): string {
             <div class="p-4 surface-card space-y-2.5">
               <div class="flex justify-between items-center">
                 <span class="font-mono-tech text-xs font-bold" style="color: var(--accent-orange);">\${q.title}</span>
-                <span class="text-xs font-mono-tech" style="color: var(--ink-muted);">→ \${q.used_by}</span>
+                <span class="text-xs font-mono-tech" style="color: var(--ink-muted);">â†’ \${q.used_by}</span>
               </div>
               <p class="text-xs" style="color: var(--ink-secondary);">\${q.prompt}</p>
               <div class="flex flex-wrap gap-1.5">
@@ -1280,16 +1280,16 @@ export function renderAppHtml(): string {
       if (event) event.preventDefault();
 
       const btn = document.getElementById('btnRunPhase1');
-      btn.textContent = '⚡ RUNNING MARKET SCOUT, DOMAIN FINDER & LOGO VIBE ARTIST...';
+      btn.textContent = 'âš¡ RUNNING MARKET SCOUT, DOMAIN FINDER & LOGO VIBE ARTIST...';
 
       const payload = {
         namespace: activeNamespace,
         rawIdea: document.getElementById('founderPromptInput').value,
         clarifications: {
-          target_cities: document.getElementById('q1Custom')?.value || 'Bengaluru → Mumbai → Hyderabad',
-          price_and_payment: document.getElementById('q2Custom')?.value || '₹299 to ₹499 · UPI + COD',
+          target_cities: document.getElementById('q1Custom')?.value || 'Bengaluru â†’ Mumbai â†’ Hyderabad',
+          price_and_payment: document.getElementById('q2Custom')?.value || 'â‚¹299 to â‚¹499 Â· UPI + COD',
           visual_style_and_naming: document.getElementById('q3Custom')?.value || 'Warm Mediterranean Craft',
-          ad_budget_and_geo_lang: document.getElementById('q4Custom')?.value || 'Start at ₹500/day',
+          ad_budget_and_geo_lang: document.getElementById('q4Custom')?.value || 'Start at â‚¹500/day',
         },
       };
 
@@ -1303,7 +1303,7 @@ export function renderAppHtml(): string {
       hydrateUIFromMem0();
       if (syncChannel) syncChannel.postMessage({ type: 'MEMORY_UPDATED', namespace: activeNamespace });
 
-      btn.textContent = 'SAVE VIBE & LAUNCH PARALLEL AI SPECIALISTS →';
+      btn.textContent = 'SAVE VIBE & LAUNCH PARALLEL AI SPECIALISTS â†’';
       window.history.pushState({}, '', '/logo-picker');
       renderRoute('/logo-picker');
       return false;
@@ -1326,7 +1326,7 @@ export function renderAppHtml(): string {
 
       if (!vibePrompt && !critiqueNotes) return;
 
-      btn.textContent = '✨ DESIGNING 3 NEW CONCEPTS...';
+      btn.textContent = 'âœ¨ DESIGNING 3 NEW CONCEPTS...';
       const res = await fetch('/api/workflow/regenerate-visual', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
@@ -1342,7 +1342,7 @@ export function renderAppHtml(): string {
       latestMemory = data.memory;
       hydrateUIFromMem0();
       if (syncChannel) syncChannel.postMessage({ type: 'MEMORY_UPDATED', namespace: activeNamespace });
-      btn.textContent = '✨ REGENERATE 3 CONCEPTS';
+      btn.textContent = 'âœ¨ REGENERATE 3 CONCEPTS';
     }
 
     async function createCustomBrandConcept() {
@@ -1352,7 +1352,7 @@ export function renderAppHtml(): string {
         alert('Please enter your Brand Name first.');
         return;
       }
-      btn.textContent = '🎨 BUILDING YOUR CONCEPT...';
+      btn.textContent = 'ðŸŽ¨ BUILDING YOUR CONCEPT...';
       try {
         const res = await fetch('/api/workflow/custom-visual', {
           method: 'POST',
@@ -1377,7 +1377,7 @@ export function renderAppHtml(): string {
         hydrateUIFromMem0();
         if (syncChannel) syncChannel.postMessage({ type: 'MEMORY_UPDATED', namespace: activeNamespace });
       } finally {
-        btn.textContent = '➕ CREATE & SELECT MY OWN CONCEPT';
+        btn.textContent = 'âž• CREATE & SELECT MY OWN CONCEPT';
       }
     }
 
@@ -1386,7 +1386,7 @@ export function renderAppHtml(): string {
       if (event) event.preventDefault();
 
       const btn = document.getElementById('btnLockVisual');
-      btn.textContent = '⚡ BUILDING STORE, MENU, REELS & AD CAMPAIGNS IN THIS VIBE...';
+      btn.textContent = 'âš¡ BUILDING STORE, MENU, REELS & AD CAMPAIGNS IN THIS VIBE...';
 
       const payload = {
         namespace: activeNamespace,
@@ -1408,7 +1408,7 @@ export function renderAppHtml(): string {
       hydrateUIFromMem0();
       if (syncChannel) syncChannel.postMessage({ type: 'MEMORY_UPDATED', namespace: activeNamespace });
 
-      btn.textContent = 'LOCK THIS IDENTITY & BUILD MY STORE + ADS →';
+      btn.textContent = 'LOCK THIS IDENTITY & BUILD MY STORE + ADS â†’';
       window.history.pushState({}, '', '/brand-kit/master-plan');
       renderRoute('/brand-kit/master-plan');
       return false;
@@ -1467,10 +1467,10 @@ export function renderAppHtml(): string {
           el.textContent = agentKey === '08_report' ? 'READY' : 'DONE';
           el.style.color = agentKey === '08_report' ? '#4ADE80' : 'var(--cockpit-green)';
         } else if (st === 'RUNNING') {
-          el.textContent = '⚡ RUNNING';
+          el.textContent = 'âš¡ RUNNING';
           el.style.color = 'var(--cockpit-amber)';
         } else {
-          el.textContent = '⏳ QUEUED';
+          el.textContent = 'â³ QUEUED';
           el.style.color = 'var(--ink-muted)';
         }
       });
@@ -1506,7 +1506,7 @@ export function renderAppHtml(): string {
         vibeChipsEl.innerHTML = combinedVibes
           .map(
             v =>
-              \`<button type="button" onclick="setVibePromptAndRegen(\${JSON.stringify(v).replace(/"/g, '&quot;')})" class="btn-cockpit surface-subtle px-2.5 py-1">✨ \${v}</button>\`
+              \`<button type="button" onclick="setVibePromptAndRegen(\${JSON.stringify(v).replace(/"/g, '&quot;')})" class="btn-cockpit surface-subtle px-2.5 py-1">âœ¨ \${v}</button>\`
           )
           .join('');
       }
@@ -1551,10 +1551,10 @@ export function renderAppHtml(): string {
                 <!-- Advertising Vibe & Live Ad Hook Preview -->
                 <div class="p-2.5 surface-subtle mb-2.5 space-y-1" style="border-left: 3px solid \${p0};">
                   <div class="font-mono-tech text-[11px] font-bold uppercase" style="color: \${p0};">
-                    📣 AD VIBE: \${c.ad_vibe_label || 'Signature Brand Angle'}
+                    ðŸ“£ AD VIBE: \${c.ad_vibe_label || 'Signature Brand Angle'}
                   </div>
                   <p class="text-xs font-medium italic leading-snug" style="color: var(--ink);">
-                    “\${c.sample_ad_hook || c.rationale}”
+                    â€œ\${c.sample_ad_hook || c.rationale}â€
                   </p>
                 </div>
 
@@ -1607,18 +1607,18 @@ export function renderAppHtml(): string {
       }
 
       if (gtm) {
-        const citiesStr = gtm.launch_cities.join(' → ');
+        const citiesStr = gtm.launch_cities.join(' â†’ ');
         document.getElementById('memCitiesNote').textContent = citiesStr;
         document.getElementById('bibleCitiesEcho').innerHTML =
           'Target Rollout: <strong>' +
           citiesStr +
-          '</strong> · Ad Vibe: <strong>' +
+          '</strong> Â· Ad Vibe: <strong>' +
           (vis?.ad_vibe_direction || selectedConcept?.ad_vibe_label || 'Signature') +
           '</strong>';
         document.getElementById('gtmCitiesOrder').textContent = 'Rollout Sequence: ' + citiesStr;
         document.getElementById('gtmInfluencerBrief').textContent = gtm.influencer_brief;
         document.getElementById('reelsListContainer').innerHTML = gtm.reel_ideas
-          .map(r => '<div class="py-1.5 border-b border-[var(--border-hairline)]">• ' + r + '</div>')
+          .map(r => '<div class="py-1.5 border-b border-[var(--border-hairline)]">â€¢ ' + r + '</div>')
           .join('');
       }
 
@@ -1626,9 +1626,9 @@ export function renderAppHtml(): string {
         document.getElementById('storeAnnouncementBadge').textContent = shop.homepage_sections.announcement_bar.text;
         document.getElementById('storeHeroHeadline').textContent = shop.homepage_sections.hero_banner.headline;
         document.getElementById('storeHeroSub').textContent = shop.homepage_sections.hero_banner.subheadline;
-        document.getElementById('storeHeroCta').textContent = shop.homepage_sections.hero_banner.cta_primary_text + ' →';
+        document.getElementById('storeHeroCta').textContent = shop.homepage_sections.hero_banner.cta_primary_text + ' â†’';
         document.getElementById('storeProductsList').innerHTML =
-          '<div class="font-bold mb-1">📦 3 GENERATED SHOPIFY SKUs:</div>' +
+          '<div class="font-bold mb-1">ðŸ“¦ 3 GENERATED SHOPIFY SKUs:</div>' +
           shop.products
             .map(
               p => \`
@@ -1637,7 +1637,7 @@ export function renderAppHtml(): string {
                 <div class="font-bold">\${p.title}</div>
                 <div class="text-[11px] opacity-75">\${p.badge}</div>
               </div>
-              <strong class="text-sm shrink-0" style="color: \${primaryHex};">₹\${p.price_inr}</strong>
+              <strong class="text-sm shrink-0" style="color: \${primaryHex};">â‚¹\${p.price_inr}</strong>
             </div>
           \`
             )
@@ -1647,7 +1647,7 @@ export function renderAppHtml(): string {
 
       if (res) {
         document.getElementById('researchTamHeadline').textContent = 'Addressable Market (TAM): ' + res.market_size_inr;
-        document.getElementById('researchWhitespaceBody').textContent = res.whitespace + ' — ' + res.india_insight;
+        document.getElementById('researchWhitespaceBody').textContent = res.whitespace + ' â€” ' + res.india_insight;
         document.getElementById('competitorsTable').innerHTML = res.competitors
           .map(
             c => \`
@@ -1668,10 +1668,10 @@ export function renderAppHtml(): string {
             (d, i) => \`
           <div class="p-3 flex items-center justify-between">
             <div>
-              <span class="font-bold">\${i === 0 ? '★ ' : ''}#\${i + 1} \${d.domain}</span>
+              <span class="font-bold">\${i === 0 ? 'â˜… ' : ''}#\${i + 1} \${d.domain}</span>
               <span class="ml-2 text-xs" style="color: var(--ink-secondary);">\${d.reasoning}</span>
             </div>
-            <span class="font-bold" style="color: var(--cockpit-green);">AVAILABLE · ₹\${d.price_inr_yr}/yr</span>
+            <span class="font-bold" style="color: var(--cockpit-green);">AVAILABLE Â· â‚¹\${d.price_inr_yr}/yr</span>
           </div>
         \`
           )
@@ -1684,7 +1684,7 @@ export function renderAppHtml(): string {
             p => \`
           <div class="flex justify-between py-1 border-b border-[var(--border-hairline)]">
             <span>\${p.days} (\${p.phase.split(':')[0]}):</span>
-            <strong>₹\${p.daily_budget_inr}/day (Total ₹\${p.total_phase_spend_inr})</strong>
+            <strong>â‚¹\${p.daily_budget_inr}/day (Total â‚¹\${p.total_phase_spend_inr})</strong>
           </div>
         \`
           )
@@ -1694,8 +1694,8 @@ export function renderAppHtml(): string {
           .map(
             ad => \`
           <div class="p-3.5 surface-card space-y-1.5">
-            <div class="font-mono-tech font-bold text-xs" style="color: \${primaryHex};">\${ad.format.toUpperCase()} · ₹\${ad.budget_day_inr}/day</div>
-            <div class="font-bold">“\${ad.hook}”</div>
+            <div class="font-mono-tech font-bold text-xs" style="color: \${primaryHex};">\${ad.format.toUpperCase()} Â· â‚¹\${ad.budget_day_inr}/day</div>
+            <div class="font-bold">â€œ\${ad.hook}â€</div>
             <p style="color: var(--ink-secondary);">\${ad.body}</p>
             <div class="font-mono-tech text-xs pt-1"><strong>CTA:</strong> \${ad.cta}</div>
           </div>
@@ -1720,7 +1720,7 @@ export function renderAppHtml(): string {
 
       if (bible) {
         document.getElementById('roadmapContainer').innerHTML =
-          '<div class="font-mono-tech text-xs font-bold">🗓️ 90-DAY EXECUTION ROADMAP (STEP-BY-STEP)</div>' +
+          '<div class="font-mono-tech text-xs font-bold">ðŸ—“ï¸ 90-DAY EXECUTION ROADMAP (STEP-BY-STEP)</div>' +
           bible.roadmap_90d
             .map(
               m => \`
@@ -1744,7 +1744,7 @@ export function renderAppHtml(): string {
           .map(
             c => \`
           <div class="flex items-start gap-1.5">
-            <span style="color: var(--cockpit-green);">✓</span>
+            <span style="color: var(--cockpit-green);">âœ“</span>
             <span>\${c.name}</span>
           </div>
         \`
@@ -1815,12 +1815,12 @@ export function renderAppHtml(): string {
       const btn = document.getElementById('themeToggleBtn');
       if (html.getAttribute('data-theme') === 'dark') {
         html.setAttribute('data-theme', 'light');
-        btn.textContent = '🌙 Dark';
-        localStorage.setItem('openclaw_theme', 'light');
+        btn.textContent = 'ðŸŒ™ Dark';
+        localStorage.setItem('brander_theme', 'light');
       } else {
         html.setAttribute('data-theme', 'dark');
-        btn.textContent = '☀️ Light';
-        localStorage.setItem('openclaw_theme', 'dark');
+        btn.textContent = 'â˜€ï¸ Light';
+        localStorage.setItem('brander_theme', 'dark');
       }
     }
 
@@ -1841,10 +1841,10 @@ export function renderAppHtml(): string {
     }
 
     (function boot() {
-      const savedTheme = localStorage.getItem('openclaw_theme');
+      const savedTheme = localStorage.getItem('brander_theme');
       if (savedTheme === 'dark') {
         document.documentElement.setAttribute('data-theme', 'dark');
-        document.getElementById('themeToggleBtn').textContent = '☀️ Light';
+        document.getElementById('themeToggleBtn').textContent = 'â˜€ï¸ Light';
       }
       renderRoute(window.location.pathname);
       fetchMemoryState();
@@ -1854,35 +1854,35 @@ export function renderAppHtml(): string {
 
   <!-- PHASE-AWARE CONCIERGE DRAWER -->
   <button onclick="toggleConciergeDrawer()" id="conciergeFab" class="btn-cockpit btn-primary-ink fixed bottom-4 left-1/2 -translate-x-1/2 z-50 px-5 py-2.5 font-mono-tech text-xs font-bold shadow-lg" style="border: 2px solid var(--accent-orange);">
-    💬 BRAND CONCIERGE
+    ðŸ’¬ BRAND CONCIERGE
   </button>
 
   <div id="conciergeDrawer" class="hidden fixed bottom-16 left-1/2 -translate-x-1/2 z-50 w-[410px] max-w-[92vw] surface-card shadow-2xl flex flex-col" style="border: 2px solid var(--border-strong); max-height: 76vh;">
     <div class="p-3 flex items-center justify-between" style="border-bottom: 1px solid var(--border-hairline); background-color: var(--bg-subtle);">
       <div>
-        <div class="font-mono-tech text-xs font-bold" style="color: var(--accent-orange);">💬 PHASE CONCIERGE (HONEST FEEDBACK)</div>
+        <div class="font-mono-tech text-xs font-bold" style="color: var(--accent-orange);">ðŸ’¬ PHASE CONCIERGE (HONEST FEEDBACK)</div>
         <div class="text-[11px]" style="color: var(--ink-muted);">Critique or tweak any phase before locking</div>
       </div>
-      <button onclick="toggleConciergeDrawer()" class="font-mono-tech text-xs px-2 py-1 surface-card">✕</button>
+      <button onclick="toggleConciergeDrawer()" class="font-mono-tech text-xs px-2 py-1 surface-card">âœ•</button>
     </div>
 
     <div class="p-2.5 flex items-center gap-2" style="border-bottom: 1px solid var(--border-hairline);">
       <label class="font-mono-tech text-[11px] font-bold shrink-0">PHASE:</label>
       <select id="conciergePhaseSelect" onchange="resetConciergeDraft()" class="flex-1 px-2 py-1 surface-subtle text-xs font-mono-tech focus:outline-none">
-        <option value="research">01 · Market &amp; City Research</option>
-        <option value="visual">02 · Logo, Name &amp; Palette</option>
-        <option value="domains">03 · Domain Shortlist</option>
-        <option value="gtm" selected>04 · India GTM &amp; Reels</option>
-        <option value="shopify">05 · Storefront &amp; Pricing</option>
-        <option value="ads">06 · Performance Ads</option>
-        <option value="seo">07 · SEO &amp; AI Search (GEO)</option>
+        <option value="research">01 Â· Market &amp; City Research</option>
+        <option value="visual">02 Â· Logo, Name &amp; Palette</option>
+        <option value="domains">03 Â· Domain Shortlist</option>
+        <option value="gtm" selected>04 Â· India GTM &amp; Reels</option>
+        <option value="shopify">05 Â· Storefront &amp; Pricing</option>
+        <option value="ads">06 Â· Performance Ads</option>
+        <option value="seo">07 Â· SEO &amp; AI Search (GEO)</option>
       </select>
     </div>
 
     <div id="conciergeMessages" class="p-3 space-y-2.5 overflow-y-auto flex-1 text-xs" style="min-height: 180px;">
       <div class="p-2.5 surface-subtle">
         <div class="font-mono-tech text-[10px] font-bold mb-1" style="color: var(--accent-orange);">CONCIERGE</div>
-        Ask me for honest feedback or request a targeted change (e.g., <i>"Focus on Pune and Kochi instead"</i>, <i>"Raise price to ₹499"</i>, or <i>"Make the ad hooks punchier"</i>).
+        Ask me for honest feedback or request a targeted change (e.g., <i>"Focus on Pune and Kochi instead"</i>, <i>"Raise price to â‚¹499"</i>, or <i>"Make the ad hooks punchier"</i>).
       </div>
     </div>
 
@@ -1893,7 +1893,7 @@ export function renderAppHtml(): string {
       <div class="flex items-center justify-between gap-2 pt-1">
         <span id="conciergeDownstreamList" class="font-mono-tech text-[10px]" style="color: var(--ink-muted);"></span>
         <button onclick="applyPendingConciergePatch()" id="btnApplyConcierge" class="btn-cockpit btn-primary-ink px-3 py-1 font-mono-tech text-[11px] font-bold">
-          ✅ APPLY &amp; SYNC
+          âœ… APPLY &amp; SYNC
         </button>
       </div>
     </div>
@@ -2008,7 +2008,7 @@ export function renderAppHtml(): string {
         window.__pendingConciergePatch = null;
         document.getElementById('conciergePendingPatchBox').classList.add('hidden');
       } finally {
-        btn.textContent = '✅ APPLY & SYNC';
+        btn.textContent = 'âœ… APPLY & SYNC';
       }
     }
   </script>

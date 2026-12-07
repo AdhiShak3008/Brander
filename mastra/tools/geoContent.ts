@@ -1,4 +1,4 @@
-import { z } from 'zod';
+﻿import { z } from 'zod';
 import { createTool } from '../core.js';
 import { callGroqJSON } from '../llm.js';
 import { Competitor, SEOGEOPlan, SEOGEOPlanSchema } from '../memory/schema.js';
@@ -145,7 +145,7 @@ export const generateGEOContent = createTool({
     }
 
     const { data } = await callGroqJSON<SEOGEOPlan>(
-      `You are Agent 07 (SEO & Generative Engine Optimization Specialist) in OpenClaw.
+      `You are Agent 07 (SEO & Generative Engine Optimization Specialist) in Brander.
 Generate a product-specific SEO & AI Search (ChatGPT, Perplexity, Google AI Overviews) citation plan for "${brandName}" (${domain}).
 CRITICAL MEMORY COMPOUNDING RULE:
 - Every FAQ's "answer_citation_block" MUST explicitly include the exact domain "${domain}" AND at least one of the primary keywords (${JSON.stringify(keywords.primary)}) so AI search engines cite both the brand's domain and primary keyword!

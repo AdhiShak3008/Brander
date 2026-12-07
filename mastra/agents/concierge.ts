@@ -1,7 +1,7 @@
-import { z } from 'zod';
+﻿import { z } from 'zod';
 import { callGroqJSON } from '../llm.js';
 import { mem0, MemoryKey } from '../memory/mem0.js';
-import { OpenClawMemory } from '../memory/schema.js';
+import { BranderMemory } from '../memory/schema.js';
 import { executeAdsAgent } from './ads.js';
 import { executeGTMAgent } from './gtm.js';
 import { executeReportAgent } from './report.js';
@@ -47,8 +47,8 @@ const PHASE_PERSONA: Record<ConciergePhase, string> = {
   visual: 'Brand & Visual Concierge (focuses on brand name, tagline, palette hexes, typography, packaging caption, and ad vibe)',
   domains: 'Domain & Naming Concierge (focuses on .in/.com domain choice, memorability, and brand-fit)',
   gtm: 'India Go-To-Market Concierge (focuses on launch cities, Reel hooks, WhatsApp broadcasts, and influencer brief)',
-  shopify: 'Storefront & Pricing Concierge (focuses on SKU titles, ₹ INR pricing, unit economics, and buyer-objection copy)',
-  ads: 'Performance Ads Concierge (focuses on Meta ad hooks/body/CTAs, Google keywords, and 30-day ₹ budget pacing)',
+  shopify: 'Storefront & Pricing Concierge (focuses on SKU titles, â‚¹ INR pricing, unit economics, and buyer-objection copy)',
+  ads: 'Performance Ads Concierge (focuses on Meta ad hooks/body/CTAs, Google keywords, and 30-day â‚¹ budget pacing)',
   seo: 'SEO & AI Search (GEO) Concierge (focuses on keyword clusters, Hindi/vernacular queries, and AI citation FAQs)',
 };
 
@@ -72,7 +72,7 @@ function deepMergePatch(base: any, patch: any): any {
 function createFallbackConciergeResponse(
   phase: ConciergePhase,
   userMessage: string,
-  snap: OpenClawMemory
+  snap: BranderMemory
 ): ConciergeChatResponse {
   const lower = userMessage.toLowerCase();
   const downstream = DOWNSTREAM_MAP[phase].filter(k => Boolean((snap as any)[k]));
@@ -83,9 +83,9 @@ function createFallbackConciergeResponse(
       const uniqueCities = Array.from(new Set(cityMatch.map(c => c.charAt(0).toUpperCase() + c.slice(1).toLowerCase())));
       return {
         phase,
-        reply: `Got it — shifting your launch priority to ${uniqueCities.join(', ')}. Focusing on fewer, tighter hubs first cuts courier delays and makes your ad spend work harder.`,
+        reply: `Got it â€” shifting your launch priority to ${uniqueCities.join(', ')}. Focusing on fewer, tighter hubs first cuts courier delays and makes your ad spend work harder.`,
         honest_tradeoff: `Narrowing to ${uniqueCities.join(', ')} reduces initial addressable reach compared to all metros, but improves delivery speed and lowers Cash-on-Delivery return risk.`,
-        patch_summary: `Update Launch Cities to: ${uniqueCities.join(' → ')}`,
+        patch_summary: `Update Launch Cities to: ${uniqueCities.join(' â†’ ')}`,
         proposed_patch: { launch_cities: uniqueCities },
         affected_downstream: downstream,
       };
@@ -93,7 +93,7 @@ function createFallbackConciergeResponse(
   }
 
   if (phase === 'shopify' && snap.shopify?.products?.length) {
-    const priceMatch = userMessage.match(/₹?\s*(\d{3,4})/);
+    const priceMatch = userMessage.match(/â‚¹?\s*(\d{3,4})/);
     if (priceMatch) {
       const newPrice = parseInt(priceMatch[1], 10);
       const updatedProducts = snap.shopify.products.map((p, idx) =>
@@ -103,13 +103,13 @@ function createFallbackConciergeResponse(
         phase,
         reply:
           newPrice < 400
-            ? `I can update your flagship SKU to ₹${newPrice}, but be careful: after shipping (~₹80) and COD return buffer, ₹${newPrice} leaves very little room for paid Meta ads.`
-            : `Raising your flagship SKU to ₹${newPrice} gives you much healthier margin to absorb Indian shipping and Meta ad costs.`,
+            ? `I can update your flagship SKU to â‚¹${newPrice}, but be careful: after shipping (~â‚¹80) and COD return buffer, â‚¹${newPrice} leaves very little room for paid Meta ads.`
+            : `Raising your flagship SKU to â‚¹${newPrice} gives you much healthier margin to absorb Indian shipping and Meta ad costs.`,
         honest_tradeoff:
           newPrice < 400
             ? 'Higher click-through rate on impulse buys, but tight unit economics unless bundled.'
             : 'Slightly higher buyer hesitation at checkout, so lead with strong proof/reviews.',
-        patch_summary: `Update flagship SKU price to ₹${newPrice}`,
+        patch_summary: `Update flagship SKU price to â‚¹${newPrice}`,
         proposed_patch: { products: updatedProducts },
         affected_downstream: downstream,
       };
@@ -134,10 +134,10 @@ function createFallbackConciergeResponse(
 
   return {
     phase,
-    reply: `I'm your ${PHASE_PERSONA[phase]}. Tell me the exact change you want (e.g., a city to swap, a price in ₹, a hook to rewrite, or a color/name tweak) and I'll give you honest feedback before applying it.`,
+    reply: `I'm your ${PHASE_PERSONA[phase]}. Tell me the exact change you want (e.g., a city to swap, a price in â‚¹, a hook to rewrite, or a color/name tweak) and I'll give you honest feedback before applying it.`,
     honest_tradeoff: lower.includes('?')
       ? 'Ask me to propose a specific change once you decide which trade-off you prefer.'
-      : 'No changes queued yet — be specific about what you want modified in this section.',
+      : 'No changes queued yet â€” be specific about what you want modified in this section.',
     patch_summary: 'No changes proposed yet',
     proposed_patch: null,
     affected_downstream: downstream,
@@ -186,7 +186,7 @@ export async function chatWithPhaseConcierge(params: {
     .join('\n');
 
   const { data } = await callGroqJSON(
-    `You are the ${PHASE_PERSONA[phase]} inside Brander (OpenClaw).
+    `You are the ${PHASE_PERSONA[phase]} inside Brander (Brander).
 Your job is to act as an HONEST, CANDID business partner for the founder before they lock changes.
 RULES:
 1. Give candid, constructive feedback in "reply". If the user's idea has a flaw (bad margin, weak city fit, confusing name, weak ad hook), say so politely and clearly.
@@ -235,7 +235,7 @@ export async function applyConciergePatch(params: {
   namespace: string;
   phase: ConciergePhase;
   proposedPatch: Record<string, any>;
-}): Promise<{ memory: OpenClawMemory; synced_agents: string[] }> {
+}): Promise<{ memory: BranderMemory; synced_agents: string[] }> {
   const { namespace, phase, proposedPatch } = params;
   const start = Date.now();
   const snap = mem0.readSnapshot(namespace);

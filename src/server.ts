@@ -1,4 +1,4 @@
-import fs from 'node:fs';
+﻿import fs from 'node:fs';
 import http from 'node:http';
 import path from 'node:path';
 import { URL } from 'node:url';
@@ -11,7 +11,7 @@ import {
   generateLiveStorefrontHtml,
 } from '../mastra/tools/deliverables.js';
 import { mem0 } from '../mastra/memory/mem0.js';
-import { openClawWorkflow } from '../mastra/workflows/openclaw.js';
+import { branderWorkflow } from '../mastra/workflows/brander.js';
 import { renderAppHtml } from './ui.js';
 
 const PORT = Number(process.env.PORT || 4173);
@@ -51,7 +51,7 @@ async function startServer() {
       if (pathname === '/api/workflow/intake' && req.method === 'POST') {
         const body = await readJsonBody(req);
         const ns = body.namespace || 'prod/active-brand-01';
-        const memory = await openClawWorkflow.runStep1QuestionGeneration(
+        const memory = await branderWorkflow.runStep1QuestionGeneration(
           ns,
           body.rawIdea || 'I want to build a consumer brand with exceptional quality.',
           true
@@ -64,7 +64,7 @@ async function startServer() {
       if (pathname === '/api/workflow/phase1' && req.method === 'POST') {
         const body = await readJsonBody(req);
         const ns = body.namespace || 'prod/active-brand-01';
-        const memory = await openClawWorkflow.runPhase1Discovery({
+        const memory = await branderWorkflow.runPhase1Discovery({
           namespace: ns,
           rawIdea: body.rawIdea || 'Consumer brand',
           clarifications: body.clarifications,
@@ -77,7 +77,7 @@ async function startServer() {
       if (pathname === '/api/workflow/regenerate-visual' && req.method === 'POST') {
         const body = await readJsonBody(req);
         const ns = body.namespace || 'prod/active-brand-01';
-        const memory = await openClawWorkflow.regenerateVisualConceptsWithVibe(
+        const memory = await branderWorkflow.regenerateVisualConceptsWithVibe(
           ns,
           body.customAdVibePrompt || 'Signature Quality & Authentic Craft',
           {
@@ -96,7 +96,7 @@ async function startServer() {
       if (pathname === '/api/workflow/custom-visual' && req.method === 'POST') {
         const body = await readJsonBody(req);
         const ns = body.namespace || 'prod/active-brand-01';
-        const memory = await openClawWorkflow.addCustomVisualConcept(ns, {
+        const memory = await branderWorkflow.addCustomVisualConcept(ns, {
           name: body.name || 'FounderBrand',
           tagline: body.tagline,
           mood: body.mood,
@@ -116,7 +116,7 @@ async function startServer() {
       if (pathname === '/api/workflow/phase2' && req.method === 'POST') {
         const body = await readJsonBody(req);
         const ns = body.namespace || 'prod/active-brand-01';
-        const result = await openClawWorkflow.runPhase2Downstream({
+        const result = await branderWorkflow.runPhase2Downstream({
           namespace: ns,
           chosenConceptIndex: body.chosenConceptIndex,
           customBrandName: body.customBrandName,
@@ -159,7 +159,7 @@ async function startServer() {
       if (pathname === '/api/workflow/what-if' && req.method === 'POST') {
         const body = await readJsonBody(req);
         const ns = body.namespace || 'prod/active-brand-01';
-        const memory = await openClawWorkflow.runWhatIfSimulation({
+        const memory = await branderWorkflow.runWhatIfSimulation({
           namespace: ns,
           targetCities: body.targetCities,
           priceAndPayment: body.priceAndPayment,
@@ -172,7 +172,7 @@ async function startServer() {
       if (pathname === '/api/workflow/telemetry' && req.method === 'POST') {
         const body = await readJsonBody(req);
         const ns = body.namespace || 'prod/active-brand-01';
-        const memory = await openClawWorkflow.ingestPostLaunchTelemetry({
+        const memory = await branderWorkflow.ingestPostLaunchTelemetry({
           namespace: ns,
           winningCities: Array.isArray(body.winningCities) ? body.winningCities : [],
           winningHook: body.winningHook,
@@ -268,7 +268,7 @@ async function startServer() {
   });
 
   server.listen(PORT, () => {
-    console.log(`\n🚀 OPENCLAW (BRANDER) STUDIO LIVE AT: http://localhost:${PORT}`);
+    console.log(`\nðŸš€ BRANDER STUDIO LIVE AT: http://localhost:${PORT}`);
   });
 }
 

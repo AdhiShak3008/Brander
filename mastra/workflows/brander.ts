@@ -1,4 +1,4 @@
-import { executeAdsAgent } from '../agents/ads.js';
+﻿import { executeAdsAgent } from '../agents/ads.js';
 import { executeDomainAgent } from '../agents/domain.js';
 import { executeGTMAgent } from '../agents/gtm.js';
 import { generateTailoredQuestions, runOrchestratorIntake } from '../agents/orchestrator.js';
@@ -27,7 +27,7 @@ export interface WorkflowIntakeParams {
   useLiveApi?: boolean;
 }
 
-export class OpenClawWorkflow {
+export class BranderWorkflow {
   /**
    * Step 1 -> Step 2: Generate 4 tailored scoping questions for the founder's exact product idea
    */
@@ -155,7 +155,7 @@ export class OpenClawWorkflow {
         namespace,
         rawIdea:
           snap.idea?.raw ||
-          'I want to sell custom socks delivered in 10 minutes — like Zepto but for socks.',
+          'I want to sell custom socks delivered in 10 minutes â€” like Zepto but for socks.',
         clarifications: snap.clarifications,
       });
     }
@@ -308,4 +308,4 @@ export class OpenClawWorkflow {
   }
 }
 
-export const openClawWorkflow = new OpenClawWorkflow();
+export const branderWorkflow = new BranderWorkflow();

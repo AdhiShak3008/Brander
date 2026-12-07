@@ -1,7 +1,7 @@
-import fs from 'node:fs';
+﻿import fs from 'node:fs';
 import path from 'node:path';
 import { buildWebsiteLlmPrompt } from '../agents/website.js';
-import { OpenClawMemory, ShopifyProduct } from '../memory/schema.js';
+import { BranderMemory, ShopifyProduct } from '../memory/schema.js';
 
 function esc(str: string): string {
   return String(str || '')
@@ -11,7 +11,7 @@ function esc(str: string): string {
     .replace(/"/g, '&quot;');
 }
 
-function getEffectiveProducts(mem: OpenClawMemory): ShopifyProduct[] {
+function getEffectiveProducts(mem: BranderMemory): ShopifyProduct[] {
   if (mem.shopify?.products && mem.shopify.products.length > 0) {
     return mem.shopify.products;
   }
@@ -26,7 +26,7 @@ function getEffectiveProducts(mem: OpenClawMemory): ShopifyProduct[] {
       price_inr: 499,
       compare_at_price_inr: 699,
       sku: `${prefix}-SKU-01`,
-      description_html: `<p><strong>${brand} Flagship Edition</strong> — Engineered around ${esc(kw)} with verified quality and rapid metro dispatch.</p>`,
+      description_html: `<p><strong>${brand} Flagship Edition</strong> â€” Engineered around ${esc(kw)} with verified quality and rapid metro dispatch.</p>`,
       seo_keywords_used: [kw],
       tags: ['d2c-launch', 'cod-available'],
       badge: 'FLAGSHIP',
@@ -38,7 +38,7 @@ function getEffectiveProducts(mem: OpenClawMemory): ShopifyProduct[] {
       price_inr: 899,
       compare_at_price_inr: 1299,
       sku: `${prefix}-SKU-02`,
-      description_html: `<p><strong>${brand} Twin Pack</strong> — Our most popular value pack for everyday use.</p>`,
+      description_html: `<p><strong>${brand} Twin Pack</strong> â€” Our most popular value pack for everyday use.</p>`,
       seo_keywords_used: [kw],
       tags: ['d2c-launch', 'popular'],
       badge: 'MOST POPULAR',
@@ -50,7 +50,7 @@ function getEffectiveProducts(mem: OpenClawMemory): ShopifyProduct[] {
       price_inr: 1299,
       compare_at_price_inr: 1899,
       sku: `${prefix}-SKU-03`,
-      description_html: `<p><strong>${brand} Collector's Bundle</strong> — Best unit economics with complimentary express shipping.</p>`,
+      description_html: `<p><strong>${brand} Collector's Bundle</strong> â€” Best unit economics with complimentary express shipping.</p>`,
       seo_keywords_used: [kw],
       tags: ['d2c-launch', 'best-value'],
       badge: 'BEST VALUE',
@@ -70,7 +70,7 @@ function googleFontsLink(fontPairing?: string): string {
 /**
  * INT-19: Instant Live Website Generator
  */
-export function generateLiveStorefrontHtml(mem: OpenClawMemory): string {
+export function generateLiveStorefrontHtml(mem: BranderMemory): string {
   const brand = mem.visual?.brand_name || 'Brand';
   const concept = mem.visual?.logo_concepts?.[mem.visual?.chosen_concept || 0] || mem.visual?.logo_concepts?.[0];
   const p0 = mem.visual?.palette?.[0] || '#1C1A17';
@@ -92,7 +92,7 @@ export function generateLiveStorefrontHtml(mem: OpenClawMemory): string {
         },
         {
           objection: 'Is Cash on Delivery & UPI supported?',
-          proof_answer: '1-Tap UPI (₹50 instant prepaid off) + verified COD across launch cities.',
+          proof_answer: '1-Tap UPI (â‚¹50 instant prepaid off) + verified COD across launch cities.',
         },
         {
           objection: 'How fast is delivery?',
@@ -119,7 +119,7 @@ export function generateLiveStorefrontHtml(mem: OpenClawMemory): string {
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>${esc(brand)} — ${esc(concept?.tagline || 'Official Store')}</title>
+  <title>${esc(brand)} â€” ${esc(concept?.tagline || 'Official Store')}</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="stylesheet" href="${googleFontsLink(mem.visual?.font_pairing)}" />
   <script type="application/ld+json">${faqJsonLd}</script>
@@ -157,7 +157,7 @@ export function generateLiveStorefrontHtml(mem: OpenClawMemory): string {
   </style>
 </head>
 <body>
-  <div class="topbar">LAUNCHING ACROSS ${(mem.gtm?.launch_cities || ['BENGALURU', 'MUMBAI', 'DELHI NCR']).slice(0, 3).join(' · ').toUpperCase()} — 1-TAP UPI &amp; COD AVAILABLE</div>
+  <div class="topbar">LAUNCHING ACROSS ${(mem.gtm?.launch_cities || ['BENGALURU', 'MUMBAI', 'DELHI NCR']).slice(0, 3).join(' Â· ').toUpperCase()} â€” 1-TAP UPI &amp; COD AVAILABLE</div>
   <header>
     <div class="brand-lockup">
       <svg viewBox="0 0 80 80" width="32" height="32" style="color: var(--primary)">${emblem}</svg>
@@ -181,14 +181,14 @@ export function generateLiveStorefrontHtml(mem: OpenClawMemory): string {
     <div class="hero-card">
       <svg viewBox="0 0 80 80" width="86" height="86" style="color: var(--surface)">${emblem}</svg>
       <h3 style="margin: 14px 0 6px; color: #FFFFFF; font-size: 24px;">${esc(brand)}</h3>
-      <div style="font-size: 12px; letter-spacing: 0.1em; color: var(--surface); opacity: 0.9;">${esc(concept?.packaging_caption || 'VERIFIED QUALITY · SMALL BATCH')}</div>
+      <div style="font-size: 12px; letter-spacing: 0.1em; color: var(--surface); opacity: 0.9;">${esc(concept?.packaging_caption || 'VERIFIED QUALITY Â· SMALL BATCH')}</div>
     </div>
   </section>
 
   <div class="trust-bar">
-    <div class="trust-pill">⚡ 1-Tap UPI &amp; COD Available</div>
-    <div class="trust-pill">🚚 Express Dispatch in ${(mem.gtm?.launch_cities || ['Metro Hubs']).slice(0, 2).join(' &amp; ')}</div>
-    <div class="trust-pill">🛡️ 100% Quality Guarantee</div>
+    <div class="trust-pill">âš¡ 1-Tap UPI &amp; COD Available</div>
+    <div class="trust-pill">ðŸšš Express Dispatch in ${(mem.gtm?.launch_cities || ['Metro Hubs']).slice(0, 2).join(' &amp; ')}</div>
+    <div class="trust-pill">ðŸ›¡ï¸ 100% Quality Guarantee</div>
   </div>
 
   <section id="catalog" class="section">
@@ -210,8 +210,8 @@ export function generateLiveStorefrontHtml(mem: OpenClawMemory): string {
           <div style="font-size: 13px; opacity: 0.85;">${p.description_html}</div>
         </div>
         <div>
-          <div class="price">₹${p.price_inr}<span class="strike">₹${p.compare_at_price_inr}</span>${savePct > 0 ? `<span class="save-tag">SAVE ${savePct}%</span>` : ''}</div>
-          <button class="btn" style="width: 100%;" onclick="addToCart(${i})">Add to Cart — ₹${p.price_inr}</button>
+          <div class="price">â‚¹${p.price_inr}<span class="strike">â‚¹${p.compare_at_price_inr}</span>${savePct > 0 ? `<span class="save-tag">SAVE ${savePct}%</span>` : ''}</div>
+          <button class="btn" style="width: 100%;" onclick="addToCart(${i})">Add to Cart â€” â‚¹${p.price_inr}</button>
         </div>
       </div>`;
         })
@@ -237,18 +237,18 @@ export function generateLiveStorefrontHtml(mem: OpenClawMemory): string {
       : ''
   }
 
-  <footer><strong>${esc(brand)}</strong> · ${esc(domain)} · Generated by Brander (OpenClaw)</footer>
+  <footer><strong>${esc(brand)}</strong> Â· ${esc(domain)} Â· Generated by Brander (Brander)</footer>
 
   <div id="cartDrawer" class="drawer">
     <div>
       <div style="display:flex;justify-content:space-between;align-items:center;padding-bottom:12px;border-bottom:1px solid #eee;">
         <h3 style="margin:0;">Your Bag</h3>
-        <button onclick="toggleCart()" style="border:none;background:none;font-size:18px;cursor:pointer;">✕</button>
+        <button onclick="toggleCart()" style="border:none;background:none;font-size:18px;cursor:pointer;">âœ•</button>
       </div>
       <div id="cartItems" style="margin-top:16px;font-size:14px;">Your cart is empty.</div>
     </div>
     <div>
-      <div style="font-weight:800;font-size:18px;margin-bottom:10px;">Total: ₹<span id="cartTotal">0</span></div>
+      <div style="font-weight:800;font-size:18px;margin-bottom:10px;">Total: â‚¹<span id="cartTotal">0</span></div>
       <button class="btn" style="width:100%;" onclick="alert('Demo checkout: 1-Tap UPI / COD ready for ${esc(domain)}!')">Checkout with UPI / COD</button>
     </div>
   </div>
@@ -262,7 +262,7 @@ export function generateLiveStorefrontHtml(mem: OpenClawMemory): string {
       document.getElementById('cartCount').textContent = cart.length;
       document.getElementById('cartTotal').textContent = cart.reduce((s, x) => s + x.price, 0);
       document.getElementById('cartItems').innerHTML = cart.length
-        ? cart.map(x => '<div style="padding:8px 0;border-bottom:1px solid #eee;">' + x.title + ' — <b>₹' + x.price + '</b></div>').join('')
+        ? cart.map(x => '<div style="padding:8px 0;border-bottom:1px solid #eee;">' + x.title + ' â€” <b>â‚¹' + x.price + '</b></div>').join('')
         : 'Your cart is empty.';
     }
   </script>
@@ -273,7 +273,7 @@ export function generateLiveStorefrontHtml(mem: OpenClawMemory): string {
 /**
  * INT-20: Shopify Admin Products CSV Exporter
  */
-export function exportShopifyProductsCSV(mem: OpenClawMemory): string {
+export function exportShopifyProductsCSV(mem: BranderMemory): string {
   const brand = mem.visual?.brand_name || 'Brand';
   const products = getEffectiveProducts(mem);
   const csvEsc = (v: string | number) => `"${String(v ?? '').replace(/"/g, '""')}"`;
@@ -307,7 +307,7 @@ export function exportShopifyProductsCSV(mem: OpenClawMemory): string {
 /**
  * INT-21: Printable Brand Book (HTML -> Save as PDF)
  */
-export function generateBrandBookHtml(mem: OpenClawMemory): string {
+export function generateBrandBookHtml(mem: BranderMemory): string {
   const brand = mem.visual?.brand_name || 'Brand';
   const concept = mem.visual?.logo_concepts?.[mem.visual?.chosen_concept || 0] || mem.visual?.logo_concepts?.[0];
   const p0 = mem.visual?.palette?.[0] || '#1C1A17';
@@ -320,9 +320,9 @@ export function generateBrandBookHtml(mem: OpenClawMemory): string {
   const comp = mem.research?.compliance_profile;
 
   const sell = mem.bible?.b2b_sell_sheet || {
-    headline: `${brand} — Retail & Quick-Commerce Partner Sheet`,
-    mrp_range_inr: `₹${products[0]?.price_inr || 499} – ₹${products[2]?.price_inr || 1299}`,
-    retailer_margin_pct: '28% – 35% Margin on MRP',
+    headline: `${brand} â€” Retail & Quick-Commerce Partner Sheet`,
+    mrp_range_inr: `â‚¹${products[0]?.price_inr || 499} â€“ â‚¹${products[2]?.price_inr || 1299}`,
+    retailer_margin_pct: '28% â€“ 35% Margin on MRP',
     moq_units: 50,
     shelf_life_or_warranty: '18-Month Shelf Stability / Quality Guarantee',
     pitch_bullets: [
@@ -335,9 +335,9 @@ export function generateBrandBookHtml(mem: OpenClawMemory): string {
   const roadmap = mem.bible?.roadmap_90d?.length
     ? mem.bible.roadmap_90d
     : [
-        { window: 'Days 01 – 14', title: `Launch ${mem.domains?.recommended || 'Storefront'} & Initial 3 SKUs`, kpi: 'UPI Checkout > 94%' },
-        { window: 'Days 15 – 30', title: 'Run Metro Reel Tests & Creator Seeding', kpi: 'CTR > 2.2% · Initial CAC < ₹185' },
-        { window: 'Days 31 – 90', title: 'Scale Winning Bundles & GEO Search Citations', kpi: 'ROAS > 3.0x' },
+        { window: 'Days 01 â€“ 14', title: `Launch ${mem.domains?.recommended || 'Storefront'} & Initial 3 SKUs`, kpi: 'UPI Checkout > 94%' },
+        { window: 'Days 15 â€“ 30', title: 'Run Metro Reel Tests & Creator Seeding', kpi: 'CTR > 2.2% Â· Initial CAC < â‚¹185' },
+        { window: 'Days 31 â€“ 90', title: 'Scale Winning Bundles & GEO Search Citations', kpi: 'ROAS > 3.0x' },
       ];
 
   const headerFont = (mem.visual?.font_pairing || 'Fraunces + Plus Jakarta Sans').split('+')[0].replace(/\b(Serif|Sans|Bold)\b/gi, '').trim();
@@ -346,7 +346,7 @@ export function generateBrandBookHtml(mem: OpenClawMemory): string {
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <title>${esc(brand)} — Official Brand Book</title>
+  <title>${esc(brand)} â€” Official Brand Book</title>
   <link rel="stylesheet" href="${googleFontsLink(mem.visual?.font_pairing)}" />
   <style>
     body { font-family: system-ui, sans-serif; color: #18181b; max-width: 920px; margin: 24px auto; padding: 0 20px; line-height: 1.55; background: #fafafa; }
@@ -370,7 +370,7 @@ export function generateBrandBookHtml(mem: OpenClawMemory): string {
     <div>
       <div style="font-size:11px;letter-spacing:0.12em;color:${p2};opacity:0.8;font-weight:700;">OFFICIAL BRAND BOOK &amp; LAUNCH GUIDE</div>
       <h1 style="margin:6px 0 4px;font-size:32px;color:#fff;">${esc(brand)}</h1>
-      <div style="color:${p2};">${esc(concept?.tagline || '')} · ${esc(mem.domains?.recommended || 'brand.in')}</div>
+      <div style="color:${p2};">${esc(concept?.tagline || '')} Â· ${esc(mem.domains?.recommended || 'brand.in')}</div>
     </div>
     <div style="display:flex;gap:16px;align-items:center;">
       <svg viewBox="0 0 80 80" width="68" height="68" style="color:${p2}">${emblem}</svg>
@@ -380,8 +380,8 @@ export function generateBrandBookHtml(mem: OpenClawMemory): string {
 
   <div class="card">
     <h3 style="margin-top:0;">1. Color System, Typography &amp; Voice</h3>
-    <p><b>Fonts:</b> ${esc(mem.visual?.font_pairing || '')} · <b>Archetype:</b> ${esc(mem.visual?.mood || '')}</p>
-    <p><b>Voice Traits:</b> ${(concept?.brand_voice_traits || ['Authentic', 'Distinctive', 'Clear']).map(esc).join(' · ')}</p>
+    <p><b>Fonts:</b> ${esc(mem.visual?.font_pairing || '')} Â· <b>Archetype:</b> ${esc(mem.visual?.mood || '')}</p>
+    <p><b>Voice Traits:</b> ${(concept?.brand_voice_traits || ['Authentic', 'Distinctive', 'Clear']).map(esc).join(' Â· ')}</p>
     <div class="swatch-row">
       <div class="swatch"><div class="swatch-box" style="background:${p0}"></div><b>Primary</b><br/>${p0}</div>
       <div class="swatch"><div class="swatch-box" style="background:${p1}"></div><b>Ink</b><br/>${p1}</div>
@@ -397,20 +397,20 @@ export function generateBrandBookHtml(mem: OpenClawMemory): string {
   ${
     comp
       ? `<div class="card"><h3 style="margin-top:0;">2. India Trademark &amp; Compliance</h3>
-    <p><b>Trademark Class:</b> ${esc(comp.trademark_class)} · <b>HSN Hint:</b> ${esc(comp.hsn_code_hint)}</p>
+    <p><b>Trademark Class:</b> ${esc(comp.trademark_class)} Â· <b>HSN Hint:</b> ${esc(comp.hsn_code_hint)}</p>
     <p><b>Required Registrations:</b> ${comp.mandatory_registrations.map(esc).join(', ')}</p></div>`
       : ''
   }
 
   <div class="card">
     <h3 style="margin-top:0;">3. B2B &amp; Retail Partner Sell Sheet</h3>
-    <p><b>MRP Range:</b> ${esc(sell.mrp_range_inr)} · <b>Retailer Margin:</b> ${esc(sell.retailer_margin_pct)} · <b>MOQ:</b> ${sell.moq_units} units</p>
+    <p><b>MRP Range:</b> ${esc(sell.mrp_range_inr)} Â· <b>Retailer Margin:</b> ${esc(sell.retailer_margin_pct)} Â· <b>MOQ:</b> ${sell.moq_units} units</p>
     <ul style="margin-bottom:0;">${sell.pitch_bullets.map(b => `<li>${esc(b)}</li>`).join('')}</ul>
   </div>
 
   <div class="card">
     <h3 style="margin-top:0;">4. 90-Day Execution Roadmap</h3>
-    ${roadmap.map(m => `<p><b>${esc(m.window)} — ${esc(m.title)}</b><br/><i>KPI: ${esc(m.kpi)}</i></p>`).join('')}
+    ${roadmap.map(m => `<p><b>${esc(m.window)} â€” ${esc(m.title)}</b><br/><i>KPI: ${esc(m.kpi)}</i></p>`).join('')}
   </div>
 </body>
 </html>`;
@@ -419,7 +419,7 @@ export function generateBrandBookHtml(mem: OpenClawMemory): string {
 /**
  * INT-22 & INT-23: Downloadable Brand Asset & Packaging Label Kit
  */
-export function buildBrandAndPackagingKit(mem: OpenClawMemory) {
+export function buildBrandAndPackagingKit(mem: BranderMemory) {
   const brand = mem.visual?.brand_name || 'Brand';
   const concept = mem.visual?.logo_concepts?.[mem.visual?.chosen_concept || 0] || mem.visual?.logo_concepts?.[0];
   const p0 = mem.visual?.palette?.[0] || '#1C1A17';
@@ -441,14 +441,14 @@ export function buildBrandAndPackagingKit(mem: OpenClawMemory) {
   <text x="110" y="55" font-family="sans-serif" font-size="24" font-weight="800" fill="${p1}">${esc(brand)}</text>
   <text x="110" y="78" font-family="monospace" font-size="11" fill="${p0}">${esc(concept?.packaging_caption || 'SIGNATURE EDITION')}</text>
   <line x1="24" y1="115" x2="396" y2="115" stroke="${p0}" stroke-opacity="0.3"/>
-  <text x="24" y="145" font-family="monospace" font-size="11" fill="${p1}">MRP: ₹________ (Incl. of all taxes)   NET QTY: ________</text>
+  <text x="24" y="145" font-family="monospace" font-size="11" fill="${p1}">MRP: â‚¹________ (Incl. of all taxes)   NET QTY: ________</text>
   <text x="24" y="170" font-family="monospace" font-size="11" fill="${p1}">BATCH NO: ________   MFG / EXP: ________</text>
-  <text x="24" y="205" font-family="sans-serif" font-size="11" fill="${p1}">Customer Care: care@${esc(domain)} · ${esc(domain)}</text>
+  <text x="24" y="205" font-family="sans-serif" font-size="11" fill="${p1}">Customer Care: care@${esc(domain)} Â· ${esc(domain)}</text>
 </svg>`,
     unboxing_insert_card_svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="400" height="240">
   <rect width="400" height="240" rx="12" fill="${p1}"/>
   <text x="24" y="52" font-family="sans-serif" font-size="20" font-weight="800" fill="${p2}">Thank you for choosing ${esc(brand)}!</text>
-  <text x="24" y="84" font-family="sans-serif" font-size="13" fill="${p2}">Scan or visit ${esc(domain)} for ₹100 OFF your next refill.</text>
+  <text x="24" y="84" font-family="sans-serif" font-size="13" fill="${p2}">Scan or visit ${esc(domain)} for â‚¹100 OFF your next refill.</text>
   <rect x="24" y="112" width="90" height="90" rx="8" fill="${p2}"/>
   <text x="45" y="162" font-family="monospace" font-size="12" font-weight="700" fill="${p1}">QR CODE</text>
   <text x="134" y="146" font-family="monospace" font-size="11" fill="${p2}">CODE: WELCOME100</text>
@@ -463,7 +463,7 @@ export function buildBrandAndPackagingKit(mem: OpenClawMemory) {
   };
 }
 
-export function persistDeliverablesToDisk(mem: OpenClawMemory): void {
+export function persistDeliverablesToDisk(mem: BranderMemory): void {
   try {
     const outDir = path.resolve(process.cwd(), 'output');
     const siteDir = path.join(outDir, 'site');

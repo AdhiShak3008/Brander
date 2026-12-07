@@ -1,4 +1,4 @@
-import { Agent } from '../core.js';
+﻿import { Agent } from '../core.js';
 import { callGroqJSON } from '../llm.js';
 import {
   BrandResearchReport,
@@ -55,8 +55,8 @@ export async function executeGTMAgent(namespace: string, useLiveApi = true) {
   const parsedCities = rawCities
     ? rawCities
         .replace(/\(.*?\)/g, '')
-        .split(/→|,|and|\//i)
-        .map(s => s.replace(/Zomato|Swiggy|Cloud Kitchens|High-Street|D2C|·/gi, '').trim())
+        .split(/â†’|,|and|\//i)
+        .map(s => s.replace(/Zomato|Swiggy|Cloud Kitchens|High-Street|D2C|Â·/gi, '').trim())
         .filter(s => s.length >= 2 && s.length <= 24)
     : [];
 
@@ -81,19 +81,19 @@ export async function executeGTMAgent(namespace: string, useLiveApi = true) {
         .join(' | ')
     : `Prioritizing ${launch_cities.slice(0, 2).join(' & ')} for initial D2C density and low RTO.`;
 
-  const citiesToAvoid = research?.cities_to_avoid?.map(c => `${c.city} — ${c.reason}`) || [];
+  const citiesToAvoid = research?.cities_to_avoid?.map(c => `${c.city} â€” ${c.reason}`) || [];
   const hasTier2 = launch_cities.some(c => /jaipur|surat|kochi|pune|indore|lucknow|chandigarh/i.test(c));
 
   const seasonalityHooks = [
     `Monsoon & Festive Gifting Spike: Bundle ${brandName} for Diwali/Festive hampers in ${launch_cities[0] || 'top metros'}.`,
-    `Payday Weekend Drops (1st–5th of month): Push 3-pack value offers via WhatsApp & Reels.`,
+    `Payday Weekend Drops (1stâ€“5th of month): Push 3-pack value offers via WhatsApp & Reels.`,
   ];
   const languageMix = hasTier2
     ? '60% Hinglish / Conversational + 40% Clean English (matched to Tier-1/Tier-2 audience)'
     : '75% Clean English + 25% Relatable Hinglish Reel Hooks';
 
   const shotList = [
-    `Shot 01 (Hero Flat-Lay): Place ${brandName} on textured stone/linen in morning window light — 4:5 vertical.`,
+    `Shot 01 (Hero Flat-Lay): Place ${brandName} on textured stone/linen in morning window light â€” 4:5 vertical.`,
     `Shot 02 (3-Sec Macro Hook): Close-up texture/pour/unboxing in natural light for Reel Hook #1.`,
     `Shot 03 (Scale & Hand-Feel): Hold product in hand next to everyday object so buyers judge exact size.`,
     `Shot 04 (Proof & Label): Crisp close-up of ingredients/materials & "${selectedConcept?.packaging_caption || 'QUALITY TESTED'}" stamp.`,
@@ -103,15 +103,15 @@ export async function executeGTMAgent(namespace: string, useLiveApi = true) {
   const dmQuickReplies = [
     {
       question: 'Is Cash on Delivery (COD) available?',
-      reply: `Yes! COD is available in ${launch_cities.slice(0, 3).join(', ')}. Or pay via UPI on ${domain} for ₹50 instant off + priority dispatch!`,
+      reply: `Yes! COD is available in ${launch_cities.slice(0, 3).join(', ')}. Or pay via UPI on ${domain} for â‚¹50 instant off + priority dispatch!`,
     },
     {
       question: 'How fast will my order arrive?',
-      reply: `Orders dispatch within 24 hours and arrive in 1–3 days across ${launch_cities.slice(0, 2).join(' & ')}.`,
+      reply: `Orders dispatch within 24 hours and arrive in 1â€“3 days across ${launch_cities.slice(0, 2).join(' & ')}.`,
     },
     {
       question: 'Is it safe / authentic?',
-      reply: `100% — every batch of ${brandName} is quality-checked and backed by our hassle-free replacement guarantee.`,
+      reply: `100% â€” every batch of ${brandName} is quality-checked and backed by our hassle-free replacement guarantee.`,
     },
     {
       question: 'What is your return/refund policy?',
@@ -122,7 +122,7 @@ export async function executeGTMAgent(namespace: string, useLiveApi = true) {
   const retentionFlows = [
     {
       trigger: 'Abandoned Cart (30 mins)',
-      message: `Hey! Left your ${brandName} order behind? Complete with 1-tap UPI on ${domain} for ₹50 off + priority dispatch.`,
+      message: `Hey! Left your ${brandName} order behind? Complete with 1-tap UPI on ${domain} for â‚¹50 off + priority dispatch.`,
     },
     {
       trigger: 'Order Dispatched',
@@ -165,10 +165,10 @@ export async function executeGTMAgent(namespace: string, useLiveApi = true) {
       `Hook 10: "Exclusive launch offer for ${launch_cities.slice(0, 2).join(' & ')} customers."`,
     ],
     whatsapp_broadcast_flow: [
-      `Broadcast 01: "👋 Welcome to ${brandName}! Your launch access is live on ${domain}."`,
-      `Broadcast 02: "📦 Order update: Your package has been prepared with zero shortcuts."`,
-      `Broadcast 03: "💬 48-Hour check-in: How was your first experience with ${brandName}?"`,
-      `Broadcast 04: "🎁 VIP perk: Claim your early-supporter refill/reorder pass."`,
+      `Broadcast 01: "ðŸ‘‹ Welcome to ${brandName}! Your launch access is live on ${domain}."`,
+      `Broadcast 02: "ðŸ“¦ Order update: Your package has been prepared with zero shortcuts."`,
+      `Broadcast 03: "ðŸ’¬ 48-Hour check-in: How was your first experience with ${brandName}?"`,
+      `Broadcast 04: "ðŸŽ VIP perk: Claim your early-supporter refill/reorder pass."`,
     ],
     influencer_brief: `Partner with 25 nano/micro creators (5k-40k followers) in ${launch_cities[0]} and ${launch_cities[1]}. Focus on authentic usage, raw honesty, and pointing viewers to ${domain}.`,
     week1_checklist: [
@@ -184,7 +184,7 @@ export async function executeGTMAgent(namespace: string, useLiveApi = true) {
 
   if (useLiveApi) {
     const { data } = await callGroqJSON<IndiaGTMPlan>(
-      `You are Agent 04 (India Go-To-Market Specialist) in OpenClaw.
+      `You are Agent 04 (India Go-To-Market Specialist) in Brander.
 Synthesize an India-tailored GTM plan, exactly 10 high-converting shoot-ready Instagram Reel hooks, a 4-step WhatsApp broadcast sequence, and an influencer brief specifically for this product and its advertising vibe.`,
       `Product: "${idea?.raw || brandName}"
 Brand Name: "${brandName}"

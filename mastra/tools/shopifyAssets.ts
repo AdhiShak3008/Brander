@@ -1,4 +1,4 @@
-import fs from 'node:fs';
+﻿import fs from 'node:fs';
 import path from 'node:path';
 import { z } from 'zod';
 import { createTool } from '../core.js';
@@ -71,7 +71,7 @@ export const generateShopifyAssets = createTool({
         {
           objection: 'Is payment & Cash on Delivery safe?',
           proof_answer: context.codEnabled
-            ? '1-tap UPI (₹50 instant prepaid discount) + verified COD across launch cities.'
+            ? '1-tap UPI (â‚¹50 instant prepaid discount) + verified COD across launch cities.'
             : 'Encrypted 1-tap UPI & card checkout with instant dispatch tracking.',
         },
         {
@@ -83,13 +83,13 @@ export const generateShopifyAssets = createTool({
 
     if (context.useLiveApi && context.ideaRaw) {
       const { data } = await callGroqJSON(
-        `You are Agent 05 (Shopify Store & Product Architect) inside OpenClaw.
+        `You are Agent 05 (Shopify Store & Product Architect) inside Brander.
 Design the homepage hero copy, 3 hyper-specific product catalog items (including a margin-protecting Value Bundle as SKU 3), and 3 real buyer-objection killers for "${brandName}" matching Advertising Vibe ("${visual.ad_vibe_direction || selectedConcept?.ad_vibe_label}").
 Return JSON matching:
 {
   "hero_headline": "Compelling 6-12 word storefront hero headline matching the brand's ad vibe",
   "hero_subheadline": "1-2 sentence persuasive subheadline highlighting product quality & market whitespace",
-  "cta_text": "Action button text with starting price in ₹",
+  "cta_text": "Action button text with starting price in â‚¹",
   "products": [
     { "title": "Specific Product SKU 1 Name", "price_inr": 349, "compare_at_price_inr": 499, "badge": "FLAGSHIP", "summary": "1 sentence rich product description" },
     { "title": "Specific Product SKU 2 Name", "price_inr": 599, "compare_at_price_inr": 799, "badge": "POPULAR", "summary": "1 sentence rich product description" },
@@ -134,8 +134,8 @@ Launch Cities: ${gtm.launch_cities.join(', ')}`,
       recommended_bundle_aov_inr: bundlePrice,
       verdict:
         heroPrice < 450
-          ? `Single-unit price (₹${heroPrice}) leaves tight Meta CAC headroom (~${grossMarginPct}% post-shipping margin). Lead ads with the ₹${bundlePrice} bundle & offer ₹50 UPI prepaid discount.`
-          : `Healthy D2C contribution margin (~${grossMarginPct}% post-shipping/RTO) at ₹${heroPrice}; protect margin with prepaid UPI incentives.`,
+          ? `Single-unit price (â‚¹${heroPrice}) leaves tight Meta CAC headroom (~${grossMarginPct}% post-shipping margin). Lead ads with the â‚¹${bundlePrice} bundle & offer â‚¹50 UPI prepaid discount.`
+          : `Healthy D2C contribution margin (~${grossMarginPct}% post-shipping/RTO) at â‚¹${heroPrice}; protect margin with prepaid UPI incentives.`,
     };
 
     const objectionHtml = customCatalog.buyer_objections
@@ -151,7 +151,7 @@ Launch Cities: ${gtm.launch_cities.join(', ')}`,
         price_inr: item.price_inr,
         compare_at_price_inr: item.compare_at_price_inr,
         sku: `${brandName.toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 4)}-SKU-0${idx + 1}`,
-        description_html: `<p><strong>${item.title}</strong> — ${item.summary}</p>${
+        description_html: `<p><strong>${item.title}</strong> â€” ${item.summary}</p>${
           idx === 0 ? `<ul>${objectionHtml}</ul>` : ''
         }<p>Authentic quality crafted for discerning buyers across India. Backed by our 100% guarantee.</p>`,
         seo_keywords_used: [primaryKeywords[idx % primaryKeywords.length] || 'premium quality'],
@@ -193,7 +193,7 @@ Launch Cities: ${gtm.launch_cities.join(', ')}`,
       layout_strategy: sectionOrder,
       announcement_bar: {
         enabled: true,
-        text: `🚀 ${brandName.toUpperCase()} IS NOW LIVE — INTRODUCTORY ORDERS SHIP FREE`,
+        text: `ðŸš€ ${brandName.toUpperCase()} IS NOW LIVE â€” INTRODUCTORY ORDERS SHIP FREE`,
         bg_color: primaryColor,
         text_color: '#FFFFFF',
       },

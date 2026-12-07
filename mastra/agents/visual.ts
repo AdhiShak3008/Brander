@@ -1,4 +1,4 @@
-import { z } from 'zod';
+﻿import { z } from 'zod';
 import { Agent } from '../core.js';
 import { callGroqJSON, generateNanoBananaImage } from '../llm.js';
 import { mem0 } from '../memory/mem0.js';
@@ -184,7 +184,7 @@ export async function createCustomVisualConcept(
 
   if (useLiveApi && input.symbolIdea?.trim()) {
     const { data } = await callGroqJSON<{ custom_svg_elements: string }>(
-      `You are Nanobanana 2 SVG Emblem Artist. Draw a RICH, recognizable, multi-layered vector emblem inside viewBox="0 0 80 80" (coordinates 8..72) matching the founder's exact symbol description. Use 6 to 12 coordinated <path>, <circle>, <rect>, <polygon> elements combining filled silhouettes (fill="currentColor" fill-opacity="0.25" to "0.9") and crisp strokes—never just 2 thin lines! Return JSON: { "custom_svg_elements": "..." }`,
+      `You are Nanobanana 2 SVG Emblem Artist. Draw a RICH, recognizable, multi-layered vector emblem inside viewBox="0 0 80 80" (coordinates 8..72) matching the founder's exact symbol description. Use 6 to 12 coordinated <path>, <circle>, <rect>, <polygon> elements combining filled silhouettes (fill="currentColor" fill-opacity="0.25" to "0.9") and crisp strokesâ€”never just 2 thin lines! Return JSON: { "custom_svg_elements": "..." }`,
       `Brand: "${name}"\nFounder Symbol Idea: "${input.symbolIdea}"`,
       { custom_svg_elements: customSvg },
       z.object({ custom_svg_elements: z.string().min(10) })
@@ -194,7 +194,7 @@ export async function createCustomVisualConcept(
     }
   }
 
-  let realImageUrl = 'https://assets.openclaw.dev/nanobanana/concept-custom.svg';
+  let realImageUrl = 'https://assets.brander.dev/nanobanana/concept-custom.svg';
   if (useLiveApi) {
     const imgPrompt = `Clean, iconic, flat vector-style brand logo mark for "${name}". Visual symbol: ${input.symbolIdea || input.mood || 'modern emblem'}. Colors: ${input.palette[0]} primary, ${input.palette[1]} ink on ${input.palette[2]} solid background. Centered professional brand logo.`;
     const generatedUrl = await generateNanoBananaImage(imgPrompt, `${name}-custom`);
@@ -213,7 +213,7 @@ export async function createCustomVisualConcept(
     mood_tags: ['Founder-Built', 'Custom Identity', 'Bespoke'],
     ad_vibe_label: input.mood?.trim() || 'Founder Custom Direction',
     sample_ad_hook: input.adHook?.trim() || `Built from scratch with ${name}: zero compromises, pure craft.`,
-    packaging_caption: (input.packagingCaption || 'FOUNDER EDITION · AUTHENTIC CRAFT').trim().toUpperCase(),
+    packaging_caption: (input.packagingCaption || 'FOUNDER EDITION Â· AUTHENTIC CRAFT').trim().toUpperCase(),
     brand_voice_traits: ['Founder-Led', 'Authentic', 'Distinctive'],
     icon_motif: 'custom_svg',
     custom_svg_elements: customSvg,
@@ -226,7 +226,7 @@ export async function createCustomVisualConcept(
       note:
         ratio >= 3.0
           ? `Strong ${ratio}:1 contrast on surface backdrop.`
-          : `Low ${ratio}:1 contrast — consider darker primary or ink for buttons.`,
+          : `Low ${ratio}:1 contrast â€” consider darker primary or ink for buttons.`,
     },
     nanobanana_prompt: `Founder-crafted brand emblem for ${name}: ${input.symbolIdea || input.mood || 'custom'} --ar 1:1`,
     image_url: realImageUrl,

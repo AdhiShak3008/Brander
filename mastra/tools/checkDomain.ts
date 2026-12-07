@@ -1,4 +1,4 @@
-import { z } from 'zod';
+﻿import { z } from 'zod';
 import { createTool } from '../core.js';
 import { callGroqJSON, checkDomainLiveDNS } from '../llm.js';
 import { DomainResult, DomainResultSchema } from '../memory/schema.js';
@@ -90,7 +90,7 @@ export const checkDomainAvailability = createTool({
     }
 
     const { data, live } = await callGroqJSON<{ top5: DomainResult[] }>(
-      `You are Agent 03 (Domain & Naming Specialist) inside OpenClaw.
+      `You are Agent 03 (Domain & Naming Specialist) inside Brander.
 Given ANY founder's product or service idea, brainstorm 15 creative, memorable brand names and domains (.in, .com, .co).
 Rank and return the Top 5 most memorable, trustworthy domains as JSON:
 {

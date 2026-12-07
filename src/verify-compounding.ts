@@ -1,9 +1,9 @@
-import assert from 'node:assert/strict';
+﻿import assert from 'node:assert/strict';
 import { mem0 } from '../mastra/memory/mem0.js';
-import { openClawWorkflow } from '../mastra/workflows/openclaw.js';
+import { branderWorkflow } from '../mastra/workflows/brander.js';
 
 async function verifyAll() {
-  console.log('🧪 Running OpenClaw Memory Compounding & Multi-Brand Isolation Suite...\n');
+  console.log('ðŸ§ª Running Brander Memory Compounding & Multi-Brand Isolation Suite...\n');
 
   const ns1 = 'test/sockzy-brand-01';
   const ns2 = 'test/kaapi-brand-02';
@@ -12,9 +12,9 @@ async function verifyAll() {
   mem0.resetNamespace(ns2);
 
   // 1. Run Sockzy in Namespace 1
-  const run1 = await openClawWorkflow.runFullPipeline({
+  const run1 = await branderWorkflow.runFullPipeline({
     namespace: ns1,
-    rawIdea: 'I want to sell custom socks delivered in 10 minutes — like Zepto but for socks.',
+    rawIdea: 'I want to sell custom socks delivered in 10 minutes â€” like Zepto but for socks.',
     chosenConceptIndex: 0,
   });
 
@@ -26,7 +26,7 @@ async function verifyAll() {
   );
 
   // 2. Run Filter Kaapi in Namespace 2 (Verify zero cross-brand memory bleed)
-  const run2 = await openClawWorkflow.runFullPipeline({
+  const run2 = await branderWorkflow.runFullPipeline({
     namespace: ns2,
     rawIdea: 'I want to sell South Indian filter kaapi concentrate cubes that dissolve in 5 seconds.',
     chosenConceptIndex: 1,
@@ -49,7 +49,7 @@ async function verifyAll() {
     .readSnapshot(ns1)
     .audit_log.filter(e => e.agent === '01_research' && e.action.startsWith('WRITE')).length;
 
-  const rerun = await openClawWorkflow.runPhase2Downstream({
+  const rerun = await branderWorkflow.runPhase2Downstream({
     namespace: ns1,
     chosenConceptIndex: 1,
     customBrandName: 'VeloKnit',
@@ -71,15 +71,15 @@ async function verifyAll() {
   assert.equal(rerun.memory.shopify?.theme_settings.current.colors_accent_1, '#0047AB');
   assert.equal(rerun.compoundingVerification.passed, true);
 
-  console.log('✅ All assertions passed:');
-  console.log('   1. Visual → Shopify Dawn Palette Compounding verified');
-  console.log('   2. Research → Shopify Keyword Compounding verified');
+  console.log('âœ… All assertions passed:');
+  console.log('   1. Visual â†’ Shopify Dawn Palette Compounding verified');
+  console.log('   2. Research â†’ Shopify Keyword Compounding verified');
   console.log('   3. Multi-brand Namespace Isolation verified (ns1 !== ns2)');
   console.log('   4. Dirty-Node Re-entrancy verified (01_research cached, downstream updated to #0047AB)');
 }
 
 verifyAll().catch(err => {
-  console.error('❌ Verification failed:', err);
+  console.error('âŒ Verification failed:', err);
   process.exit(1);
 });
 

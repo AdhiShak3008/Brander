@@ -1,4 +1,4 @@
-import { z } from 'zod';
+﻿import { z } from 'zod';
 import { createTool } from '../core.js';
 import { callGroqJSON, generateNanoBananaImage } from '../llm.js';
 import { LogoConcept, LogoConceptSchema } from '../memory/schema.js';
@@ -39,8 +39,8 @@ function buildContrastAudit(palette: string[]) {
     primary_on_surface_ratio: ratio,
     wcag_aa_pass: pass,
     note: pass
-      ? `Strong ${ratio}:1 contrast on surface backdrop — safe for Shopify buttons & packaging.`
-      : `Low ${ratio}:1 contrast on surface — use ${palette[1] || '#141413'} ink for body text and buttons.`,
+      ? `Strong ${ratio}:1 contrast on surface backdrop â€” safe for Shopify buttons & packaging.`
+      : `Low ${ratio}:1 contrast on surface â€” use ${palette[1] || '#141413'} ink for body text and buttons.`,
   };
 }
 
@@ -116,7 +116,7 @@ function createAlgorithmicFallbackConcepts(raw: string, adVibeHint = ''): LogoCo
       mood_tags: ['Founder-Directed', 'High-Contrast', 'Bespoke'],
       ad_vibe_label: hintLabel,
       sample_ad_hook: `The uncompromised approach to ${raw.slice(0, 50)}. Built for those who demand the real thing.`,
-      packaging_caption: 'PURITY TESTED · SMALL BATCH · AUTHENTIC PROVENANCE',
+      packaging_caption: 'PURITY TESTED Â· SMALL BATCH Â· AUTHENTIC PROVENANCE',
       brand_voice_traits: ['Authoritative', 'High-Contrast', 'Uncompromising'],
       icon_motif: 'custom_svg',
       custom_svg_elements:
@@ -126,7 +126,7 @@ function createAlgorithmicFallbackConcepts(raw: string, adVibeHint = ''): LogoCo
       packaging_mockup_prompt: `Tactile matte carton with debossed ${root}${sub} emblem in ${arch0} aesthetic, studio lighting --ar 4:5`,
       contrast_audit: buildContrastAudit(['#1C1A17', '#C86D1E', '#FAF8F5']),
       nanobanana_prompt: `Bold avant-garde luxury brand emblem for ${raw} --ar 1:1 --v nanobanana-2`,
-      image_url: 'https://assets.openclaw.dev/nanobanana/concept-0.svg',
+      image_url: 'https://assets.brander.dev/nanobanana/concept-0.svg',
       svg_mark: `${root.toUpperCase()}${sub.toUpperCase()}`,
       palette: hintPal0,
       font_pairing: 'Fraunces Serif + Space Mono',
@@ -141,7 +141,7 @@ function createAlgorithmicFallbackConcepts(raw: string, adVibeHint = ''): LogoCo
       mood_tags: ['Founder-Directed', 'Editorial', 'Architectural'],
       ad_vibe_label: `${hintLabel} (Editorial)`,
       sample_ad_hook: `Nothing unnecessary. Just pure, intentional craftsmanship behind every single detail.`,
-      packaging_caption: 'CLEAN LABEL · 100% TRACEABLE · ZERO SHORTCUTS',
+      packaging_caption: 'CLEAN LABEL Â· 100% TRACEABLE Â· ZERO SHORTCUTS',
       brand_voice_traits: ['Quiet Luxury', 'Architectural', 'Pure'],
       icon_motif: 'custom_svg',
       custom_svg_elements:
@@ -151,7 +151,7 @@ function createAlgorithmicFallbackConcepts(raw: string, adVibeHint = ''): LogoCo
       packaging_mockup_prompt: `Minimalist frosted glass / kraft pouch for Vero${root} with Swiss typographic label --ar 4:5`,
       contrast_audit: buildContrastAudit(['#1E3A2F', '#141413', '#F4F1EA']),
       nanobanana_prompt: `Minimalist Swiss luxury wordmark and geometry for ${raw} --ar 1:1 --v nanobanana-2`,
-      image_url: 'https://assets.openclaw.dev/nanobanana/concept-1.svg',
+      image_url: 'https://assets.brander.dev/nanobanana/concept-1.svg',
       svg_mark: `VERO${root.toUpperCase()}`,
       palette: hintPal1,
       font_pairing: 'Syne Bold + Plus Jakarta Sans',
@@ -166,7 +166,7 @@ function createAlgorithmicFallbackConcepts(raw: string, adVibeHint = ''): LogoCo
       mood_tags: ['Founder-Directed', 'Expressive', 'Social-First'],
       ad_vibe_label: `${hintLabel} (Expressive)`,
       sample_ad_hook: `Finally, a brand that makes choosing quality feel exciting, approachable, and effortless.`,
-      packaging_caption: 'FRESH DROPS · SHAREABLE · MADE FOR EVERYDAY SMILES',
+      packaging_caption: 'FRESH DROPS Â· SHAREABLE Â· MADE FOR EVERYDAY SMILES',
       brand_voice_traits: ['Vibrant', 'Social-First', 'Joyful'],
       icon_motif: 'custom_svg',
       custom_svg_elements:
@@ -176,7 +176,7 @@ function createAlgorithmicFallbackConcepts(raw: string, adVibeHint = ''): LogoCo
       packaging_mockup_prompt: `Vibrant unboxing mailer box for ${root}Joy with sticker seal and custom tissue pattern --ar 4:5`,
       contrast_audit: buildContrastAudit(['#B84A27', '#1F2421', '#FFFDF9']),
       nanobanana_prompt: `Playful energetic emblem badge for ${raw} --ar 1:1 --v nanobanana-2`,
-      image_url: 'https://assets.openclaw.dev/nanobanana/concept-2.svg',
+      image_url: 'https://assets.brander.dev/nanobanana/concept-2.svg',
       svg_mark: `${root.toUpperCase()}JOY`,
       palette: hintPal2,
       font_pairing: 'Instrument Serif + Plus Jakarta Sans',
@@ -203,7 +203,7 @@ export const generateLogoConcept = createTool({
   }),
   execute: async ({ context }): Promise<LogoConcept[]> => {
     const raw = context.idea_raw || context.prompt;
-    const combinedHint = [context.ad_vibe_hint, context.taste_critique].filter(Boolean).join(' · ');
+    const combinedHint = [context.ad_vibe_hint, context.taste_critique].filter(Boolean).join(' Â· ');
     const fallback = createAlgorithmicFallbackConcepts(raw, combinedHint);
 
     if (!context.useLiveApi) {
@@ -211,8 +211,8 @@ export const generateLogoConcept = createTool({
     }
 
     const { data } = await callGroqJSON<{ concepts: LogoConcept[] }>(
-      `You are Agent 02: Creative & Visual Director (powered by Nanobanana 2) inside OpenClaw.
-CRITICAL RULE — FOLLOW THE FOUNDER'S RECOMMENDATION FIRST:
+      `You are Agent 02: Creative & Visual Director (powered by Nanobanana 2) inside Brander.
+CRITICAL RULE â€” FOLLOW THE FOUNDER'S RECOMMENDATION FIRST:
 Do NOT invent random styles on your own if the founder gave you a direction or critique.
 Every single one of the 3 concepts MUST directly execute the founder's "Founder Creative Vibe Direction" and "Founder Taste Calibration Critique" (their requested colors, mood, naming style, or aesthetic).
 Produce 3 distinct, creative variations WITHIN the founder's requested direction (varying emblem geometry, typography weight, and sub-tone) rather than ignoring what they asked for.
@@ -223,7 +223,7 @@ EXECUTION GUIDELINES:
    - "archetype_rationale": 1 sentence explaining how this concept honors the founder's exact request + product.
    - "mood_tags": 3 descriptive aesthetic tags.
 2. BRAND NAMES & TAGLINES:
-   - Invent 3 completely unexpected, phonetically memorable brand names that feel like real cult brands. Avoid cliché naming patterns.
+   - Invent 3 completely unexpected, phonetically memorable brand names that feel like real cult brands. Avoid clichÃ© naming patterns.
    - Taglines should be punchy, thought-provoking, or manifesto-style (3-6 words).
 2. BESPOKE MULTI-ASSET VECTOR SYSTEM ("custom_svg_elements", "monogram_svg", "pattern_svg", "packaging_mockup_prompt"):
    - "custom_svg_elements": Design a RICH, recognizable multi-layered vector emblem inside viewBox="0 0 80 80" (coordinates 8..72) using 6 to 12 coordinated SVG elements (<path>, <circle>, <rect>, <polygon>, <ellipse>). Do NOT draw just 1 or 2 thin lines! Combine solid filled silhouettes (fill="currentColor" fill-opacity="0.2" to "0.95") with crisp outlines and recognizable product/symbol shapes.
@@ -254,7 +254,7 @@ Return JSON matching:
       "mood_tags": ["Tag 1", "Tag 2", "Tag 3"],
       "ad_vibe_label": "Evocative Creative Direction Title",
       "sample_ad_hook": "Scroll-stopping 1-2 sentence ad headline tailored to this exact product",
-      "packaging_caption": "PROOF POINT 1 · PROOF POINT 2 · PROOF POINT 3",
+      "packaging_caption": "PROOF POINT 1 Â· PROOF POINT 2 Â· PROOF POINT 3",
       "brand_voice_traits": ["Trait 1", "Trait 2", "Trait 3"],
       "icon_motif": "custom_svg",
       "custom_svg_elements": "<path d=\\"...\\" fill=\\"none\\" stroke=\\"currentColor\\" stroke-width=\\"2.5\\"/>",
@@ -262,7 +262,7 @@ Return JSON matching:
       "pattern_svg": "<circle cx=\\"20\\" cy=\\"20\\" r=\\"4\\" fill=\\"currentColor\\" fill-opacity=\\"0.25\\"/>",
       "packaging_mockup_prompt": "Physical product mockup description matched to this exact product",
       "nanobanana_prompt": "Hyper-detailed Midjourney/Nanobanana 2 prompt --ar 1:1 --v nanobanana-2",
-      "image_url": "https://assets.openclaw.dev/nanobanana/concept-0.svg",
+      "image_url": "https://assets.brander.dev/nanobanana/concept-0.svg",
       "svg_mark": "DISTINCTBRANDNAME",
       "palette": ["#HeroHex", "#InkHex", "#SurfaceHex"],
       "font_pairing": "Typography Pairing",

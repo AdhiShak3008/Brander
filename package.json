@@ -1,7 +1,7 @@
-{
-  "name": "openclaw-brander",
+﻿{
+  "name": "brander",
   "version": "1.0.0",
-  "description": "OpenClaw (Brander) — Multi-Agent Brand Launch Engine built with Mastra, TypeScript, and Mem0 Shared Memory",
+  "description": "Brander (Brander) â€” Multi-Agent Brand Launch Engine built with Mastra, TypeScript, and Mem0 Shared Memory",
   "private": true,
   "type": "module",
   "scripts": {

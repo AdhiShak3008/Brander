@@ -1,4 +1,4 @@
-import { z } from 'zod';
+﻿import { z } from 'zod';
 import { Agent } from '../core.js';
 import { callGroqJSON } from '../llm.js';
 import { mem0 } from '../memory/mem0.js';
@@ -7,8 +7,8 @@ import { askUser, delegateToAgent, readMem0, writeMem0 } from '../tools/mem0Tool
 
 export const orchestrator = new Agent({
   id: '00_orchestrator',
-  name: 'OpenClaw Orchestrator',
-  instructions: `You are the brain of OpenClaw. You receive a brand idea and coordinate 8 specialist agents. Always read from Mem0 before delegating. Always ask clarifying questions BEFORE starting expensive agents. Present a status update after each agent completes.`,
+  name: 'Brander Orchestrator',
+  instructions: `You are the brain of Brander. You receive a brand idea and coordinate 8 specialist agents. Always read from Mem0 before delegating. Always ask clarifying questions BEFORE starting expensive agents. Present a status update after each agent completes.`,
   model: { provider: 'ANTHROPIC', name: 'claude-sonnet-4-5' },
   tools: { delegateToAgent, readMem0, writeMem0, askUser },
 });
@@ -21,11 +21,11 @@ function createAlgorithmicScopingQuestions(rawIdea: string): DynamicQuestionCard
       used_by: 'Market Scout & City Planner',
       prompt: 'Which Indian cities and distribution channels should we launch in first?',
       options: [
-        'Bengaluru → Mumbai → Delhi NCR → Hyderabad (Express + D2C)',
+        'Bengaluru â†’ Mumbai â†’ Delhi NCR â†’ Hyderabad (Express + D2C)',
         'Bengaluru & Mumbai Flagship Metros First',
         'Pan-India D2C E-commerce + WhatsApp Ordering',
       ],
-      default_value: 'Bengaluru → Mumbai → Delhi NCR → Hyderabad (Express + D2C)',
+      default_value: 'Bengaluru â†’ Mumbai â†’ Delhi NCR â†’ Hyderabad (Express + D2C)',
     },
     {
       id: 'q2',
@@ -33,11 +33,11 @@ function createAlgorithmicScopingQuestions(rawIdea: string): DynamicQuestionCard
       used_by: 'Store & Catalog Builder',
       prompt: 'What price architecture and payment options fit your target buyers?',
       options: [
-        '₹299 to ₹499 · UPI + Cash on Delivery',
-        '₹599 to ₹999 Premium Pack · UPI & Cards Exclusive',
-        '₹199 Accessible Discovery Trial Pack',
+        'â‚¹299 to â‚¹499 Â· UPI + Cash on Delivery',
+        'â‚¹599 to â‚¹999 Premium Pack Â· UPI & Cards Exclusive',
+        'â‚¹199 Accessible Discovery Trial Pack',
       ],
-      default_value: '₹299 to ₹499 · UPI + Cash on Delivery',
+      default_value: 'â‚¹299 to â‚¹499 Â· UPI + Cash on Delivery',
     },
     {
       id: 'q3',
@@ -45,11 +45,11 @@ function createAlgorithmicScopingQuestions(rawIdea: string): DynamicQuestionCard
       used_by: 'Logo Artist & Ad Creative Director',
       prompt: 'What emotional aesthetic and advertising tone should your brand project?',
       options: [
-        'Bold & High-Velocity · Category Challenger Energy',
-        'Quiet Luxury & Architectural · Clean-Label Purity',
-        'Warm Crafted & Social · Joyful & Approchable',
+        'Bold & High-Velocity Â· Category Challenger Energy',
+        'Quiet Luxury & Architectural Â· Clean-Label Purity',
+        'Warm Crafted & Social Â· Joyful & Approchable',
       ],
-      default_value: 'Bold & High-Velocity · Category Challenger Energy',
+      default_value: 'Bold & High-Velocity Â· Category Challenger Energy',
     },
     {
       id: 'q4',
@@ -57,11 +57,11 @@ function createAlgorithmicScopingQuestions(rawIdea: string): DynamicQuestionCard
       used_by: 'Reels, Ads & AI Search Ranker',
       prompt: 'What core angle should our initial ads attack, and at what daily ad spend?',
       options: [
-        '₹500/day → Problem vs Solution Reels & AI Search SEO',
-        '₹1,200/day → Micro-Creator Drops + Hyper-Local Pin-Code Ads',
-        '₹500/day → Organic Reels + WhatsApp Early Access Community',
+        'â‚¹500/day â†’ Problem vs Solution Reels & AI Search SEO',
+        'â‚¹1,200/day â†’ Micro-Creator Drops + Hyper-Local Pin-Code Ads',
+        'â‚¹500/day â†’ Organic Reels + WhatsApp Early Access Community',
       ],
-      default_value: '₹500/day → Problem vs Solution Reels & AI Search SEO',
+      default_value: 'â‚¹500/day â†’ Problem vs Solution Reels & AI Search SEO',
     },
   ];
 }
@@ -88,7 +88,7 @@ export async function generateTailoredQuestions(
     });
 
     const { data } = await callGroqJSON(
-      `You are Agent 00 (Orchestrator) of OpenClaw.
+      `You are Agent 00 (Orchestrator) of Brander.
 Given ANY founder's product or brand thesis, analyze its specific industry, and generate 4 hyper-tailored scoping questions specifically for this product (especially Q3 which asks about the Advertising Vibe, Visual Palette Mood & Creative Hook angle they want!).
 Return JSON matching:
 {
@@ -107,7 +107,7 @@ Return JSON matching:
       "id": "q2",
       "title": "02. PRICING & HERO OFFER",
       "used_by": "Store & Catalog Builder",
-      "prompt": "Specific question about pricing in ₹ INR & hero offer setup for this product?",
+      "prompt": "Specific question about pricing in â‚¹ INR & hero offer setup for this product?",
       "options": ["Option 1", "Option 2", "Option 3"],
       "default_value": "Option 1"
     },
@@ -123,7 +123,7 @@ Return JSON matching:
       "id": "q4",
       "title": "04. MARKETING HOOK & DAILY BUDGET",
       "used_by": "Reels, Ads & AI Search Ranker",
-      "prompt": "Specific question about the #1 marketing hook angle and daily ₹ budget?",
+      "prompt": "Specific question about the #1 marketing hook angle and daily â‚¹ budget?",
       "options": ["Option 1", "Option 2", "Option 3"],
       "default_value": "Option 1"
     }
@@ -175,8 +175,8 @@ function inferFounderProfile(
     stage: (isAggressive ? 'small_team' : 'solo_bootstrapped') as 'solo_bootstrapped' | 'small_team' | 'funded_growth',
     budget_tier: (isAggressive ? 'moderate' : 'lean') as 'lean' | 'moderate' | 'aggressive',
     ops_capacity: isOrganicFirst
-      ? 'Lean solo ops — prioritize low-touch WhatsApp automation & 1-2 metro hubs'
-      : 'Growth-ready — can run paid creative tests + multi-city 3PL dispatch',
+      ? 'Lean solo ops â€” prioritize low-touch WhatsApp automation & 1-2 metro hubs'
+      : 'Growth-ready â€” can run paid creative tests + multi-city 3PL dispatch',
     tone_preference: clarifications.visual_style_and_naming,
   };
 }
@@ -197,7 +197,7 @@ export function validateStrategyCoherence(
   const vibeLower = clarifications.visual_style_and_naming.toLowerCase();
   const budgetLower = clarifications.ad_budget_and_geo_lang.toLowerCase();
 
-  const priceMatches = priceLower.match(/₹?\s*(\d[\d,]*)/g) || [];
+  const priceMatches = priceLower.match(/â‚¹?\s*(\d[\d,]*)/g) || [];
   const numericPrices = priceMatches
     .map(p => parseInt(p.replace(/[^0-9]/g, ''), 10))
     .filter(n => !Number.isNaN(n) && n > 0);
@@ -208,8 +208,8 @@ export function validateStrategyCoherence(
     warnings.push({
       id: 'warn-luxury-low-price',
       severity: 'high',
-      conflict: `Visual vibe targets "${clarifications.visual_style_and_naming}" while price is capped around ₹${maxPrice}.`,
-      recommendation: 'Bundle into a ₹599+ starter kit to protect luxury perception & ad margins, or pivot tone to accessible-mass.',
+      conflict: `Visual vibe targets "${clarifications.visual_style_and_naming}" while price is capped around â‚¹${maxPrice}.`,
+      recommendation: 'Bundle into a â‚¹599+ starter kit to protect luxury perception & ad margins, or pivot tone to accessible-mass.',
     });
   }
 
@@ -219,7 +219,7 @@ export function validateStrategyCoherence(
       id: 'warn-perishable-pan-india',
       severity: 'high',
       conflict: 'Product requires rapid/local fulfillment, but "Pan-India" shipping was selected for Day 1.',
-      recommendation: 'Restrict Day-1 launch to 1–2 dense metro clusters before expanding nationwide.',
+      recommendation: 'Restrict Day-1 launch to 1â€“2 dense metro clusters before expanding nationwide.',
     });
   }
 
@@ -228,8 +228,8 @@ export function validateStrategyCoherence(
     warnings.push({
       id: 'warn-high-aov-cod',
       severity: 'medium',
-      conflict: `High ticket price (₹${maxPrice}) with Cash on Delivery enabled exposes you to 20–30% RTO risk.`,
-      recommendation: 'Offer a ₹100 UPI prepaid discount or automated WhatsApp OTP verification on COD orders.',
+      conflict: `High ticket price (â‚¹${maxPrice}) with Cash on Delivery enabled exposes you to 20â€“30% RTO risk.`,
+      recommendation: 'Offer a â‚¹100 UPI prepaid discount or automated WhatsApp OTP verification on COD orders.',
     });
   }
 
@@ -238,8 +238,8 @@ export function validateStrategyCoherence(
     warnings.push({
       id: 'warn-paid-ads-low-aov',
       severity: 'medium',
-      conflict: `Scaling paid ads on a ₹${maxPrice} single unit rarely clears Indian Meta CAC (₹180–₹300).`,
-      recommendation: 'Default Shopify hero offer to a 3-pack bundle (₹599+) or prioritize Blinkit/Zepto discovery.',
+      conflict: `Scaling paid ads on a â‚¹${maxPrice} single unit rarely clears Indian Meta CAC (â‚¹180â€“â‚¹300).`,
+      recommendation: 'Default Shopify hero offer to a 3-pack bundle (â‚¹599+) or prioritize Blinkit/Zepto discovery.',
     });
   }
 

@@ -1,4 +1,4 @@
-import { z } from 'zod';
+﻿import { z } from 'zod';
 import { createTool } from '../core.js';
 import { callGroqJSON, multiEngineWebSearch } from '../llm.js';
 import { BrandResearchReport, BrandResearchReportSchema } from '../memory/schema.js';
@@ -8,7 +8,7 @@ function inferIndiaCompliance(raw: string) {
   if (/coffee|matcha|tea|snack|food|drink|protein|chocolate|spice|nutrition|honey/i.test(lower)) {
     return {
       trademark_class: 'Class 30 / 32 (Food, Beverages & Staples)',
-      hsn_code_hint: '2106 / 0901 (5%–18% GST)',
+      hsn_code_hint: '2106 / 0901 (5%â€“18% GST)',
       mandatory_registrations: ['FSSAI State/Central License', 'Legal Metrology (MRP, Net Qty, Batch/Expiry)', 'GST Registration'],
     };
   }
@@ -22,7 +22,7 @@ function inferIndiaCompliance(raw: string) {
   if (/sock|shirt|kurta|apparel|fashion|shoe|bag|cloth|wear/i.test(lower)) {
     return {
       trademark_class: 'Class 25 (Apparel & Footwear)',
-      hsn_code_hint: '6115 / 6205 (5%–12% GST)',
+      hsn_code_hint: '6115 / 6205 (5%â€“12% GST)',
       mandatory_registrations: ['Legal Metrology (Size, MRP, Country of Origin)', 'GST Registration'],
     };
   }
@@ -79,7 +79,7 @@ function inferCityAndChannelIntelligence(raw: string): Pick<
       ],
       channel_verdict: {
         primary_channel: 'D2C_SHOPIFY',
-        recommended_split: '70% Shopify D2C (Reels + Education) · 20% Nykaa/Amazon · 10% Quick-Commerce',
+        recommended_split: '70% Shopify D2C (Reels + Education) Â· 20% Nykaa/Amazon Â· 10% Quick-Commerce',
         reasoning: 'Personal care buyers need ingredient trust and before/after proof before their first purchase.',
       },
     };
@@ -122,7 +122,7 @@ function inferCityAndChannelIntelligence(raw: string): Pick<
       ],
       channel_verdict: {
         primary_channel: 'OMNICHANNEL',
-        recommended_split: '60% Shopify + WhatsApp Concierge · 25% Pop-ups/Boutiques · 15% Marketplaces',
+        recommended_split: '60% Shopify + WhatsApp Concierge Â· 25% Pop-ups/Boutiques Â· 15% Marketplaces',
         reasoning: 'Occasion and craft purchases convert best with visual storytelling plus WhatsApp styling support.',
       },
     };
@@ -141,7 +141,7 @@ function inferCityAndChannelIntelligence(raw: string): Pick<
         city: 'Mumbai',
         propensity_score: isQuick ? 92 : 88,
         why_buyers_convert: 'Time-pressed urban buyers willing to pay for speed and quality.',
-        logistics_note: 'Dense pin-code clusters (Bandra–Lower Parel–Powai) lower delivery cost.',
+        logistics_note: 'Dense pin-code clusters (Bandraâ€“Lower Parelâ€“Powai) lower delivery cost.',
         avoid_initially: false,
       },
       {
@@ -170,12 +170,12 @@ function inferCityAndChannelIntelligence(raw: string): Pick<
     channel_verdict: isQuick
       ? {
           primary_channel: 'QUICK_COMMERCE',
-          recommended_split: '50% Zepto/Blinkit Dark Stores · 35% Shopify D2C Bundles · 15% WhatsApp Reorder',
+          recommended_split: '50% Zepto/Blinkit Dark Stores Â· 35% Shopify D2C Bundles Â· 15% WhatsApp Reorder',
           reasoning: 'Impulse / fast-delivery positioning wins on dark-store visibility; use Shopify for higher-AOV multipacks.',
         }
       : {
           primary_channel: 'D2C_SHOPIFY',
-          recommended_split: '65% Shopify D2C (Meta Reels + Google) · 20% Amazon/Marketplaces · 15% WhatsApp VIP',
+          recommended_split: '65% Shopify D2C (Meta Reels + Google) Â· 20% Amazon/Marketplaces Â· 15% WhatsApp VIP',
           reasoning: 'Direct storefront ownership maximizes margin and first-party customer data for repeat purchases.',
         },
   };
@@ -193,17 +193,17 @@ function createAlgorithmicFallbackResearch(raw: string): BrandResearchReport {
     competitors: [
       {
         name: 'Established Incumbent',
-        price_range_inr: '₹299 – ₹799',
-        delivery_sla: '3–5 Days Standard Courier',
+        price_range_inr: 'â‚¹299 â€“ â‚¹799',
+        delivery_sla: '3â€“5 Days Standard Courier',
         strengths: 'Wide retail distribution and category familiarity',
         vulnerability: 'Traditional slow supply chain; lack of modern ingredient/material transparency',
-        top_customer_complaints: ['Slow 4–5 day shipping', 'Opaque sourcing/ingredients'],
+        top_customer_complaints: ['Slow 4â€“5 day shipping', 'Opaque sourcing/ingredients'],
         url: 'https://example.com/competitor1',
       },
       {
         name: 'Marketplace Private Label',
-        price_range_inr: '₹199 – ₹499',
-        delivery_sla: '2–4 Days E-commerce',
+        price_range_inr: 'â‚¹199 â€“ â‚¹499',
+        delivery_sla: '2â€“4 Days E-commerce',
         strengths: 'Volume discounting and broad marketplace catalog',
         vulnerability: 'Commoditized perception; zero emotional community attachment',
         top_customer_complaints: ['Inconsistent batch quality', 'Generic leaky/flimsy packaging'],
@@ -211,15 +211,15 @@ function createAlgorithmicFallbackResearch(raw: string): BrandResearchReport {
       },
       {
         name: 'Emerging Premium D2C',
-        price_range_inr: '₹599 – ₹1,299',
-        delivery_sla: '2–3 Days Metro Shipping',
+        price_range_inr: 'â‚¹599 â€“ â‚¹1,299',
+        delivery_sla: '2â€“3 Days Metro Shipping',
         strengths: 'Strong social aesthetic and niche influencer endorsement',
         vulnerability: 'High unit economics; limited hyper-local fulfillment capabilities',
         top_customer_complaints: ['Overpriced for repeat daily use', 'Delayed Tier-2 delivery'],
         url: 'https://example.com/competitor3',
       },
     ],
-    market_size_inr: '₹3,500 Cr (India target addressable segment with 16.5% CAGR)',
+    market_size_inr: 'â‚¹3,500 Cr (India target addressable segment with 16.5% CAGR)',
     whitespace: `Direct-to-consumer accessibility for ${subject} offering verifiable quality and rapid local delivery.`,
     positioning_wedge: `Solve the #1 category complaint (inconsistent quality & slow fulfillment) with verified batch transparency and express metro dispatch.`,
     confidence_level: 'medium',
@@ -238,7 +238,7 @@ function createAlgorithmicFallbackResearch(raw: string): BrandResearchReport {
 export const webSearch = createTool({
   id: 'webSearch',
   description:
-    'Multi-engine web discovery (DuckDuckGo Free HTML → Google CSE → Tavily Fallback → Wikipedia) + Groq LLM synthesis.',
+    'Multi-engine web discovery (DuckDuckGo Free HTML â†’ Google CSE â†’ Tavily Fallback â†’ Wikipedia) + Groq LLM synthesis.',
   inputSchema: z.object({
     query: z.string(),
     ideaRaw: z.string().optional(),
@@ -261,13 +261,13 @@ export const webSearch = createTool({
 
     // 2. Groq (openai/gpt-oss-120b) synthesis with strict Zod validation
     const { data } = await callGroqJSON<BrandResearchReport>(
-      `You are Agent 01 (Research Specialist) inside OpenClaw.
+      `You are Agent 01 (Research Specialist) inside Brander.
 Given ANY founder's product or business idea and live web search data, research and return a JSON object matching BrandResearchReport:
 {
   "competitors": [
-    { "name": "Real or plausible competitor name", "price_range_inr": "₹... – ₹...", "delivery_sla": "string", "strengths": "string", "vulnerability": "string", "top_customer_complaints": ["Complaint 1", "Complaint 2"], "url": "https://..." }
+    { "name": "Real or plausible competitor name", "price_range_inr": "â‚¹... â€“ â‚¹...", "delivery_sla": "string", "strengths": "string", "vulnerability": "string", "top_customer_complaints": ["Complaint 1", "Complaint 2"], "url": "https://..." }
   ], // exactly 3 competitors in India
-  "market_size_inr": "₹X,XXX Cr (Indian category TAM & CAGR)",
+  "market_size_inr": "â‚¹X,XXX Cr (Indian category TAM & CAGR)",
   "whitespace": "1 sentence clear, defensible market gap in India",
   "positioning_wedge": "1 punchy wedge claim turning top competitor complaints into our hero USP",
   "confidence_level": "high | medium | assumption",
@@ -296,7 +296,7 @@ Given ANY founder's product or business idea and live web search data, research 
   ],
   "channel_verdict": {
     "primary_channel": "D2C_SHOPIFY | QUICK_COMMERCE | MARKETPLACE_FIRST | OMNICHANNEL",
-    "recommended_split": "e.g. 60% Shopify D2C · 25% Quick-Commerce · 15% WhatsApp",
+    "recommended_split": "e.g. 60% Shopify D2C Â· 25% Quick-Commerce Â· 15% WhatsApp",
     "reasoning": "1 sentence explaining why this channel mix fits the product ticket size & urgency"
   }
 }`,

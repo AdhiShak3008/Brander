@@ -1,4 +1,4 @@
-import { z } from 'zod';
+﻿import { z } from 'zod';
 
 export const CompetitorSchema = z.object({
   name: z.string(),
@@ -365,7 +365,7 @@ export const LaunchBibleSchema = z.object({
   markdown_document: z.string(),
 });
 
-export const OpenClawMemorySchema = z.object({
+export const BranderMemorySchema = z.object({
   namespace: z.string(),
   idea: z
     .object({
@@ -415,4 +415,4 @@ export type Clarifications = z.infer<typeof ClarificationsSchema>;
 export type AuditLogEntry = z.infer<typeof AuditLogEntrySchema>;
 export type Milestone = z.infer<typeof MilestoneSchema>;
 export type LaunchBible = z.infer<typeof LaunchBibleSchema>;
-export type OpenClawMemory = z.infer<typeof OpenClawMemorySchema>;
+export type BranderMemory = z.infer<typeof BranderMemorySchema>;

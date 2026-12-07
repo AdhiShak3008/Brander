@@ -1,8 +1,8 @@
-import fs from 'node:fs';
+﻿import fs from 'node:fs';
 import path from 'node:path';
 import {
-  OpenClawMemory,
-  OpenClawMemorySchema,
+  BranderMemory,
+  BranderMemorySchema,
   BrandResearchReportSchema,
   VisualMemorySchema,
   DomainsMemorySchema,
@@ -51,7 +51,7 @@ const INITIAL_STATUSES: Record<string, 'IDLE' | 'RUNNING' | 'AWAITING_HITL' | 'C
 };
 
 export class Mem0Store {
-  private namespaces: Map<string, OpenClawMemory> = new Map();
+  private namespaces: Map<string, BranderMemory> = new Map();
   private userProfile: GlobalFounderProfile = {
     liked_palettes: [],
     liked_fonts: [],
@@ -112,7 +112,7 @@ export class Mem0Store {
       if (fs.existsSync(STORE_FILE)) {
         const raw = JSON.parse(fs.readFileSync(STORE_FILE, 'utf-8'));
         for (const [ns, data] of Object.entries(raw)) {
-          this.namespaces.set(ns, data as OpenClawMemory);
+          this.namespaces.set(ns, data as BranderMemory);
         }
       }
     } catch {
@@ -122,7 +122,7 @@ export class Mem0Store {
 
   private persistToDisk(): void {
     try {
-      const obj: Record<string, OpenClawMemory> = {};
+      const obj: Record<string, BranderMemory> = {};
       for (const [ns, val] of this.namespaces.entries()) {
         obj[ns] = val;
       }
@@ -132,9 +132,9 @@ export class Mem0Store {
     }
   }
 
-  public ensureNamespace(namespace: string): OpenClawMemory {
+  public ensureNamespace(namespace: string): BranderMemory {
     if (!this.namespaces.has(namespace)) {
-      const fresh: OpenClawMemory = {
+      const fresh: BranderMemory = {
         namespace,
         audit_log: [],
         dag_telemetry: {
@@ -152,8 +152,8 @@ export class Mem0Store {
     return Array.from(this.namespaces.keys());
   }
 
-  public resetNamespace(namespace: string): OpenClawMemory {
-    const fresh: OpenClawMemory = {
+  public resetNamespace(namespace: string): BranderMemory {
+    const fresh: BranderMemory = {
       namespace,
       audit_log: [],
       dag_telemetry: {
@@ -183,7 +183,7 @@ export class Mem0Store {
     namespace: string,
     key: K,
     readerAgent: string = 'system'
-  ): OpenClawMemory[K] {
+  ): BranderMemory[K] {
     const mem = this.ensureNamespace(namespace);
     mem.audit_log.push({
       agent: readerAgent,
@@ -196,14 +196,14 @@ export class Mem0Store {
     return mem[key];
   }
 
-  public readSnapshot(namespace: string): OpenClawMemory {
+  public readSnapshot(namespace: string): BranderMemory {
     return this.ensureNamespace(namespace);
   }
 
   public write<K extends MemoryKey>(
     namespace: string,
     key: K,
-    value: NonNullable<OpenClawMemory[K]>,
+    value: NonNullable<BranderMemory[K]>,
     writerAgent: string,
     keysReadBeforeWrite: string[] = [],
     durationMs?: number
@@ -251,7 +251,7 @@ export class Mem0Store {
       duration_ms: durationMs,
     });
 
-    OpenClawMemorySchema.parse(mem);
+    BranderMemorySchema.parse(mem);
     this.persistToDisk();
   }
 
@@ -284,7 +284,7 @@ export class Mem0Store {
     const shopifyAccentHex = mem.shopify.theme_settings?.current?.colors_accent_1;
     const paletteMatch = primaryHex === shopifyAccentHex;
     checks.push({
-      name: 'Visual → Shopify Palette Compounding',
+      name: 'Visual â†’ Shopify Palette Compounding',
       passed: paletteMatch,
       detail: `mem0.visual.palette[0] (${primaryHex}) === shopify.theme_settings.colors_accent_1 (${shopifyAccentHex})`,
     });
@@ -297,7 +297,7 @@ export class Mem0Store {
         p.seo_keywords_used.map(k => k.toLowerCase()).includes(primaryKeyword)
     );
     checks.push({
-      name: 'Research → Shopify Keyword Compounding',
+      name: 'Research â†’ Shopify Keyword Compounding',
       passed: usedInProducts,
       detail: `Primary keyword "${mem.research.keywords.primary[0]}" injected into Shopify catalog descriptions`,
     });
@@ -312,7 +312,7 @@ export class Mem0Store {
       mem.gtm &&
       mem.ads.meta_ads[0]?.audience.cities.some(c => mem.gtm!.launch_cities.includes(c));
     checks.push({
-      name: 'Visual + GTM → Performance Ads Compounding',
+      name: 'Visual + GTM â†’ Performance Ads Compounding',
       passed: Boolean(brandInAds && citiesInAds),
       detail: `Ads inherited brand "${mem.visual.brand_name}" and GTM cities [${mem.gtm?.launch_cities.join(', ')}]`,
     });
@@ -322,7 +322,7 @@ export class Mem0Store {
       f.answer_citation_block.toLowerCase().includes((mem.domains?.recommended || '').toLowerCase())
     );
     checks.push({
-      name: 'Domain + Research → GEO Citation Compounding',
+      name: 'Domain + Research â†’ GEO Citation Compounding',
       passed: domainInGeo,
       detail: `GEO FAQ citation blocks reference verified domain "${mem.domains?.recommended}"`,
     });
