@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "https://shak3008-brander.hf.space/$1"
+    }
+  ]
+}
