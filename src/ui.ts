@@ -254,6 +254,11 @@ export function renderAppHtml(): string {
       <button onclick="toggleTheme()" id="themeToggleBtn" class="btn-cockpit surface-card px-2.5 py-1 text-xs font-mono-tech font-semibold">
         🌙 Dark
       </button>
+
+      <div id="authUserPill" class="hidden items-center gap-1.5 px-2.5 py-1 surface-card text-xs font-mono-tech">
+        <span id="authUserLabel" class="font-bold" style="color: var(--ink);"></span>
+        <button onclick="handleLogout()" class="underline text-[11px]" style="color: var(--accent-orange);">Logout</button>
+      </div>
     </div>
   </header>
 
@@ -331,41 +336,124 @@ export function renderAppHtml(): string {
       </div>
 
       <div class="lg:col-span-5">
-        <div class="retro-box-lg p-7 space-y-5">
+        <div class="retro-box-lg p-6 space-y-4">
           <div class="flex items-center justify-between pb-3" style="border-bottom: 1px solid var(--border-hairline);">
             <div>
               <div class="font-mono-tech text-xs font-bold" style="color: var(--accent-orange);">FOUNDER COCKPIT PASS</div>
-              <h2 class="font-editorial text-3xl mt-0.5">Sign in to your workshop</h2>
+              <h2 class="font-editorial text-2xl mt-0.5">Sign in to your workshop</h2>
             </div>
-            <div class="w-10 h-10 flex items-center justify-center font-mono-tech font-bold text-lg btn-primary-ink">→</div>
+            <div class="w-9 h-9 flex items-center justify-center font-mono-tech font-bold text-base btn-primary-ink">→</div>
           </div>
 
-          <div class="space-y-3">
-            <div>
-              <label class="block font-mono-tech text-xs font-bold mb-1">YOUR NAME OR SHOP OWNER NAME</label>
-              <input id="founderNameInput" type="text" value="Adhi Shakthi" class="w-full px-3 py-2.5 surface-card font-medium text-sm focus:outline-none" />
-            </div>
+          <!-- Auth Mode Tabs -->
+          <div class="grid grid-cols-3 gap-1.5 p-1 surface-subtle">
+            <button onclick="switchAuthTab('signin')" id="authTabSignin" class="btn-cockpit py-1.5 font-mono-tech text-xs font-bold btn-primary-ink">
+              Sign In
+            </button>
+            <button onclick="switchAuthTab('signup')" id="authTabSignup" class="btn-cockpit py-1.5 font-mono-tech text-xs font-bold surface-card">
+              Sign Up
+            </button>
+            <button onclick="switchAuthTab('forgot')" id="authTabForgot" class="btn-cockpit py-1.5 font-mono-tech text-xs font-bold surface-card">
+              Forgot
+            </button>
+          </div>
 
+          <div id="authFeedbackBox" class="hidden p-2.5 text-xs font-mono-tech" style="border: 1px solid var(--accent-orange); background-color: var(--accent-orange-soft); color: var(--ink);"></div>
+
+          <!-- SIGN IN PANEL -->
+          <form id="authPanelSignin" onsubmit="return handleSignIn(event)" class="space-y-3">
             <div>
-              <label class="block font-mono-tech text-xs font-bold mb-1">DISPLAY STYLE</label>
-              <div class="grid grid-cols-2 gap-2">
-                <button onclick="setExplainMode('simple')" id="modeSimpleBtn" class="btn-cockpit p-2.5 text-left btn-primary-ink">
-                  <div class="font-mono-tech text-xs font-bold">🟢 Simple Mode</div>
-                  <div class="text-xs opacity-80 mt-0.5">Plain everyday English</div>
-                </button>
-                <button onclick="setExplainMode('pro')" id="modeProBtn" class="btn-cockpit p-2.5 text-left surface-card">
-                  <div class="font-mono-tech text-xs font-bold">⚙️ Engineer Mode</div>
-                  <div class="text-xs opacity-80 mt-0.5">Show Mastra & Mem0 JSON</div>
+              <label class="block font-mono-tech text-xs font-bold mb-1">EMAIL</label>
+              <input id="signinEmailInput" type="email" required placeholder="founder@company.com" class="w-full px-3 py-2 surface-card font-medium text-sm focus:outline-none" />
+            </div>
+            <div>
+              <div class="flex items-center justify-between mb-1">
+                <label class="font-mono-tech text-xs font-bold">PASSWORD</label>
+                <button type="button" onclick="switchAuthTab('forgot')" class="font-mono-tech text-[11px] underline" style="color: var(--accent-orange);">
+                  Forgot password?
                 </button>
               </div>
+              <input id="signinPasswordInput" type="password" required placeholder="••••••••" class="w-full px-3 py-2 surface-card font-medium text-sm focus:outline-none" />
+            </div>
+            <button type="submit" id="btnSignIn" class="w-full py-3 btn-cockpit font-mono-tech text-xs font-bold tracking-wide" style="background-color: var(--accent-orange); color: #FFFFFF;">
+              SIGN IN & ENTER WORKSHOP →
+            </button>
+          </form>
+
+          <!-- SIGN UP PANEL -->
+          <form id="authPanelSignup" onsubmit="return handleSignUp(event)" class="hidden space-y-3">
+            <div>
+              <label class="block font-mono-tech text-xs font-bold mb-1">FULL NAME</label>
+              <input id="founderNameInput" type="text" required placeholder="Adhi Shakthi" class="w-full px-3 py-2 surface-card font-medium text-sm focus:outline-none" />
+            </div>
+            <div>
+              <label class="block font-mono-tech text-xs font-bold mb-1">EMAIL</label>
+              <input id="signupEmailInput" type="email" required placeholder="founder@company.com" class="w-full px-3 py-2 surface-card font-medium text-sm focus:outline-none" />
+            </div>
+            <div>
+              <label class="block font-mono-tech text-xs font-bold mb-1">PASSWORD (MIN 6 CHARS)</label>
+              <input id="signupPasswordInput" type="password" required minlength="6" placeholder="Create a password" class="w-full px-3 py-2 surface-card font-medium text-sm focus:outline-none" />
+            </div>
+            <button type="submit" id="btnSignUp" class="w-full py-3 btn-cockpit font-mono-tech text-xs font-bold tracking-wide" style="background-color: var(--accent-orange); color: #FFFFFF;">
+              CREATE ACCOUNT & START STEP 1 →
+            </button>
+          </form>
+
+          <!-- FORGOT PASSWORD PANEL -->
+          <div id="authPanelForgot" class="hidden space-y-3">
+            <form onsubmit="return handleForgotRequest(event)" class="space-y-2.5">
+              <div>
+                <label class="block font-mono-tech text-xs font-bold mb-1">ACCOUNT EMAIL</label>
+                <input id="forgotEmailInput" type="email" required placeholder="founder@company.com" class="w-full px-3 py-2 surface-card font-medium text-sm focus:outline-none" />
+              </div>
+              <button type="submit" class="w-full py-2.5 btn-cockpit surface-card font-mono-tech text-xs font-bold">
+                1. SEND RESET CODE
+              </button>
+            </form>
+            <form onsubmit="return handleResetPassword(event)" class="space-y-2.5 pt-2" style="border-top: 1px dashed var(--border-hairline);">
+              <div class="grid grid-cols-2 gap-2">
+                <div>
+                  <label class="block font-mono-tech text-[11px] font-bold mb-1">RESET CODE</label>
+                  <input id="resetCodeInput" type="text" required placeholder="6-digit code" class="w-full px-3 py-2 surface-card font-mono-tech text-xs focus:outline-none" />
+                </div>
+                <div>
+                  <label class="block font-mono-tech text-[11px] font-bold mb-1">NEW PASSWORD</label>
+                  <input id="resetPasswordInput" type="password" required minlength="6" placeholder="New password" class="w-full px-3 py-2 surface-card text-xs focus:outline-none" />
+                </div>
+              </div>
+              <button type="submit" class="w-full py-2.5 btn-cockpit font-mono-tech text-xs font-bold" style="background-color: var(--accent-orange); color: #FFFFFF;">
+                2. RESET PASSWORD & SIGN IN →
+              </button>
+            </form>
+          </div>
+
+          <!-- DISPLAY STYLE -->
+          <div>
+            <label class="block font-mono-tech text-xs font-bold mb-1">DISPLAY STYLE</label>
+            <div class="grid grid-cols-2 gap-2">
+              <button type="button" onclick="setExplainMode('simple')" id="modeSimpleBtn" class="btn-cockpit p-2 text-left btn-primary-ink">
+                <div class="font-mono-tech text-xs font-bold">🟢 Simple Mode</div>
+                <div class="text-[11px] opacity-80 mt-0.5">Plain everyday English</div>
+              </button>
+              <button type="button" onclick="setExplainMode('pro')" id="modeProBtn" class="btn-cockpit p-2 text-left surface-card">
+                <div class="font-mono-tech text-xs font-bold">⚙️ Engineer Mode</div>
+                <div class="text-[11px] opacity-80 mt-0.5">Show Mastra & Mem0 JSON</div>
+              </button>
             </div>
           </div>
 
-          <a href="/idea" onclick="return navTo(event, '/idea')" class="block text-center w-full py-3.5 btn-cockpit font-mono-tech text-xs font-bold tracking-wide" style="background-color: var(--accent-orange); color: #FFFFFF;">
-            ENTER BRAND WORKSHOP (START STEP 1) →
-          </a>
+          <!-- DEMO ACCOUNT FOR EVALUATORS -->
+          <div class="p-3 surface-subtle space-y-2" style="border: 1px dashed var(--border-strong);">
+            <div class="flex items-center justify-between">
+              <span class="font-mono-tech text-[11px] font-bold" style="color: var(--cockpit-green);">EVALUATOR DEMO ACCESS</span>
+              <span class="font-mono-tech text-[10px]" style="color: var(--ink-muted);">evaluator@brander.ai / BranderDemo2026!</span>
+            </div>
+            <button type="button" onclick="handleDemoLogin()" id="btnDemoLogin" class="w-full py-2.5 btn-cockpit btn-primary-ink font-mono-tech text-xs font-bold">
+              ⚡ 1-CLICK DEMO LOGIN (EVALUATOR) →
+            </button>
+          </div>
 
-          <div class="pt-3 flex items-center justify-between text-xs font-mono-tech" style="border-top: 1px solid var(--border-hairline); color: var(--ink-muted);">
+          <div class="pt-2 flex items-center justify-between text-xs font-mono-tech" style="border-top: 1px solid var(--border-hairline); color: var(--ink-muted);">
             <span>Want to inspect the finished brand kit right away?</span>
             <a href="/brand-kit/master-plan" onclick="return navTo(event, '/brand-kit/master-plan')" class="underline font-bold" style="color: var(--ink);">
               Open Finished Kit →
@@ -1844,11 +1932,179 @@ export function renderAppHtml(): string {
       });
     }
 
+    function showAuthFeedback(msg, isError) {
+      const box = document.getElementById('authFeedbackBox');
+      if (!box) return;
+      box.textContent = msg;
+      box.classList.remove('hidden');
+      box.style.borderColor = isError ? '#DC2626' : 'var(--cockpit-green)';
+      box.style.backgroundColor = isError ? 'rgba(220,38,38,0.08)' : 'var(--cockpit-green-soft)';
+    }
+
+    function switchAuthTab(tab) {
+      const tabs = ['signin', 'signup', 'forgot'];
+      tabs.forEach(t => {
+        const panel = document.getElementById('authPanel' + t.charAt(0).toUpperCase() + t.slice(1));
+        const btn = document.getElementById('authTab' + t.charAt(0).toUpperCase() + t.slice(1));
+        if (panel) panel.classList.toggle('hidden', t !== tab);
+        if (btn) {
+          btn.classList.toggle('btn-primary-ink', t === tab);
+          btn.classList.toggle('surface-card', t !== tab);
+        }
+      });
+      const box = document.getElementById('authFeedbackBox');
+      if (box) box.classList.add('hidden');
+    }
+
+    function applyAuthenticatedSession(token, user) {
+      localStorage.setItem('brander_auth_token', token);
+      localStorage.setItem('brander_auth_user', JSON.stringify(user));
+      const pill = document.getElementById('authUserPill');
+      const lbl = document.getElementById('authUserLabel');
+      if (pill && lbl && user) {
+        lbl.textContent = (user.role === 'evaluator' ? '🧪 ' : '👤 ') + (user.name || user.email);
+        pill.classList.remove('hidden');
+        pill.classList.add('flex');
+      }
+    }
+
+    async function handleSignIn(e) {
+      e.preventDefault();
+      const email = document.getElementById('signinEmailInput')?.value || '';
+      const password = document.getElementById('signinPasswordInput')?.value || '';
+      try {
+        const res = await fetch('/api/auth/login', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ email, password })
+        });
+        const data = await res.json();
+        if (!res.ok) {
+          showAuthFeedback(data.error || 'Sign in failed', true);
+          return false;
+        }
+        applyAuthenticatedSession(data.token, data.user);
+        navTo(null, '/idea');
+      } catch (err) {
+        showAuthFeedback('Network error signing in.', true);
+      }
+      return false;
+    }
+
+    async function handleSignUp(e) {
+      e.preventDefault();
+      const name = document.getElementById('founderNameInput')?.value || '';
+      const email = document.getElementById('signupEmailInput')?.value || '';
+      const password = document.getElementById('signupPasswordInput')?.value || '';
+      try {
+        const res = await fetch('/api/auth/signup', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ name, email, password })
+        });
+        const data = await res.json();
+        if (!res.ok) {
+          showAuthFeedback(data.error || 'Sign up failed', true);
+          return false;
+        }
+        applyAuthenticatedSession(data.token, data.user);
+        navTo(null, '/idea');
+      } catch (err) {
+        showAuthFeedback('Network error creating account.', true);
+      }
+      return false;
+    }
+
+    async function handleDemoLogin() {
+      try {
+        const res = await fetch('/api/auth/demo', { method: 'POST' });
+        const data = await res.json();
+        if (!res.ok) {
+          showAuthFeedback(data.error || 'Demo login failed', true);
+          return;
+        }
+        applyAuthenticatedSession(data.token, data.user);
+        navTo(null, '/idea');
+      } catch {
+        showAuthFeedback('Network error launching demo session.', true);
+      }
+    }
+
+    async function handleForgotRequest(e) {
+      e.preventDefault();
+      const email = document.getElementById('forgotEmailInput')?.value || '';
+      try {
+        const res = await fetch('/api/auth/forgot-password', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ email })
+        });
+        const data = await res.json();
+        if (!res.ok) {
+          showAuthFeedback(data.error || 'Reset request failed', true);
+          return false;
+        }
+        const msg = data.resetCode
+          ? data.message + ' Your one-time code: ' + data.resetCode
+          : data.message;
+        showAuthFeedback(msg, false);
+        if (data.resetCode) {
+          const codeEl = document.getElementById('resetCodeInput');
+          if (codeEl) codeEl.value = data.resetCode;
+        }
+      } catch {
+        showAuthFeedback('Network error requesting reset code.', true);
+      }
+      return false;
+    }
+
+    async function handleResetPassword(e) {
+      e.preventDefault();
+      const email = document.getElementById('forgotEmailInput')?.value || '';
+      const code = document.getElementById('resetCodeInput')?.value || '';
+      const newPassword = document.getElementById('resetPasswordInput')?.value || '';
+      try {
+        const res = await fetch('/api/auth/reset-password', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ email, code, newPassword })
+        });
+        const data = await res.json();
+        if (!res.ok) {
+          showAuthFeedback(data.error || 'Password reset failed', true);
+          return false;
+        }
+        applyAuthenticatedSession(data.token, data.user);
+        navTo(null, '/idea');
+      } catch {
+        showAuthFeedback('Network error resetting password.', true);
+      }
+      return false;
+    }
+
+    function handleLogout() {
+      localStorage.removeItem('brander_auth_token');
+      localStorage.removeItem('brander_auth_user');
+      const pill = document.getElementById('authUserPill');
+      if (pill) {
+        pill.classList.add('hidden');
+        pill.classList.remove('flex');
+      }
+      navTo(null, '/login');
+    }
+
     (function boot() {
       const savedTheme = localStorage.getItem('brander_theme');
       if (savedTheme === 'dark') {
         document.documentElement.setAttribute('data-theme', 'dark');
         document.getElementById('themeToggleBtn').textContent = '☀️ Light';
+      }
+      const savedToken = localStorage.getItem('brander_auth_token');
+      const savedUserRaw = localStorage.getItem('brander_auth_user');
+      if (savedToken && savedUserRaw) {
+        try {
+          applyAuthenticatedSession(savedToken, JSON.parse(savedUserRaw));
+        } catch {}
       }
       renderRoute(window.location.pathname);
       fetchMemoryState();

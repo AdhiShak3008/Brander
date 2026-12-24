@@ -12,6 +12,14 @@ import {
 } from '../mastra/tools/deliverables.js';
 import { mem0 } from '../mastra/memory/mem0.js';
 import { branderWorkflow } from '../mastra/workflows/brander.js';
+import {
+  loginDemoEvaluator,
+  loginUser,
+  requestPasswordReset,
+  resetPassword,
+  signupUser,
+  verifyAuthToken,
+} from './auth.js';
 import { renderAppHtml } from './ui.js';
 
 const PORT = Number(process.env.PORT || 4173);
@@ -38,6 +46,79 @@ async function startServer() {
     try {
       const reqUrl = new URL(req.url || '/', `http://localhost:${PORT}`);
       const pathname = reqUrl.pathname;
+
+      if (pathname === '/api/auth/signup' && req.method === 'POST') {
+        const body = await readJsonBody(req);
+        try {
+          const result = signupUser(body.name, body.email, body.password);
+          res.writeHead(200, { 'Content-Type': 'application/json' });
+          res.end(JSON.stringify(result));
+        } catch (err: any) {
+          res.writeHead(400, { 'Content-Type': 'application/json' });
+          res.end(JSON.stringify({ error: err?.message || 'Signup failed' }));
+        }
+        return;
+      }
+
+      if (pathname === '/api/auth/login' && req.method === 'POST') {
+        const body = await readJsonBody(req);
+        try {
+          const result = loginUser(body.email, body.password);
+          res.writeHead(200, { 'Content-Type': 'application/json' });
+          res.end(JSON.stringify(result));
+        } catch (err: any) {
+          res.writeHead(401, { 'Content-Type': 'application/json' });
+          res.end(JSON.stringify({ error: err?.message || 'Invalid credentials' }));
+        }
+        return;
+      }
+
+      if (pathname === '/api/auth/demo' && req.method === 'POST') {
+        const result = loginDemoEvaluator();
+        res.writeHead(200, { 'Content-Type': 'application/json' });
+        res.end(JSON.stringify(result));
+        return;
+      }
+
+      if (pathname === '/api/auth/forgot-password' && req.method === 'POST') {
+        const body = await readJsonBody(req);
+        try {
+          const result = requestPasswordReset(body.email);
+          res.writeHead(200, { 'Content-Type': 'application/json' });
+          res.end(JSON.stringify(result));
+        } catch (err: any) {
+          res.writeHead(400, { 'Content-Type': 'application/json' });
+          res.end(JSON.stringify({ error: err?.message || 'Reset request failed' }));
+        }
+        return;
+      }
+
+      if (pathname === '/api/auth/reset-password' && req.method === 'POST') {
+        const body = await readJsonBody(req);
+        try {
+          const result = resetPassword(body.email, body.code, body.newPassword);
+          res.writeHead(200, { 'Content-Type': 'application/json' });
+          res.end(JSON.stringify(result));
+        } catch (err: any) {
+          res.writeHead(400, { 'Content-Type': 'application/json' });
+          res.end(JSON.stringify({ error: err?.message || 'Password reset failed' }));
+        }
+        return;
+      }
+
+      if (pathname === '/api/auth/me' && req.method === 'GET') {
+        const authHeader = req.headers.authorization || '';
+        const token = authHeader.startsWith('Bearer ') ? authHeader.slice(7) : '';
+        const user = verifyAuthToken(token);
+        if (!user) {
+          res.writeHead(401, { 'Content-Type': 'application/json' });
+          res.end(JSON.stringify({ error: 'Not authenticated' }));
+          return;
+        }
+        res.writeHead(200, { 'Content-Type': 'application/json' });
+        res.end(JSON.stringify({ user }));
+        return;
+      }
 
       if (pathname === '/api/memory' && req.method === 'GET') {
         const ns = reqUrl.searchParams.get('namespace') || 'prod/active-brand-01';
