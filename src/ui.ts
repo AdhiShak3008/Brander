@@ -2094,11 +2094,10 @@ export function renderAppHtml(): string {
     }
 
     (function boot() {
-      const savedTheme = localStorage.getItem('brander_theme');
-      if (savedTheme === 'dark') {
-        document.documentElement.setAttribute('data-theme', 'dark');
-        document.getElementById('themeToggleBtn').textContent = '☀️ Light';
-      }
+      document.documentElement.setAttribute('data-theme', 'light');
+      localStorage.setItem('brander_theme', 'light');
+      const themeBtn = document.getElementById('themeToggleBtn');
+      if (themeBtn) themeBtn.textContent = '🌙 Dark';
       const savedToken = localStorage.getItem('brander_auth_token');
       const savedUserRaw = localStorage.getItem('brander_auth_user');
       if (savedToken && savedUserRaw) {
