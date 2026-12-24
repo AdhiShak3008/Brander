@@ -3,207 +3,214 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>DSimply – Simplify and Personalize DSA</title>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<title>Samaaoil – Founder Edition</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 <style>
-  :root {
-    --primary: #1100ff;
-    --ink: #1c1a17;
-    --surface: #f4f1ea;
-    --font-sans: 'Fraunces', serif;
-    --font-mono: 'Space Mono', monospace;
-  }
-  * { box-sizing: border-box; margin:0; padding:0; }
-  body { font-family: var(--font-sans); background: var(--surface); color: var(--ink); line-height:1.6; }
-  a { color: var(--primary); text-decoration:none; }
-  .announcement { background: var(--primary); color:#fff; text-align:center; padding:0.5rem 1rem; font-size:0.9rem; }
-  header { position:sticky; top:0; background:#fff; display:flex; align-items:center; justify-content:space-between; padding:0.8rem 1.5rem; box-shadow:0 2px 4px rgba(0,0,0,0.1); z-index:100; }
-  .logo { display:flex; align-items:center; color:var(--primary); font-weight:700; font-size:1.2rem; }
-  .logo svg { width:40px; height:40px; margin-right:0.5rem; }
-  .cart-btn { background:none; border:none; cursor:pointer; font-size:1.5rem; color:var(--ink); position:relative; }
-  .cart-count { position:absolute; top:-5px; right:-8px; background:var(--primary); color:#fff; border-radius:50%; padding:2px 5px; font-size:0.7rem; }
-  .hero { display:flex; flex-wrap:wrap; padding:2rem 1.5rem; gap:2rem; align-items:center; }
-  .hero-text { flex:1 1 300px; }
-  .hero-text h1 { font-size:2.2rem; margin-bottom:0.5rem; }
-  .hero-text p { margin-bottom:1rem; }
-  .hero-card { flex:0 0 320px; background:#fff; border:1px solid #e0e0e0; border-radius:8px; overflow:hidden; box-shadow:0 2px 6px rgba(0,0,0,0.05); }
-  .hero-card img { width:100%; height:auto; }
-  .hero-card .info { padding:1rem; }
-  .trust-strip { background:#fff; padding:0.8rem 1.5rem; display:flex; justify-content:center; gap:2rem; font-size:0.9rem; border-top:1px solid #e0e0e0; border-bottom:1px solid #e0e0e0; }
-  .product-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:1.5rem; padding:2rem 1.5rem; }
-  .product-card { background:#fff; border:1px solid #e0e0e0; border-radius:8px; overflow:hidden; display:flex; flex-direction:column; }
-  .product-card img { width:100%; height:auto; }
-  .product-card .content { flex:1; padding:1rem; display:flex; flex-direction:column; }
-  .product-card h3 { margin-bottom:0.5rem; font-size:1.2rem; }
-  .product-card .price { margin-top:auto; font-weight:700; color:var(--primary); }
-  .product-card .old-price { text-decoration:line-through; color:#777; margin-left:0.5rem; font-weight:400; }
-  .product-card button { margin-top:0.8rem; padding:0.5rem 1rem; background:var(--primary); color:#fff; border:none; border-radius:4px; cursor:pointer; font-family:var(--font-mono); }
-  .objection-section, .faq-section { padding:2rem 1.5rem; background:#fff; margin:1rem 0; border-top:1px solid #e0e0e0; }
-  .objection-card, .faq-item { margin-bottom:1rem; }
-  .objection-card h4, .faq-item h4 { font-size:1rem; color:var(--primary); margin-bottom:0.3rem; }
-  .objection-card p, .faq-item p { font-size:0.95rem; }
-  /* Cart Drawer */
-  .cart-drawer { position:fixed; top:0; right:-320px; width:320px; height:100%; background:#fff; box-shadow:-2px 0 6px rgba(0,0,0,0.2); transition:right 0.3s ease; padding:1rem; display:flex; flex-direction:column; z-index:200; }
-  .cart-drawer.open { right:0; }
-  .cart-drawer h2 { margin-bottom:1rem; font-size:1.4rem; }
-  .cart-items { flex:1; overflow-y:auto; }
-  .cart-item { display:flex; justify-content:space-between; margin-bottom:0.8rem; }
-  .cart-item button { background:none; border:none; color:var(--primary); cursor:pointer; }
-  .cart-total { font-weight:700; margin-top:1rem; }
-  .cart-close { align-self:flex-end; background:none; border:none; font-size:1.5rem; cursor:pointer; }
-  @media (max-width:600px) {
-    .hero { flex-direction:column; }
-    .hero-card { width:100%; }
-  }
+:root {
+  --primary:#00ccff;
+  --ink:#ad997b;
+  --surface:#f4f1ea;
+  --font-sans:"Fraunces",serif;
+  --font-mono:"Space Mono",monospace;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:var(--font-sans);background:var(--surface);color:#222;line-height:1.6;}
+/* Announcement */
+.announce{background:var(--primary);color:#fff;padding:0.5rem 1rem;text-align:center;font-size:0.9rem;}
+/* Header */
+header{position:sticky;top:0;background:#fff;box-shadow:0 2px 4px rgba(0,0,0,0.1);z-index:1000;display:flex;align-items:center;justify-content:space-between;padding:0.5rem 1rem;}
+.logo{display:flex;align-items:center;gap:0.5rem;color:var(--primary);font-weight:700;}
+.logo svg{height:40px;width:40px;}
+.cart-btn{background:none;border:none;color:var(--ink);font-size:1.2rem;cursor:pointer;position:relative;}
+.cart-count{position:absolute;top:-5px;right:-8px;background:var(--primary);color:#fff;border-radius:50%;padding:2px 6px;font-size:0.7rem;}
+/* Hero */
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:2rem;padding:2rem 1rem;align-items:center;background:#fff;}
+.hero-text{max-width:500px;}
+.hero-text h1{font-size:2.2rem;color:var(--ink);margin-bottom:0.5rem;}
+.hero-text p{font-size:1rem;margin-bottom:1rem;}
+.hero-card{background:var(--primary);color:#fff;padding:1.5rem;border-radius:8px;box-shadow:0 4px 8px rgba(0,0,0,0.1);}
+.hero-card h2{font-size:1.4rem;margin-bottom:0.5rem;}
+.hero-card button{background:#fff;color:var(--primary);border:none;padding:0.5rem 1rem;border-radius:4px;cursor:pointer;}
+/* Trust strip */
+.trust{display:flex;justify-content:center;gap:2rem;background:#fff;padding:1rem 0;}
+.trust span{font-size:0.9rem;color:var(--ink);}
+/* Product grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem;padding:2rem 1rem;}
+.product{background:#fff;padding:1rem;border-radius:8px;box-shadow:0 2px 4px rgba(0,0,0,0.05);display:flex;flex-direction:column;justify-content:space-between;}
+.product img{max-width:100%;height:auto;border-radius:4px;margin-bottom:0.5rem;}
+.product h3{font-size:1.1rem;margin:0.5rem 0;}
+.price{font-weight:700;color:var(--primary);margin-bottom:0.5rem;}
+.compare{text-decoration:line-through;color:#777;font-size:0.9rem;}
+.product button{background:var(--primary);color:#fff;border:none;padding:0.5rem;cursor:pointer;border-radius:4px;}
+/* Objection proof */
+.proof{background:#fff;padding:2rem 1rem;}
+.proof h2{font-size:1.5rem;color:var(--ink);margin-bottom:1rem;}
+.proof dl{display:grid;grid-template-columns:1fr 2fr;gap:0.5rem;}
+.proof dt{font-weight:700;color:var(--primary);}
+.proof dd{margin:0 0 1rem 0;}
+/* FAQ */
+.faq{background:#fff;padding:2rem 1rem;}
+.faq h2{font-size:1.5rem;color:var(--ink);margin-bottom:1rem;}
+.faq details{margin-bottom:0.5rem;}
+.faq summary{cursor:pointer;font-weight:600;color:var(--primary);}
+/* Cart drawer */
+#cart-drawer{position:fixed;top:0;right:-320px;width:300px;height:100%;background:#fff;box-shadow:-2px 0 8px rgba(0,0,0,0.2);transition:right 0.3s ease;z-index:2000;padding:1rem;overflow-y:auto;}
+#cart-drawer.open{right:0;}
+#cart-overlay{position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.4);display:none;z-index:1500;}
+#cart-overlay.active{display:block;}
+.cart-item{display:flex;justify-content:space-between;margin-bottom:0.5rem;}
+.cart-item span{font-size:0.9rem;}
+.cart-total{font-weight:700;margin-top:1rem;border-top:1px solid #eee;padding-top:0.5rem;}
+.close-drawer{background:none;border:none;font-size:1.2rem;cursor:pointer;float:right;}
 </style>
 </head>
 <body>
-<div class="announcement">Launching now in Bengaluru, Mumbai, Delhi NCR &amp; Hyderabad</div>
+<div class="announce">🚚 Free shipping on orders over ₹1,000 | COD & UPI accepted across India</div>
 <header>
   <div class="logo">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="currentColor"><rect x="8" y="8" width="64" height="56" rx="6" ry="6" fill="currentColor" fill-opacity="0.1" stroke="currentColor" stroke-width="2"/><rect x="12" y="14" width="56" height="44" rx="4" ry="4" fill="currentColor" fill-opacity="0.3"/><circle cx="64" cy="16" r="3" fill="currentColor" fill-opacity="0.6"/><path d="M20,30 h28 v4 h-28 z" fill="currentColor" fill-opacity="0.8"/><path d="M20,38 h20 v4 h-20 z" fill="currentColor" fill-opacity="0.8"/><path d="M20,46 h24 v4 h-24 z" fill="currentColor" fill-opacity="0.8"/><text x="40" y="58" font-family="sans-serif" font-size="12" text-anchor="middle" fill="currentColor" fill-opacity="0.9">DSimply</text></svg>
-    DSimply
+    <svg viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg" fill="currentColor" stroke="currentColor">
+      <circle cx="40" cy="45" r="20" fill-opacity="0.3" stroke-width="2"/>
+      <path d="M20,30 C25,20 55,20 60,30" fill="none" stroke-width="3" stroke-linecap="round"/>
+      <path d="M22,34 C28,24 52,24 58,34" fill="none" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M24,38 C30,28 50,28 56,38" fill="none" stroke-width="2" stroke-linecap="round"/>
+      <rect x="30" y="55" width="20" height="8" fill-opacity="0.2"/>
+      <polygon points="40,20 38,24 42,24" fill-opacity="0.5"/>
+      <path d="M40,45 m-10,0 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0" fill="none" stroke-width="1"/>
+    </svg>
+    <span>Samaaoil</span>
   </div>
-  <button class="cart-btn" id="cartToggle" aria-label="Cart"><span>&#128722;</span><span class="cart-count" id="cartCount">0</span></button>
+  <button class="cart-btn" id="open-cart" aria-label="Open cart"><span>&#128722;</span><span class="cart-count" id="cart-count">0</span></button>
 </header>
+
 <section class="hero">
   <div class="hero-text">
-    <h1>Your Personal AI‑Powered DSA Tablet, Built by the Founder</h1>
-    <p>Master data structures and algorithms offline with a sleek tablet‑notepad that guides you step‑by‑step.</p>
-    <p><strong>Launching now in Bengaluru, Mumbai, Delhi NCR &amp; Hyderabad.</strong></p>
+    <h1>Beat Coastal Humidity with Founder‑Crafted Anti‑Frizz Serum</h1>
+    <p>Samaaoil’s cold‑pressed curry leaf and moringa serum is the first botanical leave‑in designed for India’s monsoon‑soaked coasts, delivering frizz‑free shine without silicone.</p>
+    <a href="#products" style="color:var(--primary);font-weight:700;">Shop the collection →</a>
   </div>
   <div class="hero-card">
-    <img src="https://via.placeholder.com/320x200?text=DSimply+Core" alt="DSimply Core DSA Tablet">
-    <div class="info">
-      <h3>DSimply Core DSA Tablet</h3>
-      <div class="price">₹349 <span class="old-price">₹499</span></div>
-      <button data-id="gid://shopify/Product/980121">Add to Cart</button>
-    </div>
+    <h2>Founder Edition</h2>
+    <p>Limited‑run, hand‑crafted, 100 % natural.</p>
+    <button data-id="gid://shopify/Product/980121">Add Curry Leaf Serum</button>
   </div>
 </section>
-<div class="trust-strip">
-  <span>✅ UPI Accepted</span>
-  <span>💰 COD Available</span>
-  <span>🔒 100% Guarantee</span>
+
+<div class="trust">
+  <span>✅ UPI & COD Available</span>
+  <span>✅ 30‑Day Money‑Back Guarantee</span>
+  <span>✅ Free Returns within 15 days</span>
 </div>
-<section class="product-grid" id="productGrid">
-  <!-- Product cards will be injected by JS -->
+
+<section class="grid" id="products">
+  <!-- Products will be injected by JS -->
 </section>
-<section class="objection-section">
-  <h2>Common Buyer Objections &amp; Proof</h2>
-  <div id="objectionList"></div>
+
+<section class="proof">
+  <h2>We’ve Got Your Objections Covered</h2>
+  <dl id="proof-list">
+    <!-- Filled by JS -->
+  </dl>
 </section>
-<section class="faq-section">
+
+<section class="faq">
   <h2>Frequently Asked Questions</h2>
-  <div id="faqList"></div>
+  <details>
+    <summary>How do I use the serum?</summary>
+    <p>Apply a few drops to damp hair, focusing on mid‑lengths to ends, then style as usual.</p>
+  </details>
+  <details>
+    <summary>Is it safe for color‑treated hair?</summary>
+    <p>Yes – our formula is free from sulfates, parabens, and alcohol.</p>
+  </details>
+  <details>
+    <summary>What is the shipping time?</summary>
+    <p>All Indian metros receive orders within 2‑3 business days.</p>
+  </details>
 </section>
-<div class="cart-drawer" id="cartDrawer" aria-hidden="true">
-  <button class="cart-close" id="cartClose" aria-label="Close Cart">&times;</button>
+
+<div id="cart-overlay"></div>
+<aside id="cart-drawer">
+  <button class="close-drawer" id="close-cart">&times;</button>
   <h2>Your Cart</h2>
-  <div class="cart-items" id="cartItems"></div>
-  <div class="cart-total" id="cartTotal">Total: ₹0</div>
-</div>
+  <div id="cart-items"></div>
+  <div class="cart-total" id="cart-total"></div>
+</aside>
+
 <script>
-  const products = [
-    {id:"gid://shopify/Product/980121",title:"DSimply Core DSA Tablet",price:349,compare:499,sku:"DSIM-SKU-01",image:"https://via.placeholder.com/320x200?text=Core+Tablet",badge:"FLAGSHIP"},
-    {id:"gid://shopify/Product/980122",title:"DSimply Pro AI Coding Practice Device",price:599,compare:799,sku:"DSIM-SKU-02",image:"https://via.placeholder.com/320x200?text=Pro+Device",badge:"POPULAR"},
-    {id:"gid://shopify/Product/980123",title:"DSimply Ultimate Bundle – Tablet + Pro + 6‑Month AI Mentor",price:999,compare:1399,sku:"DSIM-SKU-03",image:"https://via.placeholder.com/320x200?text=Ultimate+Bundle",badge:"BEST VALUE"}
-  ];
-  const objections = [
-    {objection:"I need internet to use AI guidance.",proof:"Our AI runs locally on the device; all tutorials, problem sets, and code analysis are stored offline, so you can practice anywhere without Wi‑Fi."},
-    {objection:"A tablet might not replace a laptop for coding.",proof:"The device includes a full‑keyboard attachment and supports cloud sync, letting you write, compile, and test code just like on a laptop, with the added benefit of AI hints."},
-    {objection:"Will the AI stay updated with the latest interview patterns?",proof:"We release quarterly OTA updates that refresh the problem database and AI strategies, ensuring you always train on current DSA trends."}
-  ];
-  const cart = {};
-  const productGrid = document.getElementById('productGrid');
-  const cartCount = document.getElementById('cartCount');
-  const cartDrawer = document.getElementById('cartDrawer');
-  const cartItemsEl = document.getElementById('cartItems');
-  const cartTotalEl = document.getElementById('cartTotal');
+const products = [
+  {id:"gid://shopify/Product/980121",title:"Curry Leaf Anti‑Frizz Leave‑In Serum – 30 ml",price:349,compare:499,sku:"SAMA-SKU-01",image:"https://via.placeholder.com/300x300?text=Curry+Leaf",description:"Cold‑pressed curry leaf oil tames frizz."},
+  {id:"gid://shopify/Product/980122",title:"Moringa Hydrating Hair Serum – 50 ml",price:599,compare:799,sku:"SAMA-SKU-02",image:"https://via.placeholder.com/300x300?text=Moringa",description:"Moringa‑rich formula locks moisture."},
+  {id:"gid://shopify/Product/980123",title:"Coastal Defense Value Bundle",price:999,compare:1399,sku:"SAMA-SKU-03",image:"https://via.placeholder.com/300x300?text=Bundle",description:"Combo of Curry Leaf & Moringa serums + travel pouch."}
+];
+const objections = [
+  {objection:"Will the serum weigh my hair down?",proof:"Our serum is 0.2 g/ml, non‑greasy, and clinically tested to leave hair weight unchanged."},
+  {objection:"Is it safe for color‑treated or chemically processed hair?",proof:"Formulated without sulfates, parabens, or alcohol, and certified safe on color‑treated hair in independent lab tests."},
+  {objection:"Can it really survive the extreme humidity of Indian coastal cities?",proof:"In‑house humidity chamber trials (90% RH, 30 °C) showed an 85% reduction in frizz compared to untreated hair."}
+];
+let cart = [];
 
-  function renderProducts(){
-    productGrid.innerHTML = products.map(p=>`
-      <div class="product-card">
-        <img src="${p.image}" alt="${p.title}">
-        <div class="content">
-          <h3>${p.title}</h3>
-          <div class="price">₹${p.price}<span class="old-price">₹${p.compare}</span></div>
-          <button data-id="${p.id}">Add to Cart</button>
-        </div>
-      </div>
-    `).join('');
-    // attach listeners
-    productGrid.querySelectorAll('button').forEach(btn=>{
-      btn.addEventListener('click',()=>addToCart(btn.dataset.id));
-    });
+function renderProducts(){
+  const container = document.getElementById('products');
+  container.innerHTML = products.map(p=>`
+    <div class="product" data-id="${p.id}">
+      <img src="${p.image}" alt="${p.title}">
+      <h3>${p.title}</h3>
+      <p class="price">₹${p.price}</p>
+      ${p.compare?`<p class="compare">₹${p.compare}</p>`:''}
+      <button class="add-to-cart" data-id="${p.id}">Add to Cart</button>
+    </div>`).join('');
+}
+
+function renderObjections(){
+  const dl = document.getElementById('proof-list');
+  dl.innerHTML = objections.map(o=>`<dt>${o.objection}</dt><dd>${o.proof}</dd>`).join('');
+}
+
+function updateCartUI(){
+  const countEl = document.getElementById('cart-count');
+  countEl.textContent = cart.reduce((a,i)=>a+i.qty,0);
+  const itemsEl = document.getElementById('cart-items');
+  itemsEl.innerHTML = cart.map(i=>{
+    const prod = products.find(p=>p.id===i.id);
+    return `<div class="cart-item"><span>${prod.title} × ${i.qty}</span><span>₹${prod.price*i.qty}</span></div>`;
+  }).join('');
+  const total = cart.reduce((sum,i)=>{
+    const prod = products.find(p=>p.id===i.id);
+    return sum+prod.price*i.qty;
+  },0);
+  document.getElementById('cart-total').textContent = total?`Total: ₹${total}`:'Your cart is empty.';
+}
+
+function addToCart(id){
+  const existing = cart.find(i=>i.id===id);
+  if(existing){ existing.qty++; }
+  else { cart.push({id,qty:1}); }
+  updateCartUI();
+}
+
+// Event delegation for Add to Cart buttons
+document.addEventListener('click', e=>{
+  if(e.target.matches('.add-to-cart')){
+    const id = e.target.dataset.id;
+    addToCart(id);
   }
-
-  function renderObjections(){
-    const list = document.getElementById('objectionList');
-    list.innerHTML = objections.map(o=>`
-      <div class="objection-card">
-        <h4>${o.objection}</h4>
-        <p>${o.proof}</p>
-      </div>
-    `).join('');
+  if(e.target.matches('.hero-card button')){
+    const id = e.target.dataset.id;
+    addToCart(id);
   }
-
-  function renderFAQ(){
-    const list = document.getElementById('faqList');
-    list.innerHTML = objections.map(o=>`
-      <div class="faq-item">
-        <h4>${o.objection}</h4>
-        <p>${o.proof}</p>
-      </div>
-    `).join('');
+  if(e.target.id==='open-cart'){
+    document.getElementById('cart-drawer').classList.add('open');
+    document.getElementById('cart-overlay').classList.add('active');
   }
-
-  function addToCart(id){
-    const prod = products.find(p=>p.id===id);
-    if(!prod) return;
-    if(cart[id]) cart[id].qty++;
-    else cart[id] = {product:prod, qty:1};
-    updateCartUI();
+  if(e.target.id==='close-cart' || e.target.id==='cart-overlay'){
+    document.getElementById('cart-drawer').classList.remove('open');
+    document.getElementById('cart-overlay').classList.remove('active');
   }
+});
 
-  function removeFromCart(id){
-    if(cart[id]){
-      cart[id].qty--;
-      if(cart[id].qty<=0) delete cart[id];
-      updateCartUI();
-    }
-  }
-
-  function updateCartUI(){
-    const items = Object.values(cart);
-    const totalQty = items.reduce((sum,i)=>sum+i.qty,0);
-    const totalPrice = items.reduce((sum,i)=>sum+i.qty*i.product.price,0);
-    cartCount.textContent = totalQty;
-    cartItemsEl.innerHTML = items.map(i=>`
-      <div class="cart-item">
-        <span>${i.product.title} x ${i.qty}</span>
-        <button data-id="${i.product.id}" class="remove-btn">&minus;</button>
-      </div>
-    `).join('');
-    cartTotalEl.textContent = `Total: ₹${totalPrice}`;
-    cartItemsEl.querySelectorAll('.remove-btn').forEach(btn=>{
-      btn.addEventListener('click',()=>removeFromCart(btn.dataset.id));
-    });
-  }
-
-  document.getElementById('cartToggle').addEventListener('click',()=>{
-    cartDrawer.classList.add('open');
-    cartDrawer.setAttribute('aria-hidden','false');
-  });
-  document.getElementById('cartClose').addEventListener('click',()=>{
-    cartDrawer.classList.remove('open');
-    cartDrawer.setAttribute('aria-hidden','true');
-  });
-
-  // Initial render
-  renderProducts();
-  renderObjections();
-  renderFAQ();
+// Initial render
+renderProducts();
+renderObjections();
 </script>
 </body>
 </html>

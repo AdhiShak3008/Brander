@@ -1,14 +1,14 @@
 [
   {
     "id": "gid://shopify/Product/980121",
-    "title": "DSimply Core DSA Tablet",
-    "handle": "dsimply-core-dsa-tablet",
+    "title": "Curry Leaf Anti‑Frizz Leave‑In Serum – 30 ml",
+    "handle": "curry-leaf-anti-frizz-leave-in-serum-30-ml",
     "price_inr": 349,
     "compare_at_price_inr": 499,
-    "sku": "DSIM-SKU-01",
-    "description_html": "<p><strong>DSimply Core DSA Tablet</strong> — A lightweight tablet with integrated notepad and AI tutor for daily DSA drills.</p><ul><li><strong>I need internet to use AI guidance.</strong> Our AI runs locally on the device; all tutorials, problem sets, and code analysis are stored offline, so you can practice anywhere without Wi‑Fi.</li><li><strong>A tablet might not replace a laptop for coding.</strong> The device includes a full‑keyboard attachment and supports cloud sync, letting you write, compile, and test code just like on a laptop, with the added benefit of AI hints.</li><li><strong>Will the AI stay updated with the latest interview patterns?</strong> We release quarterly OTA updates that refresh the problem database and AI strategies, ensuring you always train on current DSA trends.</li></ul><p>Authentic quality crafted for discerning buyers across India. Backed by our 100% guarantee.</p>",
+    "sku": "SAMA-SKU-01",
+    "description_html": "<p><strong>Curry Leaf Anti‑Frizz Leave‑In Serum – 30 ml</strong> — Cold‑pressed curry leaf oil tames frizz and adds natural shine in one lightweight drop.</p><ul><li><strong>Will the serum weigh my hair down?</strong> Our serum is 0.2 g/ml, non‑greasy, and clinically tested to leave hair weight unchanged.</li><li><strong>Is it safe for color‑treated or chemically processed hair?</strong> Formulated without sulfates, parabens, or alcohol, and certified safe on color‑treated hair in independent lab tests.</li><li><strong>Can it really survive the extreme humidity of Indian coastal cities?</strong> In‑house humidity chamber trials (90% RH, 30 °C) showed an 85% reduction in frizz compared to untreated hair.</li></ul><p>Authentic quality crafted for discerning buyers across India. Backed by our 100% guarantee.</p>",
     "seo_keywords_used": [
-      "DSA tablet"
+      "anti frizz hair serum"
     ],
     "tags": [
       "d2c-launch",
@@ -19,14 +19,14 @@
   },
   {
     "id": "gid://shopify/Product/980122",
-    "title": "DSimply Pro AI Coding Practice Device",
-    "handle": "dsimply-pro-ai-coding-practice-device",
+    "title": "Moringa Hydrating Hair Serum – 50 ml",
+    "handle": "moringa-hydrating-hair-serum-50-ml",
     "price_inr": 599,
     "compare_at_price_inr": 799,
-    "sku": "DSIM-SKU-02",
-    "description_html": "<p><strong>DSimply Pro AI Coding Practice Device</strong> — Enhanced processor and expanded problem library, plus voice‑guided code walkthroughs.</p><p>Authentic quality crafted for discerning buyers across India. Backed by our 100% guarantee.</p>",
+    "sku": "SAMA-SKU-02",
+    "description_html": "<p><strong>Moringa Hydrating Hair Serum – 50 ml</strong> — Moringa‑rich formula locks moisture, strengthens strands, and protects against humidity‑induced flyaways.</p><p>Authentic quality crafted for discerning buyers across India. Backed by our 100% guarantee.</p>",
     "seo_keywords_used": [
-      "AI coding practice device"
+      "curry leaf hair serum"
     ],
     "tags": [
       "d2c-launch",
@@ -37,14 +37,14 @@
   },
   {
     "id": "gid://shopify/Product/980123",
-    "title": "DSimply Ultimate Bundle – Tablet + Pro + 6‑Month AI Mentor",
-    "handle": "dsimply-ultimate-bundle-tablet-pro-6-month-ai-mentor",
+    "title": "Coastal Defense Value Bundle",
+    "handle": "coastal-defense-value-bundle",
     "price_inr": 999,
     "compare_at_price_inr": 1399,
-    "sku": "DSIM-SKU-03",
-    "description_html": "<p><strong>DSimply Ultimate Bundle – Tablet + Pro + 6‑Month AI Mentor</strong> — All‑in‑one combo with premium accessories and personalized AI mentorship for rapid DSA mastery.</p><p>Authentic quality crafted for discerning buyers across India. Backed by our 100% guarantee.</p>",
+    "sku": "SAMA-SKU-03",
+    "description_html": "<p><strong>Coastal Defense Value Bundle</strong> — Combo of Curry Leaf and Moringa serums plus travel pouch—ultimate frizz shield for city‑to‑sea journeys.</p><p>Authentic quality crafted for discerning buyers across India. Backed by our 100% guarantee.</p>",
     "seo_keywords_used": [
-      "offline DSA learning tablet"
+      "moringa hair serum"
     ],
     "tags": [
       "d2c-launch",

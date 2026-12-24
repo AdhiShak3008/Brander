@@ -21,3 +21,4 @@ ENV NODE_ENV=production
 EXPOSE 7860
 
 CMD ["npm", "start"]
+

@@ -1,26 +1,26 @@
 {
   "layout_strategy": [
     "hero_banner",
+    "ingredient_proof_bar",
     "featured_collection",
-    "value_bundle_upsell",
     "buyer_objection_faq",
-    "express_delivery_trust"
+    "social_reviews"
   ],
   "announcement_bar": {
     "enabled": true,
-    "text": "🚀 DSIMPLY IS NOW LIVE — INTRODUCTORY ORDERS SHIP FREE",
-    "bg_color": "#1100ff",
+    "text": "🚀 SAMAAOIL IS NOW LIVE — INTRODUCTORY ORDERS SHIP FREE",
+    "bg_color": "#00ccff",
     "text_color": "#FFFFFF"
   },
   "hero_banner": {
-    "headline": "Your Personal AI‑Powered DSA Tablet, Built by the Founder",
-    "subheadline": "Master data structures and algorithms offline with a sleek tablet‑notepad that guides you step‑by‑step. Launching now in Bengaluru, Mumbai, Delhi NCR & Hyderabad.",
-    "cta_primary_text": "Start Learning from ₹349",
-    "cta_primary_link": "/products/dsimply-core-dsa-tablet",
+    "headline": "Beat Coastal Humidity with Founder‑Crafted Anti‑Frizz Serum",
+    "subheadline": "Samaaoil’s cold‑pressed curry leaf and moringa serum is the first botanical leave‑in designed for India’s monsoon‑soaked coasts, delivering frizz‑free shine without silicone.",
+    "cta_primary_text": "Shop Now from ₹349",
+    "cta_primary_link": "/products/curry-leaf-anti-frizz-leave-in-serum-30-ml",
     "background_style": "retro_architectural_grid"
   },
   "featured_collection": {
-    "title": "Curated DSimply Lineup",
+    "title": "Curated Samaaoil Lineup",
     "collection_id": "coll-launch-01",
     "products_to_show": 3
   }

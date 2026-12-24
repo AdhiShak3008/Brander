@@ -1857,6 +1857,11 @@ export function renderAppHtml(): string {
   </script>
 
   <!-- PHASE-AWARE CONCIERGE DRAWER -->
+  <button onclick="toggleConciergeDrawer()" id="conciergeFab" class="btn-cockpit btn-primary-ink fixed bottom-4 left-1/2 -translate-x-1/2 z-50 px-5 py-2.5 font-mono-tech text-xs font-bold shadow-lg" style="border: 2px solid var(--accent-orange);">
+    💬 BRAND CONCIERGE
+  </button>
+
+  <div id="conciergeDrawer" class="hidden fixed bottom-16 left-1/2 -translate-x-1/2 z-50 w-[410px] max-w-[92vw] surface-card shadow-2xl flex flex-col" style="border: 2px solid var(--border-strong); max-height: 76vh;">
   <div id="conciergeDrawer" class="hidden fixed top-16 right-4 z-50 w-[410px] max-w-[92vw] surface-card shadow-2xl flex flex-col" style="border: 2px solid var(--border-strong); max-height: 78vh;">
     <div class="p-3 flex items-center justify-between" style="border-bottom: 1px solid var(--border-hairline); background-color: var(--bg-subtle);">
       <div>

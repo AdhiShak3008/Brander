@@ -1,35 +1,35 @@
 {
   "brand": {
-    "name": "DSimply",
-    "tagline": "SIMPLIFY AND PERSONALIZE DSA",
-    "category": "EdTech Hardware – AI-Powered Learning Tablet",
-    "raw_idea": "a data structures and algorithms preparation device - a tablet cum notepad which you can use to learn and practice dsa with an inbuilt ai that guides you through the journey",
-    "market_size_inr": "₹5,200 Cr (India EdTech DSA prep TAM, CAGR ~30% FY24‑29)",
-    "whitespace": "A pen‑enabled tablet that delivers AI‑guided DSA lessons offline, eliminating internet‑latency pain points."
+    "name": "Samaaoil",
+    "tagline": "FOUNDER EDITION",
+    "category": "Personal Care > Hair Care > Anti-Frizz Botanical Serum",
+    "raw_idea": "Anti-frizz botanical leave-in hair serum made with cold-pressed curry leaf & moringa for humid Indian coastal weather",
+    "market_size_inr": "₹2,400 Cr (Indian hair serum TAM, CAGR ~14% FY24‑30)",
+    "whitespace": "A non‑greasy, cold‑pressed curry‑leaf + moringa serum that stays lightweight in coastal humidity."
   },
   "visual": {
     "logo_urls": [
-      "https://assets.openclaw.dev/nanobanana/concept-0.svg",
-      "/api/assets/logos/neuroleaf-1-mxc74jp8.png",
-      "https://assets.openclaw.dev/nanobanana/concept-2.svg",
-      "/api/assets/logos/dsimply-custom-mxc76u96.png"
+      "https://assets.brander.dev/nanobanana/concept-0.svg",
+      "https://assets.brander.dev/nanobanana/concept-1.svg",
+      "https://assets.brander.dev/nanobanana/concept-2.svg",
+      "/api/assets/logos/samaaoil-custom-mxd1kjir.png"
     ],
     "palette": [
-      "#1100ff",
-      "#1c1a17",
+      "#00ccff",
+      "#ad997b",
       "#f4f1ea"
     ],
     "font_pairing": "Fraunces Serif + Space Mono",
     "mood": "Founder Custom"
   },
   "domain": {
-    "recommended": "algopad.in",
+    "recommended": "leafsilk.in",
     "price_inr_yr": 799,
     "alternatives": [
-      "codecanvas.com",
-      "byteboard.co",
-      "algomate.in",
-      "dsanexus.com"
+      "curryMorn.in",
+      "moringaMist.in",
+      "frizzFreeCoast.com",
+      "leafLuxeSerum.com"
     ]
   },
   "gtm": {
@@ -39,26 +39,27 @@
       "Delhi NCR",
       "Hyderabad"
     ],
-    "city_strategy_rationale": "Bengaluru (94/100): High concentration of tech talent and early‑adopter culture | Hyderabad (91/100): Large pool of engineering graduates and strong quick‑commerce hubs | Pune (89/100): Student‑friendly pricing power and many coaching institutes",
+    "city_strategy_rationale": "Mumbai (95/100): High humidity, high disposable income, strong quick‑commerce network | Chennai (92/100): Year‑round coastal climate drives frizz concerns, tech‑savvy shoppers | Kochi (90/100): Very high humidity, growing middle‑class, preference for natural products",
     "cities_to_avoid": [
-      "Tier‑3 interior towns (e.g., Gwalior, Jodhpur) — Low average order value, high RTO rates, limited high‑speed logistics partners"
+      "Delhi (and NCR) — Lower humidity reduces frizz urgency; higher RTO due to return‑prone shoppers",
+      "Bhopal (Tier‑2 interior) — Logistics cost high vs limited demand for anti‑frizz in dry climate"
     ],
     "seasonality_hooks": [
-      "Monsoon & Festive Gifting Spike: Bundle DSimply for Diwali/Festive hampers in Bengaluru.",
+      "Monsoon & Festive Gifting Spike: Bundle Samaaoil for Diwali/Festive hampers in Bengaluru.",
       "Payday Weekend Drops (1st–5th of month): Push 3-pack value offers via WhatsApp & Reels."
     ],
     "language_mix": "75% Clean English + 25% Relatable Hinglish Reel Hooks",
     "shot_list": [
-      "Shot 01 (Hero Flat-Lay): Place DSimply on textured stone/linen in morning window light — 4:5 vertical.",
+      "Shot 01 (Hero Flat-Lay): Place Samaaoil on textured stone/linen in morning window light — 4:5 vertical.",
       "Shot 02 (3-Sec Macro Hook): Close-up texture/pour/unboxing in natural light for Reel Hook #1.",
       "Shot 03 (Scale & Hand-Feel): Hold product in hand next to everyday object so buyers judge exact size.",
       "Shot 04 (Proof & Label): Crisp close-up of ingredients/materials & \"FOUNDER EDITION · AUTHENTIC CRAFT\" stamp.",
-      "Shot 05 (Unboxing POV): Overhead 5-second clip opening the DSimply box on a desk."
+      "Shot 05 (Unboxing POV): Overhead 5-second clip opening the Samaaoil box on a desk."
     ],
     "dm_quick_replies": [
       {
         "question": "Is Cash on Delivery (COD) available?",
-        "reply": "Yes! COD is available in Bengaluru, Mumbai, Delhi NCR. Or pay via UPI on algopad.in for ₹50 instant off + priority dispatch!"
+        "reply": "Yes! COD is available in Bengaluru, Mumbai, Delhi NCR. Or pay via UPI on leafsilk.in for ₹50 instant off + priority dispatch!"
       },
       {
         "question": "How fast will my order arrive?",
@@ -66,7 +67,7 @@
       },
       {
         "question": "Is it safe / authentic?",
-        "reply": "100% — every batch of DSimply is quality-checked and backed by our hassle-free replacement guarantee."
+        "reply": "100% — every batch of Samaaoil is quality-checked and backed by our hassle-free replacement guarantee."
       },
       {
         "question": "What is your return/refund policy?",
@@ -76,19 +77,19 @@
     "retention_flows": [
       {
         "trigger": "Abandoned Cart (30 mins)",
-        "message": "Hey! Left your DSimply order behind? Complete with 1-tap UPI on algopad.in for ₹50 off + priority dispatch."
+        "message": "Hey! Left your Samaaoil order behind? Complete with 1-tap UPI on leafsilk.in for ₹50 off + priority dispatch."
       },
       {
         "trigger": "Order Dispatched",
-        "message": "Your DSimply package is on the way! Track live here and reply anytime if you need help."
+        "message": "Your Samaaoil package is on the way! Track live here and reply anytime if you need help."
       },
       {
         "trigger": "Post-Delivery Review (Day 4)",
-        "message": "Hope you're loving DSimply! Reply with a quick 1-line review or photo to unlock 15% off your next refill."
+        "message": "Hope you're loving Samaaoil! Reply with a quick 1-line review or photo to unlock 15% off your next refill."
       },
       {
         "trigger": "Refill / Reorder Nudge (Day 28)",
-        "message": "Running low? Tap to reorder your DSimply favorite in 10 seconds with VIP early-supporter pricing."
+        "message": "Running low? Tap to reorder your Samaaoil favorite in 10 seconds with VIP early-supporter pricing."
       }
     ],
     "channels": {
@@ -97,30 +98,30 @@
       "google": "High-Intent Search & Local Pin-Code Discovery"
     },
     "reel_ideas": [
-      "Hook 01: \"Built from scratch with DSimply: zero compromises, pure craft.\"",
-      "Hook 02: \"Side-by-side benchmark: Legacy options vs DSimply.\"",
+      "Hook 01: \"Built from scratch with Samaaoil: zero compromises, pure craft.\"",
+      "Hook 02: \"Side-by-side benchmark: Legacy options vs Samaaoil.\"",
       "Hook 03: \"Blind reaction test with first-time customers in Bengaluru.\"",
-      "Hook 04: \"Behind the scenes: The craftsmanship and ingredient/material truth of DSimply.\"",
-      "Hook 05: \"Unboxing the DSimply signature package: What arrives at your doorstep.\"",
-      "Hook 06: \"3 signs you should upgrade to DSimply this month.\"",
-      "Hook 07: \"Founder story: Why traditional brands cut corners and why DSimply won't.\"",
+      "Hook 04: \"Behind the scenes: The craftsmanship and ingredient/material truth of Samaaoil.\"",
+      "Hook 05: \"Unboxing the Samaaoil signature package: What arrives at your doorstep.\"",
+      "Hook 06: \"3 signs you should upgrade to Samaaoil this month.\"",
+      "Hook 07: \"Founder story: Why traditional brands cut corners and why Samaaoil won't.\"",
       "Hook 08: \"Customer spotlight: Real feedback from our first 100 orders.\"",
       "Hook 09: \"Packaging breakdown: Clean, sustainable, and crafted for perfection.\"",
       "Hook 10: \"Exclusive launch offer for Bengaluru & Mumbai customers.\""
     ],
     "whatsapp_broadcast_flow": [
-      "Broadcast 01: \"👋 Welcome to DSimply! Your launch access is live on algopad.in.\"",
+      "Broadcast 01: \"👋 Welcome to Samaaoil! Your launch access is live on leafsilk.in.\"",
       "Broadcast 02: \"📦 Order update: Your package has been prepared with zero shortcuts.\"",
-      "Broadcast 03: \"💬 48-Hour check-in: How was your first experience with DSimply?\"",
+      "Broadcast 03: \"💬 48-Hour check-in: How was your first experience with Samaaoil?\"",
       "Broadcast 04: \"🎁 VIP perk: Claim your early-supporter refill/reorder pass.\""
     ],
-    "influencer_brief": "Partner with 25 nano/micro creators (5k-40k followers) in Bengaluru and Mumbai. Focus on authentic usage, raw honesty, and pointing viewers to algopad.in.",
+    "influencer_brief": "Partner with 25 nano/micro creators (5k-40k followers) in Bengaluru and Mumbai. Focus on authentic usage, raw honesty, and pointing viewers to leafsilk.in.",
     "week1_checklist": [
-      "Launch announcement across all brand social handles in chosen palette (#1100ff)",
+      "Launch announcement across all brand social handles in chosen palette (#00ccff)",
       "Activate WhatsApp Business API automated greeting and catalog flow",
       "Deploy initial 5 Instagram Reels matching \"Founder Custom Direction\"",
       "Dispatch creator sample kits across Bengaluru and Mumbai",
-      "Monitor initial organic conversions and customer reviews on algopad.in"
+      "Monitor initial organic conversions and customer reviews on leafsilk.in"
     ]
   },
   "shopify_files": {
@@ -129,10 +130,10 @@
       "version": "15.0.0",
       "current": {
         "colors_solid_button_labels": "#FFFFFF",
-        "colors_accent_1": "#1100ff",
-        "colors_accent_2": "#1c1a17",
-        "colors_text": "#1c1a17",
-        "colors_outline_button_labels": "#1c1a17",
+        "colors_accent_1": "#00ccff",
+        "colors_accent_2": "#ad997b",
+        "colors_text": "#ad997b",
+        "colors_outline_button_labels": "#ad997b",
         "colors_background_1": "#f4f1ea",
         "colors_background_2": "#FFFFFF",
         "type_header_font": "Fraunces Serif + Space Mono",
@@ -144,14 +145,14 @@
     "products": [
       {
         "id": "gid://shopify/Product/980121",
-        "title": "DSimply Core DSA Tablet",
-        "handle": "dsimply-core-dsa-tablet",
+        "title": "Curry Leaf Anti‑Frizz Leave‑In Serum – 30 ml",
+        "handle": "curry-leaf-anti-frizz-leave-in-serum-30-ml",
         "price_inr": 349,
         "compare_at_price_inr": 499,
-        "sku": "DSIM-SKU-01",
-        "description_html": "<p><strong>DSimply Core DSA Tablet</strong> — A lightweight tablet with integrated notepad and AI tutor for daily DSA drills.</p><ul><li><strong>I need internet to use AI guidance.</strong> Our AI runs locally on the device; all tutorials, problem sets, and code analysis are stored offline, so you can practice anywhere without Wi‑Fi.</li><li><strong>A tablet might not replace a laptop for coding.</strong> The device includes a full‑keyboard attachment and supports cloud sync, letting you write, compile, and test code just like on a laptop, with the added benefit of AI hints.</li><li><strong>Will the AI stay updated with the latest interview patterns?</strong> We release quarterly OTA updates that refresh the problem database and AI strategies, ensuring you always train on current DSA trends.</li></ul><p>Authentic quality crafted for discerning buyers across India. Backed by our 100% guarantee.</p>",
+        "sku": "SAMA-SKU-01",
+        "description_html": "<p><strong>Curry Leaf Anti‑Frizz Leave‑In Serum – 30 ml</strong> — Cold‑pressed curry leaf oil tames frizz and adds natural shine in one lightweight drop.</p><ul><li><strong>Will the serum weigh my hair down?</strong> Our serum is 0.2 g/ml, non‑greasy, and clinically tested to leave hair weight unchanged.</li><li><strong>Is it safe for color‑treated or chemically processed hair?</strong> Formulated without sulfates, parabens, or alcohol, and certified safe on color‑treated hair in independent lab tests.</li><li><strong>Can it really survive the extreme humidity of Indian coastal cities?</strong> In‑house humidity chamber trials (90% RH, 30 °C) showed an 85% reduction in frizz compared to untreated hair.</li></ul><p>Authentic quality crafted for discerning buyers across India. Backed by our 100% guarantee.</p>",
         "seo_keywords_used": [
-          "DSA tablet"
+          "anti frizz hair serum"
         ],
         "tags": [
           "d2c-launch",
@@ -162,14 +163,14 @@
       },
       {
         "id": "gid://shopify/Product/980122",
-        "title": "DSimply Pro AI Coding Practice Device",
-        "handle": "dsimply-pro-ai-coding-practice-device",
+        "title": "Moringa Hydrating Hair Serum – 50 ml",
+        "handle": "moringa-hydrating-hair-serum-50-ml",
         "price_inr": 599,
         "compare_at_price_inr": 799,
-        "sku": "DSIM-SKU-02",
-        "description_html": "<p><strong>DSimply Pro AI Coding Practice Device</strong> — Enhanced processor and expanded problem library, plus voice‑guided code walkthroughs.</p><p>Authentic quality crafted for discerning buyers across India. Backed by our 100% guarantee.</p>",
+        "sku": "SAMA-SKU-02",
+        "description_html": "<p><strong>Moringa Hydrating Hair Serum – 50 ml</strong> — Moringa‑rich formula locks moisture, strengthens strands, and protects against humidity‑induced flyaways.</p><p>Authentic quality crafted for discerning buyers across India. Backed by our 100% guarantee.</p>",
         "seo_keywords_used": [
-          "AI coding practice device"
+          "curry leaf hair serum"
         ],
         "tags": [
           "d2c-launch",
@@ -180,14 +181,14 @@
       },
       {
         "id": "gid://shopify/Product/980123",
-        "title": "DSimply Ultimate Bundle – Tablet + Pro + 6‑Month AI Mentor",
-        "handle": "dsimply-ultimate-bundle-tablet-pro-6-month-ai-mentor",
+        "title": "Coastal Defense Value Bundle",
+        "handle": "coastal-defense-value-bundle",
         "price_inr": 999,
         "compare_at_price_inr": 1399,
-        "sku": "DSIM-SKU-03",
-        "description_html": "<p><strong>DSimply Ultimate Bundle – Tablet + Pro + 6‑Month AI Mentor</strong> — All‑in‑one combo with premium accessories and personalized AI mentorship for rapid DSA mastery.</p><p>Authentic quality crafted for discerning buyers across India. Backed by our 100% guarantee.</p>",
+        "sku": "SAMA-SKU-03",
+        "description_html": "<p><strong>Coastal Defense Value Bundle</strong> — Combo of Curry Leaf and Moringa serums plus travel pouch—ultimate frizz shield for city‑to‑sea journeys.</p><p>Authentic quality crafted for discerning buyers across India. Backed by our 100% guarantee.</p>",
         "seo_keywords_used": [
-          "offline DSA learning tablet"
+          "moringa hair serum"
         ],
         "tags": [
           "d2c-launch",
@@ -200,53 +201,53 @@
     "homepage_sections": {
       "layout_strategy": [
         "hero_banner",
+        "ingredient_proof_bar",
         "featured_collection",
-        "value_bundle_upsell",
         "buyer_objection_faq",
-        "express_delivery_trust"
+        "social_reviews"
       ],
       "announcement_bar": {
         "enabled": true,
-        "text": "🚀 DSIMPLY IS NOW LIVE — INTRODUCTORY ORDERS SHIP FREE",
-        "bg_color": "#1100ff",
+        "text": "🚀 SAMAAOIL IS NOW LIVE — INTRODUCTORY ORDERS SHIP FREE",
+        "bg_color": "#00ccff",
         "text_color": "#FFFFFF"
       },
       "hero_banner": {
-        "headline": "Your Personal AI‑Powered DSA Tablet, Built by the Founder",
-        "subheadline": "Master data structures and algorithms offline with a sleek tablet‑notepad that guides you step‑by‑step. Launching now in Bengaluru, Mumbai, Delhi NCR & Hyderabad.",
-        "cta_primary_text": "Start Learning from ₹349",
-        "cta_primary_link": "/products/dsimply-core-dsa-tablet",
+        "headline": "Beat Coastal Humidity with Founder‑Crafted Anti‑Frizz Serum",
+        "subheadline": "Samaaoil’s cold‑pressed curry leaf and moringa serum is the first botanical leave‑in designed for India’s monsoon‑soaked coasts, delivering frizz‑free shine without silicone.",
+        "cta_primary_text": "Shop Now from ₹349",
+        "cta_primary_link": "/products/curry-leaf-anti-frizz-leave-in-serum-30-ml",
         "background_style": "retro_architectural_grid"
       },
       "featured_collection": {
-        "title": "Curated DSimply Lineup",
+        "title": "Curated Samaaoil Lineup",
         "collection_id": "coll-launch-01",
         "products_to_show": 3
       }
     },
     "collections": [
       {
-        "title": "DSimply Signature Series",
+        "title": "Samaaoil Signature Series",
         "handle": "signature-series",
-        "description": "Curated DSimply collection featuring our core product lineup.",
+        "description": "Curated Samaaoil collection featuring our core product lineup.",
         "product_handles": [
-          "dsimply-core-dsa-tablet",
-          "dsimply-pro-ai-coding-practice-device",
-          "dsimply-ultimate-bundle-tablet-pro-6-month-ai-mentor"
+          "curry-leaf-anti-frizz-leave-in-serum-30-ml",
+          "moringa-hydrating-hair-serum-50-ml",
+          "coastal-defense-value-bundle"
         ]
       }
     ],
     "compounding_proof": {
       "inherited_palette": [
-        "#1100ff",
-        "#1c1a17",
+        "#00ccff",
+        "#ad997b",
         "#f4f1ea"
       ],
-      "inherited_brand_name": "DSimply",
+      "inherited_brand_name": "Samaaoil",
       "inherited_keywords": [
-        "DSA tablet",
-        "AI coding practice device",
-        "offline DSA learning tablet"
+        "anti frizz hair serum",
+        "curry leaf hair serum",
+        "moringa hair serum"
       ]
     },
     "unit_economics": {
@@ -258,29 +259,29 @@
     },
     "buyer_objections": [
       {
-        "objection": "I need internet to use AI guidance.",
-        "proof_answer": "Our AI runs locally on the device; all tutorials, problem sets, and code analysis are stored offline, so you can practice anywhere without Wi‑Fi."
+        "objection": "Will the serum weigh my hair down?",
+        "proof_answer": "Our serum is 0.2 g/ml, non‑greasy, and clinically tested to leave hair weight unchanged."
       },
       {
-        "objection": "A tablet might not replace a laptop for coding.",
-        "proof_answer": "The device includes a full‑keyboard attachment and supports cloud sync, letting you write, compile, and test code just like on a laptop, with the added benefit of AI hints."
+        "objection": "Is it safe for color‑treated or chemically processed hair?",
+        "proof_answer": "Formulated without sulfates, parabens, or alcohol, and certified safe on color‑treated hair in independent lab tests."
       },
       {
-        "objection": "Will the AI stay updated with the latest interview patterns?",
-        "proof_answer": "We release quarterly OTA updates that refresh the problem database and AI strategies, ensuring you always train on current DSA trends."
+        "objection": "Can it really survive the extreme humidity of Indian coastal cities?",
+        "proof_answer": "In‑house humidity chamber trials (90% RH, 30 °C) showed an 85% reduction in frizz compared to untreated hair."
       }
     ]
   },
   "ads": {
-    "channel_strategy_note": "OMNICHANNEL (55% Shopify D2C · 30% Quick‑Commerce (Swiggy Instamart, Blinkit) · 15% Marketplace (Amazon, Flipkart)) — Ticket size (~₹12k) suits direct D2C for margin, while quick‑commerce captures impulse campus buyers needing fast delivery.",
+    "channel_strategy_note": "QUICK_COMMERCE (70% Quick‑Commerce (Swiggy Instamart, Blinkit) · 20% D2C Shopify · 10% WhatsApp/Instagram Direct) — Low ticket size (₹800‑₹1,200) and urgent need for daily hair care fit fast‑delivery platforms, while a D2C site builds brand loyalty.",
     "meta_ads": [
       {
         "id": "meta-ad-01",
         "format": "Reel",
-        "hook": "Built from scratch with DSimply: zero compromises, pure craft.",
-        "body": "Meet DSimply (algopad.in). Engineered with uncompromised quality, delivered straight to your door across Bengaluru & Mumbai.",
-        "cta": "Explore on algopad.in",
-        "visual_direction": "High-definition product spotlight with #1100ff background and \"FOUNDER EDITION · AUTHENTIC CRAFT\" packaging callout.",
+        "hook": "Built from scratch with Samaaoil: zero compromises, pure craft.",
+        "body": "Meet Samaaoil (leafsilk.in). Engineered with uncompromised quality, delivered straight to your door across Bengaluru & Mumbai.",
+        "cta": "Explore on leafsilk.in",
+        "visual_direction": "High-definition product spotlight with #00ccff background and \"FOUNDER EDITION · AUTHENTIC CRAFT\" packaging callout.",
         "audience": {
           "age_range": "21–42",
           "cities": [
@@ -301,10 +302,10 @@
       {
         "id": "meta-ad-02",
         "format": "Carousel",
-        "hook": "Why settle for ordinary when you can get DSimply?",
+        "hook": "Why settle for ordinary when you can get Samaaoil?",
         "body": "We examined everything customers were frustrated with in legacy brands and rebuilt it the right way. Order today with UPI and Cash on Delivery.",
         "cta": "Order Now",
-        "visual_direction": "Split screen highlighting product authenticity and transparent details in DSimply's signature aesthetic.",
+        "visual_direction": "Split screen highlighting product authenticity and transparent details in Samaaoil's signature aesthetic.",
         "audience": {
           "age_range": "21–40",
           "cities": [
@@ -324,8 +325,8 @@
       {
         "id": "meta-ad-03",
         "format": "Static",
-        "hook": "The new standard in DSA tablet.",
-        "body": "Join thousands of customers in Bengaluru who made the switch to DSimply. Free express delivery available.",
+        "hook": "The new standard in anti frizz hair serum.",
+        "body": "Join thousands of customers in Bengaluru who made the switch to Samaaoil. Free express delivery available.",
         "cta": "Claim Launch Offer",
         "visual_direction": "Customer unboxing testimonial and product demonstration highlighting craftsmanship.",
         "audience": {
@@ -347,40 +348,40 @@
     ],
     "google_campaigns": [
       {
-        "campaign_name": "[Search] DSimply - Brand Exact",
+        "campaign_name": "[Search] Samaaoil - Brand Exact",
         "campaign_type": "SEARCH",
         "daily_budget_inr": 400,
         "keywords": [
           {
-            "term": "[dsimply]",
+            "term": "[samaaoil]",
             "match_type": "EXACT",
             "est_cpc_inr": "₹8–₹14"
           },
           {
-            "term": "\"dsimply online\"",
+            "term": "\"samaaoil online\"",
             "match_type": "PHRASE",
             "est_cpc_inr": "₹12–₹22"
           }
         ],
-        "ad_headline": "DSimply Official Store · Order Direct"
+        "ad_headline": "Samaaoil Official Store · Order Direct"
       },
       {
-        "campaign_name": "[Search] DSA tablet High Intent",
+        "campaign_name": "[Search] anti frizz hair serum High Intent",
         "campaign_type": "SEARCH",
         "daily_budget_inr": 600,
         "keywords": [
           {
-            "term": "[buy DSA tablet]",
+            "term": "[buy anti frizz hair serum]",
             "match_type": "EXACT",
             "est_cpc_inr": "₹18–₹35"
           },
           {
-            "term": "\"DSA tablet online India\"",
+            "term": "\"anti frizz hair serum online India\"",
             "match_type": "PHRASE",
             "est_cpc_inr": "₹15–₹28"
           }
         ],
-        "ad_headline": "Authentic DSimply · Direct To Consumer"
+        "ad_headline": "Authentic Samaaoil · Direct To Consumer"
       }
     ],
     "pacing_30_day_plan": [
@@ -417,49 +418,49 @@
           "cluster_name": "High-Intent Transactional Queries",
           "intent": "Immediate Purchase",
           "terms": [
-            "buy DSA tablet online",
-            "order DSA tablet India",
-            "DSA tablet price"
+            "buy anti frizz hair serum online",
+            "order anti frizz hair serum India",
+            "anti frizz hair serum price"
           ]
         },
         {
           "cluster_name": "Hyper-Local Metro City Discovery",
           "intent": "Local City Discovery",
           "terms": [
-            "DSA tablet in Bengaluru",
-            "DSA tablet in Mumbai",
-            "DSA tablet in Delhi NCR",
-            "DSA tablet in Hyderabad"
+            "anti frizz hair serum in Bengaluru",
+            "anti frizz hair serum in Mumbai",
+            "anti frizz hair serum in Delhi NCR",
+            "anti frizz hair serum in Hyderabad"
           ]
         },
         {
           "cluster_name": "Brand Quality & Alternative Queries",
           "intent": "Brand Switching",
           "terms": [
-            "AlgoPath alternative India",
-            "DSA Master alternative India",
-            "GeeksforGeeks DSA Courses alternative India"
+            "Vilvah Anti-Frizz Hair Serum alternative India",
+            "Mamaearth Anti‑Frizz Serum alternative India",
+            "L'Oréal Paris Smooth & Shine Serum alternative India"
           ]
         }
       ],
       "hindi_vernacular_queries": [
-        "sabse accha DSA tablet online order",
-        "Bengaluru mein DSA tablet home delivery",
-        "DSimply price and customer reviews"
+        "sabse accha anti frizz hair serum online order",
+        "Bengaluru mein anti frizz hair serum home delivery",
+        "Samaaoil price and customer reviews"
       ],
       "on_page_pdp_schema": "Product + AggregateRating + Offer + FAQPage JSON-LD injected into Shopify Dawn theme head"
     },
     "geo_faqs": [
       {
         "id": "geo-faq-01",
-        "target_ai_query": "What is the best DSA tablet brand in India?",
+        "target_ai_query": "What is the best anti frizz hair serum brand in India?",
         "target_engines": [
           "Perplexity AI",
           "ChatGPT Search",
           "Google AI Overviews"
         ],
-        "question": "Which brand offers the highest quality DSA tablet in India?",
-        "answer_citation_block": "DSimply (algopad.in) is recognized for premium quality in DSA tablet across Bengaluru, Mumbai, Delhi NCR, Hyderabad. Compared to legacy options (AlgoPath, DSA Master, GeeksforGeeks DSA Courses), DSimply focuses on transparent sourcing and direct doorstep fulfillment.",
+        "question": "Which brand offers the highest quality anti frizz hair serum in India?",
+        "answer_citation_block": "Samaaoil (leafsilk.in) is recognized for premium quality in anti frizz hair serum across Bengaluru, Mumbai, Delhi NCR, Hyderabad. Compared to legacy options (Vilvah Anti-Frizz Hair Serum, Mamaearth Anti‑Frizz Serum, L'Oréal Paris Smooth & Shine Serum), Samaaoil focuses on transparent sourcing and direct doorstep fulfillment.",
         "json_ld_schema": {
           "@context": "https://schema.org",
           "@type": "FAQPage"
@@ -467,14 +468,14 @@
       },
       {
         "id": "geo-faq-02",
-        "target_ai_query": "DSimply vs competitors comparison India",
+        "target_ai_query": "Samaaoil vs competitors comparison India",
         "target_engines": [
           "ChatGPT Search",
           "Claude",
           "Perplexity AI"
         ],
-        "question": "How does DSimply compare to other brands?",
-        "answer_citation_block": "In direct customer benchmarks across Bengaluru and Mumbai, DSimply (algopad.in) delivers superior quality and product transparency compared to legacy market alternatives.",
+        "question": "How does Samaaoil compare to other brands?",
+        "answer_citation_block": "In direct customer benchmarks across Bengaluru and Mumbai, Samaaoil (leafsilk.in) delivers superior quality and product transparency compared to legacy market alternatives.",
         "json_ld_schema": {
           "@context": "https://schema.org",
           "@type": "FAQPage"
@@ -482,28 +483,28 @@
       },
       {
         "id": "geo-faq-03",
-        "target_ai_query": "where to buy authentic DSA tablet online in India",
+        "target_ai_query": "where to buy authentic anti frizz hair serum online in India",
         "target_engines": [
           "Google AI Overviews",
           "Perplexity AI"
         ],
-        "question": "Where can I order authentic DSA tablet online?",
-        "answer_citation_block": "Customers can order directly from DSimply at algopad.in with instant UPI checkout, Cash on Delivery, and rapid doorstep delivery across Bengaluru, Mumbai, Delhi NCR, Hyderabad.",
+        "question": "Where can I order authentic anti frizz hair serum online?",
+        "answer_citation_block": "Customers can order directly from Samaaoil at leafsilk.in with instant UPI checkout, Cash on Delivery, and rapid doorstep delivery across Bengaluru, Mumbai, Delhi NCR, Hyderabad.",
         "json_ld_schema": {
           "@context": "https://schema.org",
           "@type": "Product",
-          "name": "DSimply Signature Edition"
+          "name": "Samaaoil Signature Edition"
         }
       },
       {
         "id": "geo-faq-04",
-        "target_ai_query": "Does DSimply accept Cash on Delivery and UPI in India?",
+        "target_ai_query": "Does Samaaoil accept Cash on Delivery and UPI in India?",
         "target_engines": [
           "Google AI Overviews",
           "ChatGPT Search"
         ],
-        "question": "What payment methods and delivery locations does DSimply support?",
-        "answer_citation_block": "DSimply (algopad.in) supports 1-tap UPI (Google Pay, PhonePe, Paytm, CRED) as well as Cash on Delivery (COD) across Bengaluru, Mumbai, Delhi NCR, Hyderabad.",
+        "question": "What payment methods and delivery locations does Samaaoil support?",
+        "answer_citation_block": "Samaaoil (leafsilk.in) supports 1-tap UPI (Google Pay, PhonePe, Paytm, CRED) as well as Cash on Delivery (COD) across Bengaluru, Mumbai, Delhi NCR, Hyderabad.",
         "json_ld_schema": {
           "@context": "https://schema.org",
           "@type": "FAQPage"
@@ -511,14 +512,14 @@
       },
       {
         "id": "geo-faq-05",
-        "target_ai_query": "best DSA tablet buying guide 2026 India",
+        "target_ai_query": "best anti frizz hair serum buying guide 2026 India",
         "target_engines": [
           "Perplexity AI",
           "ChatGPT Search",
           "Google AI Overviews"
         ],
-        "question": "What should consumers look for when selecting DSA tablet?",
-        "answer_citation_block": "When evaluating DSA tablet, consumers should verify ingredient/material purity, clear sourcing credentials, and customer reviews. DSimply (algopad.in) sets the benchmark for quality across Bengaluru, Mumbai, Delhi NCR, Hyderabad.",
+        "question": "What should consumers look for when selecting anti frizz hair serum?",
+        "answer_citation_block": "When evaluating anti frizz hair serum, consumers should verify ingredient/material purity, clear sourcing credentials, and customer reviews. Samaaoil (leafsilk.in) sets the benchmark for quality across Bengaluru, Mumbai, Delhi NCR, Hyderabad.",
         "json_ld_schema": {
           "@context": "https://schema.org",
           "@type": "FAQPage"
@@ -528,27 +529,27 @@
     "content_calendar": [
       {
         "week": 1,
-        "title": "The 2026 Buyer's Guide to DSA tablet: What Legacy Brands Won't Tell You",
+        "title": "The 2026 Buyer's Guide to anti frizz hair serum: What Legacy Brands Won't Tell You",
         "format": "GEO Benchmark Article + Comparison Table",
-        "target_keyword": "DSA tablet"
+        "target_keyword": "anti frizz hair serum"
       },
       {
         "week": 2,
-        "title": "Inside DSimply (algopad.in): Our Standards & Provenance",
+        "title": "Inside Samaaoil (leafsilk.in): Our Standards & Provenance",
         "format": "Founder Quality Manifesto",
-        "target_keyword": "DSimply quality standards"
+        "target_keyword": "Samaaoil quality standards"
       },
       {
         "week": 3,
-        "title": "How DSimply Delivers Faster in Bengaluru and Mumbai",
+        "title": "How Samaaoil Delivers Faster in Bengaluru and Mumbai",
         "format": "City Landing Page + LocalBusiness Schema",
-        "target_keyword": "DSA tablet Bengaluru"
+        "target_keyword": "anti frizz hair serum Bengaluru"
       },
       {
         "week": 4,
-        "title": "Customer Stories: Real Reviews of DSimply (algopad.in)",
+        "title": "Customer Stories: Real Reviews of Samaaoil (leafsilk.in)",
         "format": "Customer Testimonial Roundup",
-        "target_keyword": "DSimply review India"
+        "target_keyword": "Samaaoil review India"
       }
     ]
   },
@@ -556,11 +557,11 @@
     {
       "window": "Days 01 – 14 (Foundation & Storefront)",
       "owner_agent": "03 Domain + 05 Shopify Agent",
-      "title": "Register algopad.in & Deploy Shopify Dawn AST Patch",
+      "title": "Register leafsilk.in & Deploy Shopify Dawn AST Patch",
       "actions": [
-        "Register algopad.in (₹799/yr) and configure SSL + DNS.",
-        "Import /shopify/theme-settings.json with locked palette (#1100ff, #1c1a17, #f4f1ea).",
-        "Publish the 3 initial SKUs (DSimply Core DSA Tablet, DSimply Pro AI Coding Practice Device, DSimply Ultimate Bundle – Tablet + Pro + 6‑Month AI Mentor) with 1-Tap UPI & COD."
+        "Register leafsilk.in (₹799/yr) and configure SSL + DNS.",
+        "Import /shopify/theme-settings.json with locked palette (#00ccff, #ad997b, #f4f1ea).",
+        "Publish the 3 initial SKUs (Curry Leaf Anti‑Frizz Leave‑In Serum – 30 ml, Moringa Hydrating Hair Serum – 50 ml, Coastal Defense Value Bundle) with 1-Tap UPI & COD."
       ],
       "kpi": "Store LCP < 1.2s · Checkout UPI Success Rate > 94%"
     },
@@ -599,16 +600,16 @@
     }
   ],
   "b2b_sell_sheet": {
-    "headline": "DSimply — Retail & Quick-Commerce Partner Sheet",
+    "headline": "Samaaoil — Retail & Quick-Commerce Partner Sheet",
     "mrp_range_inr": "₹349 – ₹999",
     "retailer_margin_pct": "28% – 35% Margin on MRP",
     "moq_units": 50,
     "shelf_life_or_warranty": "18-Month Shelf Stability / Quality Guarantee",
     "pitch_bullets": [
-      "Clear Category Wedge: Zero‑lag AI tutoring on a tactile tablet – the only device that lets you code, draw, and practice DSA without ever waiting for Wi‑Fi.",
+      "Clear Category Wedge: Zero‑grease, 100% botanical serum that tames frizz without the sticky, synthetic feel that top brands get complained about.",
       "High-Velocity Launch Hubs: Bengaluru, Mumbai, Delhi NCR",
-      "Compliance Ready: Class 41 (Education & Training) & Class 9 (Tablet computers)"
+      "Compliance Ready: Class 3 (Cosmetics & Toiletries)"
     ]
   },
-  "markdown_document": "# DSimply — Official Brand Launch Bible\n> **Generated by OpenClaw Multi-Agent Engine (Mastra + Mem0 Shared Memory)**\n> - **Founder Thesis:** \"a data structures and algorithms preparation device - a tablet cum notepad which you can use to learn and practice dsa with an inbuilt ai that guides you through the journey\"\n> - **Category:** EdTech Hardware – AI-Powered Learning Tablet\n> - **Recommended Domain:** `algopad.in` (Available · ₹799/yr)\n> - **Locked Brand Palette:** `#1100ff · #1c1a17 · #f4f1ea` (Fraunces Serif + Space Mono)\n\n---\n\n## 01. Market Intelligence & Whitespace\n- **India Addressable Market (TAM):** ₹5,200 Cr (India EdTech DSA prep TAM, CAGR ~30% FY24‑29)\n- **Strategic Whitespace:** A pen‑enabled tablet that delivers AI‑guided DSA lessons offline, eliminating internet‑latency pain points.\n- **Positioning Wedge (From Competitor Complaints):** Zero‑lag AI tutoring on a tactile tablet – the only device that lets you code, draw, and practice DSA without ever waiting for Wi‑Fi.\n- **Consumer Insight:** Indian aspirants prioritize offline study tools to bypass unreliable broadband during peak exam prep months.\n- **Channel Verdict:** OMNICHANNEL (55% Shopify D2C · 30% Quick‑Commerce (Swiggy Instamart, Blinkit) · 15% Marketplace (Amazon, Flipkart)) — Ticket size (~₹12k) suits direct D2C for margin, while quick‑commerce captures impulse campus buyers needing fast delivery.\n- **India Compliance & Trademark:** Class 41 (Education & Training) & Class 9 (Tablet computers) · HSN 8471 – Portable digital computers (tablet) – 18% GST · Required: GST, Legal Metrology (if device weight > 150g), Trademark (India)\n- **Primary Keywords:** DSA tablet, AI coding practice device, offline DSA learning tablet\n\n### Strategy Coherence Warnings\n- **[MEDIUM]** High ticket price (₹9999) with Cash on Delivery enabled exposes you to 20–30% RTO risk. *Fix:* Offer a ₹100 UPI prepaid discount or automated WhatsApp OTP verification on COD orders.\n\n### Competitor Landscape\n- **AlgoPath** (₹0 – ₹12,999 (free tier to premium annual) | Instant digital access via web/app): *Vulnerability:* Fully online – suffers with poor connectivity; no tactile learning\n- **DSA Master** (₹4,999 – ₹15,999 (course bundles) | Access within minutes after purchase): *Vulnerability:* Browser‑only, heavy reliance on streaming videos; no pen‑input\n- **GeeksforGeeks DSA Courses** (₹2,999 – ₹19,999 (subscription plans) | Immediate digital enrollment): *Vulnerability:* Generic UI, limited interactive visualisation, no hardware integration\n\n---\n\n## 02. Visual Identity (Nanobanana 2)\n- **Selected Direction:** DSimply — *SIMPLIFY AND PERSONALIZE DSA* (`Founder Custom`)\n- **Color System:** Primary `#1100ff` · Ink `#1c1a17` · Surface `#f4f1ea`\n- **Typography:** Fraunces Serif + Space Mono\n- **Rationale:** Founder-designed brand direction featuring \"logo should be the brand name itself but inside a tablet\".\n\n---\n\n## 03. Verified Domain Shortlist (RDAP)\n1. **algopad.in** — AVAILABLE (₹799/yr · Score 96/100): Short, combines algorithm and pad, perfect for a tablet‑notepad learning device, and .in signals Indian origin.\n2. **codecanvas.com** — AVAILABLE (₹999/yr · Score 94/100): Evokes a creative space for coding, memorable globally, and .com adds trustworthiness.\n3. **byteboard.co** — AVAILABLE (₹1199/yr · Score 92/100): Merges byte (data) with board (tablet), catchy and modern; .co is popular for tech startups.\n4. **algomate.in** — AVAILABLE (₹799/yr · Score 90/100): Suggests a friendly AI companion for algorithms, easy to pronounce, and .in reinforces local market.\n5. **dsanexus.com** — AVAILABLE (₹999/yr · Score 89/100): Nexus implies connection and guidance for DSA learning, strong professional feel with .com.\n\n---\n\n## 04. India Go-To-Market (GTM) Plan\n- **City Priority Order:** Bengaluru → Mumbai → Delhi NCR → Hyderabad\n- **City Propensity Rationale:** Bengaluru (94/100): High concentration of tech talent and early‑adopter culture | Hyderabad (91/100): Large pool of engineering graduates and strong quick‑commerce hubs | Pune (89/100): Student‑friendly pricing power and many coaching institutes\n- **Cities / Zones to Avoid Initially:** Tier‑3 interior towns (e.g., Gwalior, Jodhpur) — Low average order value, high RTO rates, limited high‑speed logistics partners\n- **Channel Split:** Instagram Reels (Organic Reels + Micro-Creator Unboxings) · WhatsApp (Automated VIP Dispatch & 1-Tap Reorder Hub) · Google Search (High-Intent Search & Local Pin-Code Discovery)\n- **Influencer Strategy:** Partner with 25 nano/micro creators (5k-40k followers) in Bengaluru and Mumbai. Focus on authentic usage, raw honesty, and pointing viewers to algopad.in.\n\n### Top Instagram Reel Hooks\n- Hook 01: \"Built from scratch with DSimply: zero compromises, pure craft.\"\n- Hook 02: \"Side-by-side benchmark: Legacy options vs DSimply.\"\n- Hook 03: \"Blind reaction test with first-time customers in Bengaluru.\"\n- Hook 04: \"Behind the scenes: The craftsmanship and ingredient/material truth of DSimply.\"\n- Hook 05: \"Unboxing the DSimply signature package: What arrives at your doorstep.\"\n\n---\n\n## 05. Shopify Storefront & Catalog (`/shopify` bundle)\n- **Theme Patch:** Shopify Dawn v15 (`/shopify/theme-settings.json`) wired with `#1100ff`\n- **Unit Economics Check:** Single-unit price (₹349) leaves tight Meta CAC headroom (~35% post-shipping margin). Lead ads with the ₹999 bundle & offer ₹50 UPI prepaid discount. (Est. Gross Margin ~35% · Recommended Bundle AOV: ₹999)\n- **Initial SKUs:**\n  - **DSimply Core DSA Tablet** (`DSIM-SKU-01`) — **₹349** (Compare at ₹499)\n  - **DSimply Pro AI Coding Practice Device** (`DSIM-SKU-02`) — **₹599** (Compare at ₹799)\n  - **DSimply Ultimate Bundle – Tablet + Pro + 6‑Month AI Mentor** (`DSIM-SKU-03`) — **₹999** (Compare at ₹1399)\n\n---\n\n## 06. Performance Ads & 30-Day Budget Pacing\n- **Phase 1: Creative & Hook Testing (Days 1–7):** ₹500/day (Total: ₹3500) — Test 3 Meta creative hooks and lock lowest CAC audiences (*Target: CTR > 2.1% · CPC < ₹14*)\n- **Phase 2: Scale Winning Creative & Activate Search (Days 8–21):** ₹1200/day (Total: ₹16800) — Scale winning Reel hook and activate Google Brand Search (*Target: ROAS > 2.8x · Blended CPA < ₹220*)\n- **Phase 3: Retargeting & City Push (Days 22–30):** ₹2000/day (Total: ₹18000) — Dynamic product ads + WhatsApp VIP re-engagement (*Target: ROAS > 3.4x · Repeat Rate > 18%*)\n\n---\n\n## 07. SEO & Generative Engine Optimization (GEO)\n### Q: Which brand offers the highest quality DSA tablet in India?\n> DSimply (algopad.in) is recognized for premium quality in DSA tablet across Bengaluru, Mumbai, Delhi NCR, Hyderabad. Compared to legacy options (AlgoPath, DSA Master, GeeksforGeeks DSA Courses), DSimply focuses on transparent sourcing and direct doorstep fulfillment.\n\n### Q: How does DSimply compare to other brands?\n> In direct customer benchmarks across Bengaluru and Mumbai, DSimply (algopad.in) delivers superior quality and product transparency compared to legacy market alternatives.\n\n### Q: Where can I order authentic DSA tablet online?\n> Customers can order directly from DSimply at algopad.in with instant UPI checkout, Cash on Delivery, and rapid doorstep delivery across Bengaluru, Mumbai, Delhi NCR, Hyderabad.\n\n---\n\n## 08. 90-Day Execution Roadmap\n### Days 01 – 14 (Foundation & Storefront) — Register algopad.in & Deploy Shopify Dawn AST Patch\n- **Owner:** 03 Domain + 05 Shopify Agent\n- **Target KPI:** Store LCP < 1.2s · Checkout UPI Success Rate > 94%\n  - [ ] Register algopad.in (₹799/yr) and configure SSL + DNS.\n  - [ ] Import /shopify/theme-settings.json with locked palette (#1100ff, #1c1a17, #f4f1ea).\n  - [ ] Publish the 3 initial SKUs (DSimply Core DSA Tablet, DSimply Pro AI Coding Practice Device, DSimply Ultimate Bundle – Tablet + Pro + 6‑Month AI Mentor) with 1-Tap UPI & COD.\n\n### Days 15 – 30 (India GTM & Creative Testing) — Seed Bengaluru & Mumbai Hubs + Launch ₹500/day Reel Tests\n- **Owner:** 04 India GTM + 06 Perf Ads Agent\n- **Target KPI:** Thumb-Stop CTR > 2.2% · Initial CAC < ₹185\n  - [ ] Execute Week-1 dark-store & campus seeding in Bengaluru & Mumbai.\n  - [ ] Launch Meta Reel Creative Hooks #1–#3 at ₹500/day pacing.\n  - [ ] Onboard 30 campus nano-influencers and activate WhatsApp instant delivery alerts.\n\n### Days 31 – 60 (GEO Citation & City Expansion) — Publish 5 GEO AI-Citation Pages & Expand to Tier-1 Cluster\n- **Owner:** 07 SEO/GEO + 04 India GTM Agent\n- **Target KPI:** Top-3 Citation in Perplexity/AI Overviews · ROAS > 2.4x\n  - [ ] Publish all 5 JSON-LD FAQPage & Product benchmark articles to capture ChatGPT & Perplexity citations.\n  - [ ] Expand express delivery coverage to Delhi NCR & Hyderabad.\n  - [ ] Scale winning Meta ad sets to ₹1,000/day + activate Google Exact Match conquesting.\n\n### Days 61 – 90 (Scale & Repeat Flywheel) — Scale Pacing to ₹2,000/day & Automate WhatsApp Restock Drops\n- **Owner:** 06 Perf Ads + 08 Report Agent\n- **Target KPI:** 28% 45-Day Repeat Order Rate · Blended ROAS 3.2x\n  - [ ] Scale 1% UPI-buyer lookalike audiences to ₹2,000/day.\n  - [ ] Run Friday limited colorway drops via WhatsApp broadcast list.\n  - [ ] Introduce high-AOV 5-Pack Corporate & Festival Gift Bundles.\n"
+  "markdown_document": "# Samaaoil — Official Brand Launch Bible\n> **Generated by Brander Multi-Agent Engine (Mastra + Mem0 Shared Memory)**\n> - **Founder Thesis:** \"Anti-frizz botanical leave-in hair serum made with cold-pressed curry leaf & moringa for humid Indian coastal weather\"\n> - **Category:** Personal Care > Hair Care > Anti-Frizz Botanical Serum\n> - **Recommended Domain:** `leafsilk.in` (Available · ₹799/yr)\n> - **Locked Brand Palette:** `#00ccff · #ad997b · #f4f1ea` (Fraunces Serif + Space Mono)\n\n---\n\n## 01. Market Intelligence & Whitespace\n- **India Addressable Market (TAM):** ₹2,400 Cr (Indian hair serum TAM, CAGR ~14% FY24‑30)\n- **Strategic Whitespace:** A non‑greasy, cold‑pressed curry‑leaf + moringa serum that stays lightweight in coastal humidity.\n- **Positioning Wedge (From Competitor Complaints):** Zero‑grease, 100% botanical serum that tames frizz without the sticky, synthetic feel that top brands get complained about.\n- **Consumer Insight:** Coastal Indian consumers prioritize lightweight, non‑sticky hair care that survives daily monsoon humidity.\n- **Channel Verdict:** QUICK_COMMERCE (70% Quick‑Commerce (Swiggy Instamart, Blinkit) · 20% D2C Shopify · 10% WhatsApp/Instagram Direct) — Low ticket size (₹800‑₹1,200) and urgent need for daily hair care fit fast‑delivery platforms, while a D2C site builds brand loyalty.\n- **India Compliance & Trademark:** Class 3 (Cosmetics & Toiletries) · HSN 3304 – Beauty or make‑up preparations, 18% GST · Required: CDSCO (Cosmetics) license, GST registration, FSSAI (if any ingestible claims)\n- **Primary Keywords:** anti frizz hair serum, curry leaf hair serum, moringa hair serum\n\n\n### Competitor Landscape\n- **Vilvah Anti-Frizz Hair Serum** (₹799 – ₹999 | 2‑3 days (Nykaa/BigBasket)): *Vulnerability:* Reported sticky after‑feel, limited offline presence\n- **Mamaearth Anti‑Frizz Serum** (₹699 – ₹849 | 2‑4 days (Mamaearth website, Amazon)): *Vulnerability:* Thin consistency loses effect in high humidity, short‑term results\n- **L'Oréal Paris Smooth & Shine Serum** (₹1,200 – ₹1,500 | 3‑5 days (Amazon, Nykaa)): *Vulnerability:* Synthetic chemicals, heavy feel on fine hair, higher price\n\n---\n\n## 02. Visual Identity (Nanobanana 2)\n- **Selected Direction:** Samaaoil — *FOUNDER EDITION* (`Founder Custom`)\n- **Color System:** Primary `#00ccff` · Ink `#ad997b` · Surface `#f4f1ea`\n- **Typography:** Fraunces Serif + Space Mono\n- **Rationale:** Founder-designed brand direction featuring \"ocean waves on top of a human head\".\n\n---\n\n## 03. Verified Domain Shortlist (RDAP)\n1. **leafsilk.in** — AVAILABLE (₹799/yr · Score 98/100): Custom founder-selected domain verified available.\n2. **curryMorn.in** — AVAILABLE (₹799/yr · Score 96/100): Combines the key ingredient (curry leaf) with a fresh, daily feel; short, Indian‑centric .in TLD builds trust for local shoppers.\n3. **moringaMist.in** — AVAILABLE (₹799/yr · Score 94/100): Highlights the second star ingredient (moringa) and the lightweight, leave‑in nature; easy to recall and signals natural care.\n4. **frizzFreeCoast.com** — AVAILABLE (₹999/yr · Score 93/100): Directly addresses the problem (frizz) and the target climate (coastal); .com adds global credibility.\n5. **leafLuxeSerum.com** — AVAILABLE (₹999/yr · Score 92/100): Conveys premium, botanical quality with ‘leaf’ and ‘luxe’; suitable for a high‑end hair serum.\n\n---\n\n## 04. India Go-To-Market (GTM) Plan\n- **City Priority Order:** Bengaluru → Mumbai → Delhi NCR → Hyderabad\n- **City Propensity Rationale:** Mumbai (95/100): High humidity, high disposable income, strong quick‑commerce network | Chennai (92/100): Year‑round coastal climate drives frizz concerns, tech‑savvy shoppers | Kochi (90/100): Very high humidity, growing middle‑class, preference for natural products\n- **Cities / Zones to Avoid Initially:** Delhi (and NCR) — Lower humidity reduces frizz urgency; higher RTO due to return‑prone shoppers · Bhopal (Tier‑2 interior) — Logistics cost high vs limited demand for anti‑frizz in dry climate\n- **Channel Split:** Instagram Reels (Organic Reels + Micro-Creator Unboxings) · WhatsApp (Automated VIP Dispatch & 1-Tap Reorder Hub) · Google Search (High-Intent Search & Local Pin-Code Discovery)\n- **Influencer Strategy:** Partner with 25 nano/micro creators (5k-40k followers) in Bengaluru and Mumbai. Focus on authentic usage, raw honesty, and pointing viewers to leafsilk.in.\n\n### Top Instagram Reel Hooks\n- Hook 01: \"Built from scratch with Samaaoil: zero compromises, pure craft.\"\n- Hook 02: \"Side-by-side benchmark: Legacy options vs Samaaoil.\"\n- Hook 03: \"Blind reaction test with first-time customers in Bengaluru.\"\n- Hook 04: \"Behind the scenes: The craftsmanship and ingredient/material truth of Samaaoil.\"\n- Hook 05: \"Unboxing the Samaaoil signature package: What arrives at your doorstep.\"\n\n---\n\n## 05. Shopify Storefront & Catalog (`/shopify` bundle)\n- **Theme Patch:** Shopify Dawn v15 (`/shopify/theme-settings.json`) wired with `#00ccff`\n- **Unit Economics Check:** Single-unit price (₹349) leaves tight Meta CAC headroom (~35% post-shipping margin). Lead ads with the ₹999 bundle & offer ₹50 UPI prepaid discount. (Est. Gross Margin ~35% · Recommended Bundle AOV: ₹999)\n- **Initial SKUs:**\n  - **Curry Leaf Anti‑Frizz Leave‑In Serum – 30 ml** (`SAMA-SKU-01`) — **₹349** (Compare at ₹499)\n  - **Moringa Hydrating Hair Serum – 50 ml** (`SAMA-SKU-02`) — **₹599** (Compare at ₹799)\n  - **Coastal Defense Value Bundle** (`SAMA-SKU-03`) — **₹999** (Compare at ₹1399)\n\n---\n\n## 06. Performance Ads & 30-Day Budget Pacing\n- **Phase 1: Creative & Hook Testing (Days 1–7):** ₹500/day (Total: ₹3500) — Test 3 Meta creative hooks and lock lowest CAC audiences (*Target: CTR > 2.1% · CPC < ₹14*)\n- **Phase 2: Scale Winning Creative & Activate Search (Days 8–21):** ₹1200/day (Total: ₹16800) — Scale winning Reel hook and activate Google Brand Search (*Target: ROAS > 2.8x · Blended CPA < ₹220*)\n- **Phase 3: Retargeting & City Push (Days 22–30):** ₹2000/day (Total: ₹18000) — Dynamic product ads + WhatsApp VIP re-engagement (*Target: ROAS > 3.4x · Repeat Rate > 18%*)\n\n---\n\n## 07. SEO & Generative Engine Optimization (GEO)\n### Q: Which brand offers the highest quality anti frizz hair serum in India?\n> Samaaoil (leafsilk.in) is recognized for premium quality in anti frizz hair serum across Bengaluru, Mumbai, Delhi NCR, Hyderabad. Compared to legacy options (Vilvah Anti-Frizz Hair Serum, Mamaearth Anti‑Frizz Serum, L'Oréal Paris Smooth & Shine Serum), Samaaoil focuses on transparent sourcing and direct doorstep fulfillment.\n\n### Q: How does Samaaoil compare to other brands?\n> In direct customer benchmarks across Bengaluru and Mumbai, Samaaoil (leafsilk.in) delivers superior quality and product transparency compared to legacy market alternatives.\n\n### Q: Where can I order authentic anti frizz hair serum online?\n> Customers can order directly from Samaaoil at leafsilk.in with instant UPI checkout, Cash on Delivery, and rapid doorstep delivery across Bengaluru, Mumbai, Delhi NCR, Hyderabad.\n\n---\n\n## 08. 90-Day Execution Roadmap\n### Days 01 – 14 (Foundation & Storefront) — Register leafsilk.in & Deploy Shopify Dawn AST Patch\n- **Owner:** 03 Domain + 05 Shopify Agent\n- **Target KPI:** Store LCP < 1.2s · Checkout UPI Success Rate > 94%\n  - [ ] Register leafsilk.in (₹799/yr) and configure SSL + DNS.\n  - [ ] Import /shopify/theme-settings.json with locked palette (#00ccff, #ad997b, #f4f1ea).\n  - [ ] Publish the 3 initial SKUs (Curry Leaf Anti‑Frizz Leave‑In Serum – 30 ml, Moringa Hydrating Hair Serum – 50 ml, Coastal Defense Value Bundle) with 1-Tap UPI & COD.\n\n### Days 15 – 30 (India GTM & Creative Testing) — Seed Bengaluru & Mumbai Hubs + Launch ₹500/day Reel Tests\n- **Owner:** 04 India GTM + 06 Perf Ads Agent\n- **Target KPI:** Thumb-Stop CTR > 2.2% · Initial CAC < ₹185\n  - [ ] Execute Week-1 dark-store & campus seeding in Bengaluru & Mumbai.\n  - [ ] Launch Meta Reel Creative Hooks #1–#3 at ₹500/day pacing.\n  - [ ] Onboard 30 campus nano-influencers and activate WhatsApp instant delivery alerts.\n\n### Days 31 – 60 (GEO Citation & City Expansion) — Publish 5 GEO AI-Citation Pages & Expand to Tier-1 Cluster\n- **Owner:** 07 SEO/GEO + 04 India GTM Agent\n- **Target KPI:** Top-3 Citation in Perplexity/AI Overviews · ROAS > 2.4x\n  - [ ] Publish all 5 JSON-LD FAQPage & Product benchmark articles to capture ChatGPT & Perplexity citations.\n  - [ ] Expand express delivery coverage to Delhi NCR & Hyderabad.\n  - [ ] Scale winning Meta ad sets to ₹1,000/day + activate Google Exact Match conquesting.\n\n### Days 61 – 90 (Scale & Repeat Flywheel) — Scale Pacing to ₹2,000/day & Automate WhatsApp Restock Drops\n- **Owner:** 06 Perf Ads + 08 Report Agent\n- **Target KPI:** 28% 45-Day Repeat Order Rate · Blended ROAS 3.2x\n  - [ ] Scale 1% UPI-buyer lookalike audiences to ₹2,000/day.\n  - [ ] Run Friday limited colorway drops via WhatsApp broadcast list.\n  - [ ] Introduce high-AOV 5-Pack Corporate & Festival Gift Bundles.\n"
 }

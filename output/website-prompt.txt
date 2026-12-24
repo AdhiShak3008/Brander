@@ -1,39 +1,39 @@
-You are a Senior D2C Brand & Frontend Architect. Build a high-converting, responsive e-commerce website for "DSimply" (algopad.in).
+You are a Senior D2C Brand & Frontend Architect. Build a high-converting, responsive e-commerce website for "Samaaoil" (leafsilk.in).
 
 1. BRAND IDENTITY & DESIGN SYSTEM:
-- Brand Name: DSimply
-- Tagline: SIMPLIFY AND PERSONALIZE DSA
+- Brand Name: Samaaoil
+- Tagline: FOUNDER EDITION
 - Creative Archetype / Vibe: Founder Custom — Founder Custom Direction
 - Color Palette:
-  - Primary Accent: #1100ff
-  - Deep Ink / Text: #1c1a17
+  - Primary Accent: #00ccff
+  - Deep Ink / Text: #ad997b
   - Light Surface / Backdrop: #f4f1ea
 - Typography: Fraunces Serif + Space Mono (load via Google Fonts)
 - Inline SVG Emblem (viewBox="0 0 80 80"):
-  <svg viewBox="0 0 80 80" width="40" height="40"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80"><rect x="8" y="8" width="64" height="56" rx="6" ry="6" fill="currentColor" fill-opacity="0.1" stroke="currentColor" stroke-width="2"/><rect x="12" y="14" width="56" height="44" rx="4" ry="4" fill="currentColor" fill-opacity="0.3"/><circle cx="64" cy="16" r="3" fill="currentColor" fill-opacity="0.6"/><path d="M20,30 h28 v4 h-28 z" fill="currentColor" fill-opacity="0.8"/><path d="M20,38 h20 v4 h-20 z" fill="currentColor" fill-opacity="0.8"/><path d="M20,46 h24 v4 h-24 z" fill="currentColor" fill-opacity="0.8"/><text x="40" y="58" font-family="sans-serif" font-size="12" text-anchor="middle" fill="currentColor" fill-opacity="0.9">DSimply</text></svg></svg>
+  <svg viewBox="0 0 80 80" width="40" height="40"><circle cx="40" cy="45" r="20" fill="currentColor" fill-opacity="0.3" stroke="currentColor" stroke-width="2"/><path d="M20,30 C25,20 55,20 60,30" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M22,34 C28,24 52,24 58,34" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><path d="M24,38 C30,28 50,28 56,38" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><rect x="30" y="55" width="20" height="8" fill="currentColor" fill-opacity="0.2"/><polygon points="40,20 38,24 42,24" fill="currentColor" fill-opacity="0.5"/><path d="M40,45 m-10,0 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0" fill="none" stroke="currentColor" stroke-width="1"/></svg>
 
 2. POSITIONING & STORYTELLING:
-- Product Idea: a data structures and algorithms preparation device - a tablet cum notepad which you can use to learn and practice dsa with an inbuilt ai that guides you through the journey
-- Strategic Whitespace: A pen‑enabled tablet that delivers AI‑guided DSA lessons offline, eliminating internet‑latency pain points.
-- Positioning Wedge: Zero‑lag AI tutoring on a tactile tablet – the only device that lets you code, draw, and practice DSA without ever waiting for Wi‑Fi.
+- Product Idea: Anti-frizz botanical leave-in hair serum made with cold-pressed curry leaf & moringa for humid Indian coastal weather
+- Strategic Whitespace: A non‑greasy, cold‑pressed curry‑leaf + moringa serum that stays lightweight in coastal humidity.
+- Positioning Wedge: Zero‑grease, 100% botanical serum that tames frizz without the sticky, synthetic feel that top brands get complained about.
 - Target Launch Cities: Bengaluru, Mumbai, Delhi NCR, Hyderabad
-- Layout Section Order: hero_banner -> featured_collection -> value_bundle_upsell -> buyer_objection_faq -> express_delivery_trust
+- Layout Section Order: hero_banner -> ingredient_proof_bar -> featured_collection -> buyer_objection_faq -> social_reviews
 
 3. PRODUCT CATALOG (₹ INR):
-- SKU 1: DSimply Core DSA Tablet (FLAGSHIP) — ₹349 (Compare at ₹499)
-  Copy: DSimply Core DSA Tablet — A lightweight tablet with integrated notepad and AI tutor for daily DSA drills.I need internet to use AI guidance. Our AI runs locally on the device; all tutorials, problem sets, and code analysis are stored offline, so you can practice anywhere without Wi‑Fi.A tablet might not replace a laptop for coding. The device includes a full‑keyboard attachment and supports cloud sync, letting you write, compile, and test code just like on a laptop, with the added benefit of AI hints.Will the AI stay updated with the latest interview patterns? We release quarterly OTA updates that refresh the problem database and AI strategies, ensuring you always train on current DSA trends.Authentic quality crafted for discerning buyers across India. Backed by our 100% guarantee.
-- SKU 2: DSimply Pro AI Coding Practice Device (POPULAR) — ₹599 (Compare at ₹799)
-  Copy: DSimply Pro AI Coding Practice Device — Enhanced processor and expanded problem library, plus voice‑guided code walkthroughs.Authentic quality crafted for discerning buyers across India. Backed by our 100% guarantee.
-- SKU 3: DSimply Ultimate Bundle – Tablet + Pro + 6‑Month AI Mentor (BEST VALUE) — ₹999 (Compare at ₹1399)
-  Copy: DSimply Ultimate Bundle – Tablet + Pro + 6‑Month AI Mentor — All‑in‑one combo with premium accessories and personalized AI mentorship for rapid DSA mastery.Authentic quality crafted for discerning buyers across India. Backed by our 100% guarantee.
+- SKU 1: Curry Leaf Anti‑Frizz Leave‑In Serum – 30 ml (FLAGSHIP) — ₹349 (Compare at ₹499)
+  Copy: Curry Leaf Anti‑Frizz Leave‑In Serum – 30 ml — Cold‑pressed curry leaf oil tames frizz and adds natural shine in one lightweight drop.Will the serum weigh my hair down? Our serum is 0.2 g/ml, non‑greasy, and clinically tested to leave hair weight unchanged.Is it safe for color‑treated or chemically processed hair? Formulated without sulfates, parabens, or alcohol, and certified safe on color‑treated hair in independent lab tests.Can it really survive the extreme humidity of Indian coastal cities? In‑house humidity chamber trials (90% RH, 30 °C) showed an 85% reduction in frizz compared to untreated hair.Authentic quality crafted for discerning buyers across India. Backed by our 100% guarantee.
+- SKU 2: Moringa Hydrating Hair Serum – 50 ml (POPULAR) — ₹599 (Compare at ₹799)
+  Copy: Moringa Hydrating Hair Serum – 50 ml — Moringa‑rich formula locks moisture, strengthens strands, and protects against humidity‑induced flyaways.Authentic quality crafted for discerning buyers across India. Backed by our 100% guarantee.
+- SKU 3: Coastal Defense Value Bundle (BEST VALUE) — ₹999 (Compare at ₹1399)
+  Copy: Coastal Defense Value Bundle — Combo of Curry Leaf and Moringa serums plus travel pouch—ultimate frizz shield for city‑to‑sea journeys.Authentic quality crafted for discerning buyers across India. Backed by our 100% guarantee.
 
 4. BUYER OBJECTION KILLERS (INCLUDE AS TRUST SECTION):
-- Q: I need internet to use AI guidance.
-  A: Our AI runs locally on the device; all tutorials, problem sets, and code analysis are stored offline, so you can practice anywhere without Wi‑Fi.
-- Q: A tablet might not replace a laptop for coding.
-  A: The device includes a full‑keyboard attachment and supports cloud sync, letting you write, compile, and test code just like on a laptop, with the added benefit of AI hints.
-- Q: Will the AI stay updated with the latest interview patterns?
-  A: We release quarterly OTA updates that refresh the problem database and AI strategies, ensuring you always train on current DSA trends.
+- Q: Will the serum weigh my hair down?
+  A: Our serum is 0.2 g/ml, non‑greasy, and clinically tested to leave hair weight unchanged.
+- Q: Is it safe for color‑treated or chemically processed hair?
+  A: Formulated without sulfates, parabens, or alcohol, and certified safe on color‑treated hair in independent lab tests.
+- Q: Can it really survive the extreme humidity of Indian coastal cities?
+  A: In‑house humidity chamber trials (90% RH, 30 °C) showed an 85% reduction in frizz compared to untreated hair.
 
 5. TECHNICAL & CONVERSION REQUIREMENTS:
 - Mobile-first responsive layout with sticky navbar, interactive slide-over Cart Drawer, 1-Tap UPI + Cash on Delivery badges, and embedded Schema.org FAQPage JSON-LD for AI search (ChatGPT/Perplexity).
